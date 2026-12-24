@@ -128,15 +128,25 @@ public class SharedHardpointSystem : EntitySystem
     /// <param name="args"></param>
     public void OnShipgunRemove(EntityUid uid, HardpointAnchorableOnlyComponent component, ComponentRemove args)
     {
-        if (component.anchoredTo is null)
+        if (component.anchoredTo is not { } hardpointUid)
+            return;
+
+        // The hardpoint or its transform may already be gone while the grid is being deleted.
+        // Avoid throwing during entity cleanup; the component is being removed anyway.
+        if (!TryComp(hardpointUid, out TransformComponent? hardpointTransform) ||
+            !TryComp(hardpointUid, out HardpointComponent? hardpointComp))
         {
+            component.anchoredTo = null;
             return;
         }
-        var gridUid = Transform(component.anchoredTo.Value).GridUid;
+
+        var gridUid = hardpointTransform.GridUid;
         if (gridUid is null)
+        {
+            component.anchoredTo = null;
             return;
-        var hardpointComp = Comp<HardpointComponent>(component.anchoredTo.Value);
-        var hardpointUid = component.anchoredTo.Value;
+        }
+
         hardpointComp.anchoring = null;
         HardpointCannonDeanchoredEvent arg = new();
         arg.CannonUid = uid;
