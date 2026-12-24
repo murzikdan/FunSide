@@ -1,0 +1,16 @@
+action-name-spin-web = Плести паутину
+action-desc-spin-web = Использовать паутинные железы, чтобы создать паутину на текущей клетке. Это усиливает голод и жажду.
+action-name-spin-web-space = В космосе нельзя плести паутину!
+action-name-spin-web-blocked = Здесь недостаточно места для паутины.
+spin-web-action-hungry = Вы слишком голодны, чтобы плести паутину!
+spin-web-action-thirsty = Вы слишком хотите пить, чтобы плести паутину!
+spin-web-start-second-person = Вы начинаете плести паутину.
+spin-web-start-third-person = {CAPITALIZE(THE($spider))} начинает плести паутину!
+cocoon-start-second-person = Вы начинаете окукливать {THE($target)}.
+cocoon-start-third-person = {CAPITALIZE(THE($spider))} начинает окукливать {THE($target)}.
+uncocoon-start-second-person = Вы начинаете освобождать {THE($target)}.
+uncocoon-start-third-person = {CAPITALIZE(THE($spider))} начинает освобождать {THE($target)}.
+spun-web-second-person = Вы сплели паутину.
+spun-web-third-person = {CAPITALIZE(THE($spider))} сплёл паутину!
+cocoon = Закоконить
+uncocoon = Распустить кокон
