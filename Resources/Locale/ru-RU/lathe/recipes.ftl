@@ -1,0 +1,8 @@
+lathe-recipe-Medkit-name = аптечка первой помощи (пустая)
+lathe-recipe-MedkitBurn-name = набор для лечения ожогов (пустой)
+lathe-recipe-MedkitToxin-name = набор для лечения отравлений (пустой)
+lathe-recipe-MedkitO2-name = набор для лечения удушья (пустой)
+lathe-recipe-MedkitBrute-name = набор для лечения физических травм (пустой)
+lathe-recipe-MedkitAdvanced-name = расширенная аптечка первой помощи (пустая)
+lathe-recipe-MedkitRadiation-name = набор для лечения радиационного поражения (пустой)
+lathe-recipe-MedkitCombat-name = боевая медицинская аптечка (пустая)
