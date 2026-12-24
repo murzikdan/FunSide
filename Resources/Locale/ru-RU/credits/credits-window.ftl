@@ -1,10 +1,10 @@
 credits-window-title = Авторы
 credits-window-patrons-tab = Спонсоры
 credits-window-ss14contributorslist-tab = Авторы
-credits-window-licenses-tab = Лицензии открытого ПО
+credits-window-licenses-tab = Лицензии открытого исходного кода
 credits-window-become-patron-button = Стать спонсором
 credits-window-contributor-encouragement-label = Хотите попасть в этот список?
-credits-window-contribute-button = Принять участие!
+credits-window-contribute-button = Внести вклад!
 credits-window-contributors-section-title = Участники разработки Space Station 14
 credits-window-codebases-section-title = Кодовые базы Space Station 13
 credits-window-original-remake-team-section-title = Команда оригинального ремейка Space Station 13
