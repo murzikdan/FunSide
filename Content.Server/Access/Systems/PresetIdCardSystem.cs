@@ -32,9 +32,14 @@ public sealed class PresetIdCardSystem : EntitySystem
         {
             var station = _stationSystem.GetOwningStation(uid);
 
-            // If we're not on an extended access station, the ID is already configured correctly from MapInit.
-            if (station == null || !Comp<StationJobsComponent>(station.Value).ExtendedAccess)
-                return;
+            // Stations without jobs (e.g. nukie outpost) are valid.
+            // Their ID cards are already configured by MapInit.
+            if (station == null ||
+                !TryComp(station.Value, out StationJobsComponent? stationJobs) ||
+                !stationJobs.ExtendedAccess)
+            {
+                continue;
+            }
 
             SetupIdAccess(uid, card, true);
             SetupIdName(uid, card);
