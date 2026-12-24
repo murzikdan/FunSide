@@ -1,9 +1,7 @@
-forensic-residue = {LOC($adjective)} остаток
-forensic-residue-colored = {LOC($adjective)} остаток цвета {LOC($color)}
-
+forensic-residue = {LOC($adjective)} остаток вещества
+forensic-residue-colored = {LOC($adjective)} остаток вещества цвета {LOC($color)}
 residue-unknown = неизвестный
 residue-slippery = скользкий
-
 residue-green = зелёный
 residue-blue = синий
 residue-red = красный
