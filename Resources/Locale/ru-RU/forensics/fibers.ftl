@@ -1,17 +1,15 @@
-forensic-fibers = волокна материала {LOC($material)}
-forensic-fibers-colored = волокна цвета {LOC($color)} материала {LOC($material)}
-
+forensic-fibers = Волокна: {LOC($material)}
+forensic-fibers-colored = {LOC($color)} волокна: {LOC($material)}
 fibers-insulative = изоляционные
 fibers-synthetic = синтетические
 fibers-leather = кожаные
-fibers-durathread = из дюраткани
+fibers-durathread = из дюронити
 fibers-latex = латексные
 fibers-nitrile = нитриловые
-fibers-nanomachines = из изоляционных наномашин
+fibers-nanomachines = изоляционные наномашины
 fibers-chameleon = голографические хамелеоновые
 fibers-rubber = резиновые
 fibers-kinetic = кинетические
-
 fibers-purple = фиолетовые
 fibers-red = красные
 fibers-black = чёрные
@@ -22,7 +20,7 @@ fibers-green = зелёные
 fibers-orange = оранжевые
 fibers-white = белые
 fibers-yellow = жёлтые
-fibers-regal-blue = королевского синего цвета
+fibers-regal-blue = королевские синие
 fibers-olive = оливковые
 fibers-dyed = окрашенные волокна
 fibers-silver = серебряные
