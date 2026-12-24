@@ -7,10 +7,10 @@ forensic-scanner-interface-no-data = Данные сканирования от�
 forensic-scanner-interface-print = Печать
 forensic-scanner-interface-clear = Очистить
 forensic-scanner-report-title = Криминалистический отчёт: {$entity}
-forensic-pad-unused = Не использовался.
-forensic-pad-sample = Содержит образец: {$sample}
-forensic-pad-gloves = {CAPITALIZE($target)} носит перчатки.
-forensic-pad-start-scan-target = {CAPITALIZE($user)} пытается снять ваши отпечатки пальцев.
+forensic-pad-unused = Не использовалась.
+forensic-pad-sample = На ней есть образец: {$sample}
+forensic-pad-gloves = {CAPITALIZE($target)} в перчатках.
+forensic-pad-start-scan-target = {CAPITALIZE($user)} пытается снять отпечатки ваших пальцев.
 forensic-pad-start-scan-user = Вы начинаете снимать отпечатки пальцев {CAPITALIZE($target)}.
 forensic-pad-already-used = Эта пластина уже использовалась.
 forensic-scanner-match-fiber = Найдено совпадение по волокнам!
@@ -19,8 +19,6 @@ forensic-scanner-match-none = Совпадений не найдено!
 forensic-scanner-printer-not-ready = Принтер ещё не готов.
 forensic-scanner-verb-text = Сканировать
 forensic-scanner-verb-message = Провести криминалистическое сканирование
-
-forensic-pad-fingerprint-name = Отпечатки пальцев {$entity}
+forensic-pad-fingerprint-name = Отпечатки пальцев: {$entity}
 forensic-pad-gloves-name = Волокна с {$entity}
-
 forensics-cleaning = Вы начинаете удалять улики с {THE($target)}...
