@@ -1,10 +1,7 @@
-track-scent = Идти по запаху
-stop-track-scent = Прекратить идти по запаху
-
-start-tracking-scent = {CAPITALIZE($user)} начинает идти по запаху {CAPITALIZE($target)}
-stopped-tracking-scent = Вы перестали идти по запаху
-
-tracking-scent = Теперь вы идёте по запаху {CAPITALIZE($target)}
-no-scent = Здесь нет запаха, по которому можно идти
-
+track-scent = Отслеживать запах
+stop-track-scent = Прекратить отслеживание запаха
+start-tracking-scent = {CAPITALIZE($user)} начинает отслеживать запах {CAPITALIZE($target)}
+stopped-tracking-scent = Вы прекратили отслеживание запаха
+tracking-scent = Теперь вы отслеживаете запах {CAPITALIZE($target)}
+no-scent = Нет запаха, который можно отследить
 examined-scent = [color=#ffff00]Есть запах, который вы отслеживаете.[/color]
