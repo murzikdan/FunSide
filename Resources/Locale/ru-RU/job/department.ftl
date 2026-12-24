@@ -1,0 +1,10 @@
+department-Cargo = Снабжение
+department-Civilian = Гражданский
+department-Command = Командование
+department-Engineering = Инженерный
+department-Medical = Медицинский
+department-Security = Служба безопасности
+department-Science = Научный
+department-Silicon = Синтетики
+department-Specific = Специальный отдел станции
+department-Dignitary = Дипломатический
