@@ -1,1 +1,1 @@
-shoes-required-component-warning = Для этого необходимо надеть обувь!
+clothing-required-step-trigger-examine = Пожалуй, не стоит наступать на это босиком.
