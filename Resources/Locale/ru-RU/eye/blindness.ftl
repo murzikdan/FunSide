@@ -1,1 +1,1 @@
-blindness-fail-attempt = Вы не можете сделать это, если ослеплены!
+blindness-fail-attempt = Вы не можете сделать это, будучи слепым!
