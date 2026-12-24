@@ -15,7 +15,7 @@ RELEASE_DIR = "release"
 # Forks should change these to publish to their own infrastructure.
 #
 ROBUST_CDN_URL = "https://cdn.sector-crescent.space/"
-FORK_ID = "space.sector-crescent.hullrot"
+FORK_ID = "funside"
 
 def main():
     session = requests.Session()
