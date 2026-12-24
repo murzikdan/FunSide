@@ -20,7 +20,7 @@ alerts-high-pressure-name = [color=red]Высокое давление[/color]
 alerts-high-pressure-desc = Воздух вокруг вас [color=red]опасно плотный[/color]. Защититься поможет [color=green]костюм, рассчитанный на высокое давление[/color].
 
 alerts-on-fire-name = [color=red]Вы горите[/color]
-alerts-on-fire-desc = Вы [color=red]горите[/color]! Нажмите на уведомление, чтобы остановиться, упасть и перекатиться, либо перейдите в вакуумную зону.
+alerts-on-fire-desc = Вы [color=red]горите[/color]. Нажмите на уведомление, чтобы остановиться, упасть и перекатиться, либо перейдите в вакуумную зону.
 
 alerts-too-cold-name = [color=cyan]Слишком холодно[/color]
 alerts-too-cold-desc = Вы [color=cyan]замерзаете![/color] Перейдите в более тёплое место и снимите теплоизолирующую одежду, например скафандр.
@@ -55,4 +55,70 @@ alerts-health-name = Здоровье
 alerts-health-desc = [color=green]Зелёный[/color] — хорошо. [color=red]Красный[/color] — плохо.
 
 alerts-battery-name = Заряд батареи
-alerts-battery-desc = Когда батарея разрядится, вы не сможете использовать свои устройства.
+alerts-battery-desc = Когда батарея разрядится, вы не сможете использовать свои способности.
+
+alerts-no-battery-name = Нет батареи
+alerts-no-battery-desc = У вас нет батареи, поэтому вы не можете заряжать или использовать свои способности.
+
+alerts-internals-name = Переключить внутреннее дыхание
+alerts-internals-desc = Включает или выключает подачу газа из вашего баллона.
+
+alerts-piloting-name = Управление шаттлом
+alerts-piloting-desc = Вы управляете шаттлом. Нажмите на уведомление, чтобы прекратить управление.
+
+alerts-hunger-name = [color=yellow]Лёгкий голод[/color]
+alerts-hunger-desc = Сейчас не помешало бы что-нибудь съесть.
+
+alerts-stamina-name = Выносливость
+alerts-stamina-desc = При слишком низком уровне выносливости вы будете оглушены.
+
+alerts-starving-name = [color=red]Истощение[/color]
+alerts-starving-desc = Вы сильно истощены. Из-за голода даже передвигаться становится тяжело.
+
+alerts-thirsty-name = [color=yellow]Жажда[/color]
+alerts-thirsty-desc = Сейчас не помешало бы что-нибудь выпить.
+
+alerts-parched-name = [color=red]Сильная жажда[/color]
+alerts-parched-desc = Вы страдаете от сильной жажды. Из-за неё даже передвигаться становится тяжело.
+
+alerts-muted-name = Безмолвие
+alerts-muted-desc = Вы потеряли способность говорить.
+
+alerts-vow-silence-name = Обет молчания
+alerts-vow-silence-desc = Вы дали обет молчания при вступлении в Мистико Тагма Мимон. Нажмите, чтобы нарушить обет.
+
+alerts-vow-broken-name = Обет нарушен
+alerts-vow-broken-desc = Вы нарушили обет, данный всем мимам. Вы снова можете говорить, но потеряли свои способности как минимум на 5 минут! Нажмите, чтобы попробовать принести обет заново.
+
+alerts-pulled-name = Вас тащат
+alerts-pulled-desc = Вас тащат. Двигайтесь, чтобы вырваться.
+
+alerts-pulling-name = Вы тащите
+alerts-pulling-desc = Вы тащите объект. Нажмите на уведомление, чтобы прекратить.
+
+alerts-bleed-name = [color=red]Кровотечение[/color]
+alerts-bleed-desc = У вас [color=red]кровотечение[/color].
+
+alerts-pacified-name = [color=green]Умиротворение[/color]
+alerts-pacified-desc = Вы умиротворены и не можете причинять вред живым существам.
+
+alerts-suit-power-name = Заряд костюма
+alerts-suit-power-desc = Показывает, сколько энергии осталось в вашем костюме космического ниндзя.
+
+alerts-magboots-name = Магнитные ботинки
+alerts-magboots-desc = Вы невосприимчивы к потокам воздуха, но передвигаетесь немного медленнее.
+
+alerts-revenant-essence-name = Эссенция
+alerts-revenant-essence-desc = Сила душ. Она поддерживает ваше существование и расходуется на способности. Медленно восстанавливается со временем.
+
+alerts-revenant-corporeal-name = Материализация
+alerts-revenant-corporeal-desc = Вы обрели физическую форму. Окружающие могут вас видеть и причинять вам вред.
+
+alerts-walking-name = Скорость передвижения
+alerts-walking-desc = Показывает, насколько быстро вы движетесь.
+
+alerts-offer-name = Предложение
+alerts-offer-desc = Кто-то предлагает вам предмет.
+
+alerts-deflecting-name = Отражение снарядов
+alerts-deflecting-desc = У вас есть шанс отразить летящие в вас снаряды. Если стоять на месте или двигаться медленно, шанс увеличится.
