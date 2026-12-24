@@ -1,3 +1,3 @@
-cmd-jobwhitelists-desc = Открыть окно белых списков должностей
+cmd-jobwhitelists-desc = Открывает окно белых списков профессий
 cmd-jobwhitelists-help = Использование: jobwhitelists [имя или GUID пользователя]
-cmd-jobwhitelists-player-err = Указанный игрок не найден
+cmd-jobwhitelists-player-err = Не удалось найти указанного игрока
