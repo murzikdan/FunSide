@@ -133,25 +133,25 @@ trait-description-MartialArtist = Вы прошли профессиональн
     Профессии [color=#9FED58]Боксёр[/color], [color=#9FED58]Мастер боевых искусств[/color] и [color=#9FED58]Гладиатор[/color] изначально обладают этой чертой.
 -stamina-info = [color=gray]У большинства видов изначально [color=#919039]100 единиц[/color] выносливости и [color=#919039]3 единицы[/color] восстановления выносливости в секунду.[/color]
 trait-name-Vigor = Живучесть
-trait-description-Vigor =     Благодаря силе воли, хорошей физической форме или бионическим модификациям ваша выносливость повышена.
+trait-description-Vigor = Благодаря силе воли, хорошей физической форме или бионическим модификациям ваша выносливость повышена.
     Запас выносливости увеличен на [color=yellow]10 единиц[/color].
     Скорость восстановления выносливости увеличена на [color=yellow]0,6 единицы[/color] в секунду.
     Восстановление выносливости начинается через [color=lightblue]2,25 секунды[/color] после получения урона выносливости вместо [color=lightblue]3 секунд[/color].
     { -stamina-info }
 trait-name-Lethargy = Вялость
-trait-description-Lethargy =     Вы устаёте быстрее остальных и сильнее подвержены истощению.
+trait-description-Lethargy = Вы устаёте быстрее остальных и сильнее подвержены истощению.
     Запас выносливости уменьшен на [color=yellow]15 единиц[/color].
     Скорость восстановления выносливости уменьшена на [color=yellow]0,6 единицы[/color] в секунду.
     Восстановление выносливости начинается через [color=lightblue]3,75 секунды[/color] после получения урона выносливости вместо [color=lightblue]3 секунд[/color].
     { -stamina-info }
 trait-name-SignLanguage = Язык жестов
-trait-description-SignLanguage =     Вы понимаете и используете базовый язык жестов Тау-Кита (TCB-SL).
+trait-description-SignLanguage = Вы понимаете и используете базовый язык жестов Тау-Кита (TCB-SL).
     Если по какой-либо причине вы немы, то всё равно можете общаться с помощью жестов.
 trait-name-SolCommon = Общий язык Сола
-trait-description-SolCommon =     Общий язык вырос из китайского языка путунхуа и со временем стал официальным языком Альянса Сола. Власти стремились объединить население общим наречием.
+trait-description-SolCommon = Общий язык вырос из китайского языка путунхуа и со временем стал официальным языком Альянса Сола. Власти стремились объединить население общим наречием.
     На нём говорят государственные служащие, его преподают в школах. Им пользуются те, кто гордится принадлежностью к Альянсу или проникся его культурой.
 trait-name-NovuNederic = Нову-недерик
-trait-description-NovuNederic =     Когда-то это был язык мореходов и торговцев, а теперь на нём говорят космические путешественники, терраформировщики и первопроходцы.
+trait-description-NovuNederic = Когда-то это был язык мореходов и торговцев, а теперь на нём говорят космические путешественники, терраформировщики и первопроходцы.
     Распространённый в Новых Нидерландах, этот прямолинейный и практичный торговый язык сохранил резкие согласные и краткие гласные своего старого мира.
     Он сформировался за века мореплавания, осушения земель и торговли и процветает среди тех, кто создаёт целые миры, подобно предкам, отвоёвывавшим сушу у моря.
 trait-name-Tradeband = Торговый язык
@@ -161,106 +161,81 @@ trait-description-Tradeband = [color=green]
     носителями для использования нечеловеческими голосовыми аппаратами.[color=green]
     Переводчик для этого языка доступен всем фракциям: его можно изготовить в безупречном микрокузне уже в начале раунда.[/color]
 trait-name-Elyran = Элиранский стандарт
-trait-description-Elyran =     Элиранский стандарт — официальный язык Республики Элира.
+trait-description-Elyran = Элиранский стандарт — официальный язык Республики Элира.
     Он создан на основе фарси, арабского и турецкого языков; влияние каждого из них заметно в его грамматике и словарном составе.
 trait-name-Voracious = Ненасытность
-trait-description-Voracious =     Ничто не встанет между вами и едой.
+trait-description-Voracious = Ничто не встанет между вами и едой.
     Вы поглощаете пищу и напитки вдвое быстрее.
 -terrain-example = [color=gray](например, пластиковые завесы, паутина, лужи слизи, кудзу)[/color]
 -slippery-example = [color=gray](например, банановая кожура, лужи воды, мыло, космическая смазка)[/color]
 trait-name-ParkourTraining = Паркур
-trait-description-ParkourTraining =     Вы освоили паркур — как хобби, образ жизни или в ходе профессиональных тренировок.
+trait-description-ParkourTraining = Вы освоили паркур — как хобби, образ жизни или в ходе профессиональных тренировок.
     Вы забираетесь на препятствия вроде столов на [color=yellow]50%[/color] быстрее.
     После падения от скольжения вы оглушены на [color=yellow]30%[/color] меньше. { -slippery-example }
     Сопротивление замедлению на труднопроходимой местности увеличено на [color=yellow]50%[/color]. { -terrain-example }
 trait-name-BadKnees = Больные колени
-trait-description-BadKnees =     Из-за травм, возраста или износа ваши колени недостаточно крепкие и подвижные.
+trait-description-BadKnees = Из-за травм, возраста или износа ваши колени недостаточно крепкие и подвижные.
     Вы забираетесь на препятствия вроде столов на [color=yellow]50%[/color] медленнее.
     После падения от скольжения вы оглушены на [color=yellow]40%[/color] дольше. { -slippery-example }
     Труднопроходимая местность замедляет вас на дополнительные [color=yellow]35%[/color]. { -terrain-example }
 trait-name-Sluggish = Медлительность
-trait-description-Sluggish =     Возможно, из-за состояния здоровья, малоподвижного образа жизни или возраста вы передвигаетесь медленнее остальных.
+trait-description-Sluggish = Возможно, из-за состояния здоровья, малоподвижного образа жизни или возраста вы передвигаетесь медленнее остальных.
     Скорость передвижения снижена на [color=yellow]16%[/color].
 trait-name-SnailPaced = Черепашья скорость
-trait-description-SnailPaced =     Вы передвигаетесь со скоростью улитки — возможно, из-за состояния здоровья, ограниченной подвижности или возраста.
+trait-description-SnailPaced = Вы передвигаетесь со скоростью улитки — возможно, из-за состояния здоровья, ограниченной подвижности или возраста.
     Скорость передвижения снижена на [color=yellow]32%[/color].
 trait-name-LightStep = Лёгкая поступь
-trait-description-LightStep =     Вы ступаете настолько мягко, что ваши шаги становятся тише, если на вас не надета обувь.
+trait-description-LightStep = Вы ступаете настолько мягко, что ваши шаги становятся тише, если на вас не надета обувь.
 trait-name-Swashbuckler = Фехтовальщик
-trait-description-Swashbuckler =     Вы мастерски владеете мечами, ножами и другими клинками, демонстрируя непревзойдённую ловкость.
+trait-description-Swashbuckler = Вы мастерски владеете мечами, ножами и другими клинками, демонстрируя непревзойдённую ловкость.
     Бонус к рубящему урону в ближнем бою увеличен до 35%, но бонус к дробящему урону снижен до 25%.
 trait-name-Spearmaster = Копейщик
-trait-description-Spearmaster =     Вы превосходно владеете копьями, обращаясь с ними как с продолжением собственного тела.
+trait-description-Spearmaster = Вы превосходно владеете копьями, обращаясь с ними как с продолжением собственного тела.
     Бонус к колющему урону в ближнем бою увеличен до 35%, но бонус к дробящему урону снижен до 25%.
-trait-name-WeaponsGeneralist = Weapons Generalist
-trait-description-WeaponsGeneralist = 
-    You are a jack of all trades with melee weapons, enabling you to be versatile with your weapon arsenal.
-    Your melee damage bonus for all Brute damage types (Blunt, Slash, Piercing) becomes 30%.
-
-trait-name-Mystic = Mystic
-trait-description-Mystic = 
-    You are trained in Mysticism instead of melee combat, reducing your melee capabilities but drastically increasing your psionic potential.
-    Your melee damage bonus for all Brute damage types (Blunt, Slash, Piercing) becomes 10%, but your Potentia gain is drastically increased.
-
-trait-name-Singer = Singer
-trait-description-Singer = You are naturally capable of singing simple melodies with your voice.
-
-trait-name-TrapAvoider = Trap Avoider
-trait-description-TrapAvoider = 
-    You possess a preturnatural sense of traps, and will unconsciously avoid them. You will never trigger
-    floor traps, such as land mines, tripwires, mouse traps(If you're small enough), etc.
-
-trait-name-AnomalousPositronics = Anomalous Positronics
-trait-description-AnomalousPositronics = 
-    Whether by intentional design from the manufacturer, black market modifications, or accidental omission,
-    your positronic brain lacks its standard psionic insulation. As a being that can be argued to have a soul,
-    this by extension means that it is possible for you to be influenced by the Noosphere.
-
-trait-name-Photophobia = Photophobia
-trait-description-Photophobia = 
-    Your eyes are extremely sensitive to bright lights.
-    As a result, you may be blinded for a greater duration than others when exposed to sudden flashes of light.
-    Your eyes are also more likely to be injured by flashes.
-
-trait-name-Clumsy = Clumsy
-trait-description-Clumsy = 
-    You have a severe deficiency in hand-eye-coordination, resulting in an inability to do some things that others would take for granted.
-    Any weapons you may try to use are more likely to injure yourself than others. You are unable to climb any objects without injuring yourself.
-
-trait-name-Small = Small
-trait-description-Small = 
-    You are much smaller than a typical person, and can climb into spaces others would not normally be able to fit into, such as duffel bags.
-    This trait does not in any way modify your character's size, it merely requires that your character be at most the size of a standard Tajaran.
-
-trait-name-TemperatureTolerance = Temperature Tolerance
-trait-description-TemperatureTolerance = 
-    You have a notable tolerance for lower temperatures. You can stand for extended periods of time
-    in conditions just slightly below freezing, such as the inside of a kitchen fridge,
-    or the sunlit mountainside of the famous Glacier station.
-
-trait-name-Talons = Talons
-trait-description-Talons = 
-    Your fingertips have been replaced with piercing talons.
-    These could come from gene modifications, vatgrown implants,
-    or even hard plastic retractable talons incorpoated into a prosthetic limb.
-    Your unarmed melee attacks deal Piercing damage instead of the standard damage type for your species.
-    This has no effect on damage dealt with any form of armed melee.
-
-trait-name-Claws = Claws
-trait-description-Claws = 
-    Your fingertips have been replaced with sharp claws.
-    These could come from gene modifications, vatgrown implants,
-    or even hard plastic retractable claws incorpoated into a prosthetic limb.
-    Your unarmed melee attacks deal Slashing damage instead of the standard damage type for your species.
-    This has no effect on damage dealt with any form of armed melee.
-
-trait-name-NaturalWeaponRemoval = Natural Weapons Removal
-trait-description-NaturalWeaponRemoval = 
-    Whatever "Natural Weapons" your species are normally born with have been surgically removed.
-    This could have been done to better fit in with terran space stations, or as a cosmetic choice.
-    As a result, your unarmed attacks deal Blunt damage instead of the standard damage type for your species.
-    This has no effect on damage dealt with any form of armed melee.
-
+trait-name-WeaponsGeneralist = Универсал ближнего боя
+trait-description-WeaponsGeneralist =     Вы умеете обращаться с самыми разными видами оружия ближнего боя и легко приспосабливаетесь к любому арсеналу.
+    Бонус к урону всех типов физического урона в ближнем бою (дробящий, рубящий и колющий) становится равен 30%.
+trait-name-Mystic = Мистик
+trait-description-Mystic =     Вместо боевой подготовки вы изучали мистицизм: ваши навыки ближнего боя слабее, зато псионический потенциал значительно выше.
+    Бонус к урону всех типов физического урона в ближнем бою (дробящий, рубящий и колющий) становится равен 10%, но получение потенции значительно увеличивается.
+trait-name-Singer = Певец
+trait-description-Singer =     Вы от природы способны исполнять голосом простые мелодии.
+trait-name-TrapAvoider = Чутьё на ловушки
+trait-description-TrapAvoider =     У вас почти сверхъестественное чутьё на ловушки, поэтому вы инстинктивно обходите их стороной. Вы никогда не активируете напольные ловушки,
+    например мины, растяжки, мышеловки (если вы достаточно малы) и тому подобное.
+trait-name-AnomalousPositronics = Аномальная позитроника
+trait-description-AnomalousPositronics =     Из-за намеренного решения производителя, чёрного рынка модификаций или случайного упущения ваш позитронный мозг лишён стандартной псионической изоляции.
+    Поскольку можно утверждать, что у вас есть душа, это означает, что Ноосфера способна оказывать на вас влияние.
+trait-name-Photophobia = Светобоязнь
+trait-description-Photophobia =     Ваши глаза чрезвычайно чувствительны к яркому свету.
+    Внезапные вспышки могут ослепить вас на более долгое время, чем других.
+    Кроме того, вспышки с большей вероятностью повреждают ваши глаза.
+trait-name-Clumsy = Неуклюжесть
+trait-description-Clumsy =     У вас серьёзные проблемы с координацией глаз и рук, поэтому некоторые привычные для других действия даются вам с трудом.
+    Используемое вами оружие с большей вероятностью ранит вас самих, а попытка забраться на любой объект неизбежно приводит к травме.
+trait-name-Small = Маленький рост
+trait-description-Small =     Вы намного меньше обычного человека и можете забираться в места, куда другие не поместятся, например в вещевые сумки.
+    Эта черта никак не меняет размер персонажа: она лишь требует, чтобы его размер был не больше стандартного размера таярана.
+trait-name-TemperatureTolerance = Устойчивость к холоду
+trait-description-TemperatureTolerance =     Вы хорошо переносите низкие температуры. Вы можете долго находиться в условиях, где температура лишь немного ниже нуля,
+    например внутри кухонного холодильника или на освещённом солнцем склоне знаменитой станции «Глейшер».
+trait-name-Talons = Когти-пики
+trait-description-Talons =     Кончики ваших пальцев заменены острыми пронзающими когтями.
+    Они могут быть результатом генетических модификаций, выращенных в биореакторе имплантов
+    или даже выдвижных пластиковых когтей, встроенных в протез.
+    Ваши безоружные атаки в ближнем бою наносят колющий урон вместо стандартного для вашего вида типа урона.
+    Это не влияет на урон от любого вооружённого ближнего боя.
+trait-name-Claws = Когти
+trait-description-Claws =     Кончики ваших пальцев заменены острыми когтями.
+    Они могут быть результатом генетических модификаций, выращенных в биореакторе имплантов
+    или даже выдвижных пластиковых когтей, встроенных в протез.
+    Ваши безоружные атаки в ближнем бою наносят рубящий урон вместо стандартного для вашего вида типа урона.
+    Это не влияет на урон от любого вооружённого ближнего боя.
+trait-name-NaturalWeaponRemoval = Удаление природного оружия
+trait-description-NaturalWeaponRemoval =     Ваше природное оружие, с которым обычно рождаются представители вашего вида, было удалено хирургическим путём.
+    Это могли сделать, чтобы вам было проще вписаться в общество терранских станций, или просто из эстетических соображений.
+    Теперь ваши безоружные атаки наносят дробящий урон вместо стандартного для вашего вида типа урона.
+    Это не влияет на урон от любого вооружённого ближнего боя.
 trait-name-StrikingCalluses = Striking Calluses
 trait-description-StrikingCalluses = 
     An iconic enhancement commonly found in the world of cyberenhanced martial arts.
