@@ -39,6 +39,18 @@ public sealed partial class GhostComponent : Component
     [DataField, AutoNetworkedField]
     public EntityUid? BooActionEntity;
 
+    [DataField]
+    public EntProtoId AltitudeUpAction = "ActionSpaceAltitudeUp";
+
+    [DataField, AutoNetworkedField]
+    public EntityUid? AltitudeUpActionEntity;
+
+    [DataField]
+    public EntProtoId AltitudeDownAction = "ActionSpaceAltitudeDown";
+
+    [DataField, AutoNetworkedField]
+    public EntityUid? AltitudeDownActionEntity;
+
     // End actions
 
     [ViewVariables(VVAccess.ReadWrite), DataField]
