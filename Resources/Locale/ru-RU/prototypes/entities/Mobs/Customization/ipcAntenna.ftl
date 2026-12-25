@@ -1,0 +1,10 @@
+marking-RobotAntennaTv = Телевизионная
+marking-RobotAntennaTesla = Тесла
+marking-RobotAntennaLightb = Световая (альтернативная)
+marking-RobotAntennaLight = Световая
+marking-RobotAntennaCyberhead = Киберголова
+marking-RobotAntennaSidelights = Боковые огни
+marking-RobotAntennaAntlers = Рога
+marking-RobotAntennaDroneeyes = Глаза дрона
+marking-RobotAntennaCrowned = Корона
+marking-RobotAntennaTowers = Башни
