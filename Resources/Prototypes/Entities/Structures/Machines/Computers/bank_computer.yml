@@ -6,6 +6,7 @@
   components:
   - type: BankComputer
   - type: ActivatableUI
+    singleUser: true
     key: enum.BankComputerUiKey.Key
   - type: UserInterface
     interfaces:
