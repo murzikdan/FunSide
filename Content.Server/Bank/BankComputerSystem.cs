@@ -170,6 +170,10 @@ public sealed class BankComputerSystem : EntitySystem
             account.Bounty = 0;
             account.BountyClaimed = false;
         }
+        else if (account.Bounty > 0 && !account.BountyClaimed)
+        {
+            account.Bounty = account.Debt;
+        }
 
         account.Balance += deposited - repayment;
         _stacks.SetCount(uid, 0, stack);
