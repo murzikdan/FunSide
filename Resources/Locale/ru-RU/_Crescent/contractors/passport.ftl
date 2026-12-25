@@ -1,6 +1,6 @@
 # кларизианцы
 clarizian_view_imperial_passport = Представитель монархического режима, следующего за давно умершим императором.
-clarizian_view_solarian_passport = Представитель режима, возникшего на руинах павшей империи.
+american_view_solarian_passport = Представитель режима, возникшего на руинах павшей империи.
 clarizian_view_coalition_passport = Представитель какой-то захолустной пиратской банды.
 clarizian_view_union_passport = Представитель молодой и наивной нации.
 clarizian_view_american_passport = Представитель жестокой и конкурентной микроимперии. Возможно, он будет полезен.
@@ -8,7 +8,7 @@ clarizian_view_kul-tanyr_passport = Представитель какой-то �
 
 # американцы
 american_view_imperial_passport = Представитель глупой и дряхлой нации, всё ещё цепляющейся за старые идеалы.
-am​​erican_view_solarian_passport = Представитель оппортунистического милитаризированного режима, свергнувшего прежнее монархическое правительство.
+american_view_solarian_passport = Представитель оппортунистического милитаризированного режима, свергнувшего прежнее монархическое правительство.
 american_view_clarizian_passport = Представитель нации матриархальных монархистов.
 american_view_kul-tanyr_passport = Представитель какого-то захолустного пустынного племени.
 american_view_union_passport = Представитель группы нецивилизованных мятежников и повстанцев.
@@ -24,7 +24,7 @@ authority_view_clarizian_passport = Подданный королевы из д�
 
 # имперцы
 imperial_view_union_passport = Представитель нации, основанной в результате мятежа простолюдинов.
-imperial_view_solarian_passport = Представитель нации, основанной мятежниками и повстанцами.
+american_view_solarian_passport = Представитель нации, основанной мятежниками и повстанцами.
 imperial_view_coalition_passport = Член банды преступников. Отребье.
 imperial_view_kul-tanyr_passport = Представитель бывших вассалов Империи.
 imperial_view_american_passport = Представитель остатков Американского содружества.
@@ -48,7 +48,7 @@ coalition_view_kul-tanyr_passport = Представитель какого-то
 
 # свои
 kul-tanyr_view_kul-tanyr_passport = Ещё один член Кочующего флота.
-a​​merican_view_american_passport = Настоящий американец, такой же, как я.
+american_view_american_passport = Настоящий американец, такой же, как я.
 clarizian_view_clarizian_passport = Собрат по служению королеве, Её Светлости Изобель Клариз III.
 coalition_view_coalition_passport = Ещё один свободный портовик.
 authority_view_authority_passport = Солярианец, как и я!
