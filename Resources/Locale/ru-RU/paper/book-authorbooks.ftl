@@ -100,33 +100,30 @@ book-text-ian-ranch = После захватывающего приключен
       Благодарные куры ответили им целым хором кудахтанья и радостным кудахтаньем.
       Когда солнце начало садиться, Иэн и Рено отправились домой — уставшие, но счастливые. За этот день они помогли множеству животных и обрели новых друзей.
       С тех пор Иэн и Рено продолжали исследовать ранчо, всегда готовые к новым приключениям и готовые протянуть лапу или нос любому животному, попавшему в беду.
-book-text-ian-ocean = Ian and Renault were excited to visit the beach for the first time. They had heard so many wonderful things about the sandy shores and the vast, blue ocean.
-      As soon as they arrived, they ran towards the sand dunes, eager to explore. They bounded up and down the hills, sniffing and digging in the sand. They found all sorts of treasures, like colorful seashells and interesting rocks.
-      Next, they headed towards the ocean. Ian loved to swim, while Renault preferred to paddle in the shallows. They splashed and played, enjoying the salty water on their fur.
-      Suddenly, they heard a distressed cry coming from the water. They quickly swam over to investigate and found a stranded sea turtle. It had gotten tangled up in some fishing nets and was unable to free itself.
-      Ian and Renault knew they had to act fast to save the poor turtle. Ian used his strong teeth to carefully cut through the net while Renault used her quick paws to help guide the turtle back into the water.
-      The grateful turtle thanked Ian and Renault with a gentle wave of its flipper, then swam away into the deep blue.
-      As the day drew to a close, Ian and Renault sat on the beach, watching the sunset. They felt happy and content after their exciting day at the beach.
-      As they made their way back home, they promised to come back to the beach and explore even more. They knew there were still many creatures and wonders to discover, and they couldn't wait to experience it all together.
-
-book-text-ian-mountain = Ian and Renault were excited to explore the mountains. The crisp mountain air and majestic scenery were sure to provide a memorable adventure.
-      They started their hike at the base of the mountain, trekking through dense forests and rocky terrain. As they climbed higher, the trees thinned out and gave way to breathtaking views of the surrounding peaks and valleys.
-      They came across a rushing river, where Ian couldn't resist jumping in for a refreshing swim. Renault stayed on the bank, keeping a watchful eye on her furry friend.
-      As they continued to climb higher, they encountered a group of mountain goats perched on a rocky outcropping. The goats looked at them curiously before scampering away.
-      As the sun began to set, they set up camp for the night. They built a fire and roasted marshmallows, enjoying the peaceful stillness of the mountain night.
-      The next morning, they woke up early to continue their hike. They climbed higher and higher, passing through a dense cloud bank until they reached the summit.
-      At the top, they were rewarded with a breathtaking view of the surrounding mountains and valleys. They sat down and took in the view, enjoying the peace and quiet of the summit.
-      As they made their way back down the mountain, they knew they had conquered a great challenge and had created memories that would last a lifetime. They talked excitedly about their next adventure, knowing that the great outdoors held many more wonders to explore.
-
-book-text-ian-city = Ian and Renault were used to exploring the great outdoors, but they had never experienced the hustle and bustle of the city. They were excited to see what adventures awaited them among the towering skyscrapers and bustling streets.
-      As they made their way into the city, they were overwhelmed by the sights, sounds, and smells. The honking of car horns, the chatter of people on their phones, and the smell of hot dogs and pretzels filled the air.
-      They started exploring the streets, marveling at the towering skyscrapers that surrounded them. They even managed to sneak into one of the buildings and ride the elevator all the way to the top floor.
-      From the top, they had an amazing view of the city, with its towering buildings and busy streets below. They looked down and saw all sorts of people and animals, from pigeons to dogs to cats, all going about their daily lives.
-      As they made their way down, they explored the busy streets, dodging in and out of crowds and navigating through busy intersections. They even made friends with a group of squirrels who were scavenging for food in a nearby park.
-      At one point, they came across a lost kitten who had strayed too far from her home. Ian and Renault knew just what to do, having rescued stranded sea creatures and helped lost hikers in the past. They used their keen sense of smell to track down the kitten's owner and reunited her with her worried family.
-      As the day turned into night, they were exhausted but happy from their adventure in the city. They made their way back home, talking excitedly about all the new experiences they had just had.
-      Ian and Renault knew that there were still many more adventures to be had, and they couldn't wait to see where their next journey would take them.
-
+book-text-ian-ocean = Иэн и Рено с нетерпением ждали первого посещения пляжа. Они слышали столько чудесных историй о песчаном берегу и бескрайнем синем океане.
+      Едва прибыв на место, они бросились к песчаным дюнам. Друзья взбирались на холмы и скатывались вниз, нюхали песок и копались в нём. Им попадались самые разные сокровища: разноцветные ракушки и необычные камешки.
+      Затем они направились к океану. Иэн обожал плавать, а Рено предпочитала плескаться на мелководье. Они играли и брызгались, наслаждаясь солёной водой на своей шерсти.
+      Внезапно из воды донёсся испуганный крик. Друзья поспешили на помощь и обнаружили морскую черепаху, попавшую в беду. Она запуталась в рыболовных сетях и не могла выбраться самостоятельно.
+      Иэн и Рено поняли, что нужно действовать быстро. Иэн крепкими зубами осторожно перекусил сеть, а Рено ловкими лапами помогла черепахе вернуться в воду.
+      Благодарная черепаха мягко махнула им ластой и уплыла в глубокую синеву.
+      Когда день подошёл к концу, Иэн и Рено сидели на пляже и смотрели на закат. После полного приключений дня они чувствовали себя счастливыми и довольными.
+      Возвращаясь домой, друзья пообещали снова приехать на пляж и исследовать его ещё лучше. Они знали, что впереди их ждёт множество удивительных существ и открытий, и не могли дождаться следующего совместного путешествия.
+book-text-ian-mountain = Иэн и Рено с нетерпением ждали возможности исследовать горы. Свежий горный воздух и величественные пейзажи обещали незабываемое приключение.
+      Они начали восхождение у подножия горы, пробираясь через густой лес и каменистые участки. Чем выше они поднимались, тем реже становились деревья, открывая захватывающие виды на окружающие вершины и долины.
+      На пути им встретилась бурная река, и Иэн не смог удержаться от желания искупаться. Рено осталась на берегу, внимательно присматривая за своим пушистым другом.
+      Продолжая подъём, они увидели группу горных козлов, стоявших на скалистом выступе. Козлы с любопытством посмотрели на путешественников и убежали.
+      Когда солнце начало садиться, друзья разбили лагерь. Они развели костёр и поджарили зефир, наслаждаясь тихим и спокойным горным вечером.
+      На следующее утро они рано проснулись и продолжили путь. Поднимаясь всё выше, друзья прошли сквозь густую полосу облаков и наконец достигли вершины.
+      Наверху их ждала награда — захватывающий вид на окружающие горы и долины. Они присели и некоторое время молча любовались открывшейся панорамой.
+      Спускаясь обратно, Иэн и Рено понимали, что преодолели серьёзное испытание и создали воспоминания на всю жизнь. Они с воодушевлением обсуждали следующее приключение, ведь в большом мире природы оставалось ещё столько чудес, которые предстояло открыть.
+book-text-ian-city = Иэн и Рено привыкли исследовать дикую природу, но суету большого города им ещё не доводилось испытать. Они с нетерпением ждали приключений среди высоких небоскрёбов и оживлённых улиц.
+      Войдя в город, друзья растерялись от обилия звуков, запахов и впечатлений. В воздухе смешались гудки автомобилей, разговоры людей по телефонам и запах горячих хот-догов с кренделями.
+      Они отправились исследовать улицы, с восхищением разглядывая окружающие небоскрёбы. Им даже удалось незаметно пробраться в одно из зданий и подняться на лифте до самого верхнего этажа.
+      Оттуда открывался потрясающий вид на город, его высотные здания и оживлённые улицы. Внизу сновали самые разные люди и животные — голуби, собаки, кошки, — каждый занимался своими повседневными делами.
+      Спустившись, друзья продолжили прогулку по шумным улицам, лавируя между толпами и переходя оживлённые перекрёстки. В ближайшем парке они даже подружились с группой белок, собиравших остатки еды.
+      В какой-то момент им встретился потерявшийся котёнок, который забрёл слишком далеко от дома. Иэн и Рено знали, что делать: раньше они уже спасали морских животных и помогали заблудившимся туристам. Используя острое обоняние, друзья нашли хозяев котёнка и вернули его обеспокоенной семье.
+      К ночи они устали, но были счастливы после городского приключения. Друзья отправились домой, взволнованно обсуждая все новые впечатления.
+      Иэн и Рено знали, что впереди их ждёт ещё множество приключений, и с нетерпением гадали, куда приведёт их следующее путешествие.
 book-text-ian-arctic = Ian and Renault were no strangers to adventure, having explored everything from mountains to cities. But their latest journey to the Arctic promised to be their most exciting yet.
       As they landed in the frozen tundra, they were greeted by the icy landscape and biting cold. They bundled up in their warmest coats and set out to explore.
       They quickly encountered all sorts of cold-weather animals, from polar bears to penguins to Arctic foxes. They watched in amazement as the animals adapted to their icy environment, with thick fur and sturdy paws to navigate the snow and ice.
