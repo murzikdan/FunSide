@@ -69,32 +69,32 @@ reagent-effect-guidebook-satiate-hunger =
 
 reagent-effect-guidebook-health-change =
     { $chance ->
-        [1] { $исцеляетsorнаноситs ->
-                [исцеляетs] Исцеляет
-                [наноситs] Наносит
+        [1] { $healsordeals ->
+                [heals] Исцеляет
+                [deals] Наносит
                 *[both] изменяет здоровье на
              }
-        *[other] { $исцеляетsorнаноситs ->
-                    [исцеляетs] исцеляет
-                    [наноситs] наносит
+        *[other] { $healsordeals ->
+                    [heals] исцеляет
+                    [deals] наносит
                     *[both] изменяет здоровье на
                  }
     } { $changes }
 
 reagent-effect-guidebook-status-effect =
     { $type ->
-        [добавляет]   { $chance ->
+        [add]   { $chance ->
                     [1] Вызывает
                     *[other] вызывает
                 } {LOC($key)} минимум на {NATURALFIXED($time, 3)} {MANY("second", $time)} с накоплением
-        *[устанавливает]  { $chance ->
+        *[set]  { $chance ->
                     [1] Вызывает
                     *[other] вызывает
                 } {LOC($key)} минимум на {NATURALFIXED($time, 3)} {MANY("second", $time)} без накопления
-        [удаляет]{ $chance ->
+        [remove]{ $chance ->
                     [1] Удаляет
                     *[other] удаляет
-                } {NATURALFIXED($time, 3)} {MANY("second", $time)} of {LOC($key)}
+                } {NATURALFIXED($time, 3)} {MANY("second", $time)} от {LOC($key)}
     }
 
 reagent-effect-guidebook-activate-artifact =
@@ -186,7 +186,7 @@ reagent-effect-guidebook-chem-cause-random-disease =
     { $chance ->
         [1] Вызывает
         *[other] вызывает
-    } болезни { $болезни }
+    } болезни { $diseases }
 
 reagent-effect-guidebook-jittering =
     { $chance ->
@@ -229,7 +229,7 @@ reagent-effect-guidebook-create-gas =
     { $chance ->
         [1] Создаёт
         *[other] создаёт
-    } { $моль } { $моль ->
+    } { $moles } { $moles ->
         [1] моль
         *[other] моль
     } of { $gas }
@@ -396,7 +396,7 @@ reagent-effect-guidebook-plant-robust-harvest =
     { $chance ->
         [1] Повышает
         *[other] повышает
-    } силу растения на {$повышает} до максимума {$limit}. При достижении этой силы растение теряет семена. Порог: {$seedlesstreshold}. Попытка увеличить силу выше {$limit} может с вероятностью 10% снизить урожайность
+    } силу растения на {$increase} до максимума {$limit}. При достижении этой силы растение теряет семена. Порог: {$seedlesstreshold}. Попытка увеличить силу выше {$limit} может с вероятностью 10% снизить урожайность
 
 reagent-effect-guidebook-plant-seeds-add =
     { $chance ->

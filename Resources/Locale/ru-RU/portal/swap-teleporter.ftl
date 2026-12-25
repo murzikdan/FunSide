@@ -10,7 +10,4 @@ swap-teleporter-verb-destroy-link = Разорвать квантовую свя
 
 swap-teleporter-examine-link-present = [color=forestgreen]Устройство связано с другим.[/color] Нажмите Alt и щёлкните, чтобы разорвать квантовую связь.
 swap-teleporter-examine-link-absent = [color=yellow]Устройство сейчас ни с чем не связано.[/color] Используйте его на другом устройстве, чтобы установить квантовую связь.
-swap-teleporter-examine-time-remaining = До окончания перезарядки: [color=purple]{$second} сек.{$second ->
-    [one].
-    *[other]
-}[/color]
+swap-teleporter-examine-time-remaining = До окончания перезарядки: [color=purple]{$second} сек.[/color]

@@ -1,6 +1,6 @@
 trait-name-Blindness = Слепота
 trait-description-Blindness = Вы практически полностью слепы и не можете чётко видеть предметы, находящиеся дальше нескольких метров.
-    [color=red]Это состояние невозможно вылечить.[/color]
+    Полностью вылечить это состояние невозможно: [color=red]лечение не предусмотрено.[/color]
 trait-examined-Blindness = [color=lightblue]Глаза {CAPITALIZE(POSS-ADJ($target))} мутные и расфокусированные. Похоже, {SUBJECT($target)} почти ничего не видит.[/color]
 trait-name-Narcolepsy = Нарколепсия
 trait-description-Narcolepsy = Из-за неврологического расстройства вам трудно контролировать циклы сна и бодрствования.
