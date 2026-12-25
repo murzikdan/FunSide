@@ -1,3 +1,3 @@
 species-name-tajaran = Таяран
-species-name-xelthia = Ксельтия
+species-name-xelthia = Кселтия
 species-name-synth-human = Биосинтетический человек
