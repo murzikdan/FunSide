@@ -19,8 +19,8 @@ public sealed class SpaceAltitudeSystem : EntitySystem
 
         SubscribeLocalEvent<GhostComponent, SpaceAltitudeUpActionEvent>(OnGhostAscend);
         SubscribeLocalEvent<GhostComponent, SpaceAltitudeDownActionEvent>(OnGhostDescend);
-        SubscribeLocalEvent<JetpackComponent, SpaceAltitudeUpActionEvent>(OnJetpackAscend);
-        SubscribeLocalEvent<JetpackComponent, SpaceAltitudeDownActionEvent>(OnJetpackDescend);
+        SubscribeLocalEvent<JetpackUserComponent, SpaceAltitudeUpActionEvent>(OnJetpackAscend);
+        SubscribeLocalEvent<JetpackUserComponent, SpaceAltitudeDownActionEvent>(OnJetpackDescend);
     }
 
     private void OnGhostAscend(EntityUid uid, GhostComponent component, SpaceAltitudeUpActionEvent args)
@@ -41,27 +41,22 @@ public sealed class SpaceAltitudeSystem : EntitySystem
         args.Handled = true;
     }
 
-    private void OnJetpackAscend(EntityUid uid, JetpackComponent component, SpaceAltitudeUpActionEvent args)
+    private void OnJetpackAscend(EntityUid uid, JetpackUserComponent component, SpaceAltitudeUpActionEvent args)
     {
-        if (args.Handled || !IsActiveJetpackUser(uid, args.Performer))
+        if (args.Handled)
             return;
 
-        ChangeAltitude(args.Performer, 1);
+        ChangeAltitude(uid, 1);
         args.Handled = true;
     }
 
-    private void OnJetpackDescend(EntityUid uid, JetpackComponent component, SpaceAltitudeDownActionEvent args)
+    private void OnJetpackDescend(EntityUid uid, JetpackUserComponent component, SpaceAltitudeDownActionEvent args)
     {
-        if (args.Handled || !IsActiveJetpackUser(uid, args.Performer))
+        if (args.Handled)
             return;
 
-        ChangeAltitude(args.Performer, -1);
+        ChangeAltitude(uid, -1);
         args.Handled = true;
-    }
-
-    private bool IsActiveJetpackUser(EntityUid jetpack, EntityUid performer)
-    {
-        return TryComp<JetpackUserComponent>(performer, out var user) && user.Jetpack == jetpack;
     }
 
     private void ChangeAltitude(EntityUid uid, int delta)
