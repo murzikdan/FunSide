@@ -1,3 +1,4 @@
 ### Интерфейс
-# Отображается при подробном осмотре аккумулятора
-examinable-battery-component-examine-detail = Аккумулятор заряжен на [color={$markupPercentColor}]{$percent}%[/color].
+
+# Показывается при подробном осмотре батареи
+examinable-battery-component-examine-detail = Батарея заряжена на [color={$markupPercentColor}]{$percent}%[/color].
