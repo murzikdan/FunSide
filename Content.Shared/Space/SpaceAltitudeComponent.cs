@@ -19,7 +19,7 @@ public sealed partial class SpaceAltitudeComponent : Component
 }
 
 /// <summary>Move one altitude level upward.</summary>
-public sealed partial class SpaceAltitudeUpActionEvent : InstantActionEvent;
+public sealed partial class SpaceAltitudeUpActionEvent : InstantActionEvent { }
 
 /// <summary>Move one altitude level downward.</summary>
-public sealed partial class SpaceAltitudeDownActionEvent : InstantActionEvent;
+public sealed partial class SpaceAltitudeDownActionEvent : InstantActionEvent { }
