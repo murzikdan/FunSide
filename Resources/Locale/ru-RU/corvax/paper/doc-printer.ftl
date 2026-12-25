@@ -862,227 +862,211 @@ doc-text-printer-ordering-special-equipment =
     Должность автора:
 
     Я, (полное имя), занимающий должность (полное название должности), прошу Центральное командование предоставить станции специальное оборудование.
+    Перечень запрашиваемого оборудования:
+
+    Причина запроса:
     =============================================
                                 ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-order-purchase-weapons = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    ORDER FOR WEAPONS PURCHASE
+    ЗАКАЗ НА ЗАКУПКУ ОРУЖИЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the capacity of (full job title), am ordering combat arms and/or combat equipment through the Supply Department.
-    Reason for order:
-
+    Я, (полное имя), в качестве (полное название должности), заказываю боевое оружие и/или боевое снаряжение через отдел снабжения.
+    Причина заказа:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-certificate = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                                        CERTIFICATE OF HONOR
+    ПОЧЁТНАЯ ГРАМОТА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    (Full name), in the position of (full job title), is awarded a certificate of honor for the following merits:
-
+    (Полное имя), занимающий должность (полное название должности), награждается почётной грамотой за следующие заслуги:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-certificate-advanced-training = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-    CERTIFICATE OF PROFESSIONAL DEVELOPMENT
+    СЕРТИФИКАТ О ПРОФЕССИОНАЛЬНОМ РАЗВИТИИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of head of the department (full name of the department), certify that the employee (full name), in the position of (employee's position), has successfully completed the educational course "(course name)" and has been certified.
+    Я, (полное имя), занимающий должность главы отдела (полное название отдела), подтверждаю, что сотрудник (полное имя), занимающий должность (должность сотрудника), успешно прошёл учебный курс «(название курса)» и получил соответствующий сертификат.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-certificate-offense = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                CERTIFICATE OF OFFENSE
+    СВИДЕТЕЛЬСТВО О ПРАВОНАРУШЕНИИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), testify to the offenses/I personally confess to committing the offenses provided for in the articles:
-    (list of articles)
-    Regarding this incident, I can explain the following.
-    Place of the crime:
-    Motives for committing the crime:
-    Against whom the crime was committed:
-    Nature and extent of the harm caused by the crime:
-    Accomplices in the crime:
-    Full chronology of events:
-
+    Я, (полное имя), занимающий должность (полное название должности), свидетельствую о совершении правонарушений/лично признаюсь в совершении правонарушений, предусмотренных следующими статьями:
+    (перечень статей)
+    По данному происшествию могу сообщить следующее:
+    Место преступления:
+    Мотивы совершения преступления:
+    В отношении кого совершено преступление:
+    Характер и размер причинённого вреда:
+    Соучастники преступления:
+    Полная хронология событий:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-death-certificate = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                            DEATH CERTIFICATE
+    СВИДЕТЕЛЬСТВО О СМЕРТИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    Full name of the deceased:
-    Position of the deceased:
-    Race:
-    Gender:
-    Cause of death:
-    Possibility of resuscitation or cloning:
-
+    Полное имя умершего:
+    Должность умершего:
+    Раса:
+    Пол:
+    Причина смерти:
+    Возможность реанимации или клонирования:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-marriage-certificate = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                MARRIAGE CERTIFICATE
+    СВИДЕТЕЛЬСТВО О БРАКЕ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), officiate the marriage between:
-    (Full name), in the position of (full job title)
+    Я, (полное имя), занимающий должность (полное название должности), заключаю брак между:
+    (Полное имя), занимающим должность (полное название должности)
     ⠀...
-    (Full name), in the position of (full job title)
-    After the marriage, the following full names were assigned to the newlyweds:
-
+    (Полное имя), занимающим должность (полное название должности)
+    После заключения брака молодожёнам присвоены следующие полные имена:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-divorce-certificate = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                DIVORCE CERTIFICATE
+    СВИДЕТЕЛЬСТВО О РАЗВОДЕ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), dissolve the marriage between:
-    (Full name), in the position of (full job title)
+    Я, (полное имя), занимающий должность (полное название должности), расторгаю брак между:
+    (Полное имя), занимающим должность (полное название должности)
     ⠀...
-    (Full name), in the position of (full job title)
-    After the dissolution of marriage, the following full names were assigned to the former spouses:
+    (Полное имя), занимающим должность (полное название должности)
+    После расторжения брака бывшим супругам присвоены следующие полные имена:
 
-    The division of property was carried out as follows:
-
+    Раздел имущества произведён следующим образом:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-closing-indictment = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        INDICTMENT
+    ОБВИНИТЕЛЬНОЕ ЗАКЛЮЧЕНИЕ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), authorize the arrest of (full name), in the position of (full job title) on suspicion of committing the following offenses:
+    Я, (полное имя), занимающий должность (полное название должности), разрешаю арестовать (полное имя), занимающего должность (полное название должности), по подозрению в совершении следующих правонарушений:
 
-    During the preliminary investigation, evidence was found indicating the commission of the offense by this person.
-    Direct evidence:
+    В ходе предварительного расследования были обнаружены доказательства, указывающие на причастность данного лица к правонарушению.
+    Прямые доказательства:
 
-    Indirect evidence:
-
+    Косвенные доказательства:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-sentence = 
         ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-        ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+        ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
         ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-        ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+        ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
         ⠀[color=#1b487e]░░░░██░░░████░███[/color]
         =============================================
-                                        VERDICT
+        ПРИГОВОР
         =============================================
-        Time from the start of the shift and date:
-        Document author:
-        Author's position:
+        Время с начала смены и дата:
+        Автор документа:
+        Должность автора:
 
-        I, (full name), in the position of (full job title), render a verdict according to the authority vested in me regarding (full name), in the position of (full job title).
-        This person has violated the following articles of Corporate Law:
-        (list of articles)
-        Taking into account all mitigating and aggravating circumstances, the legal punishment for this person is as follows:
-        (summary term, life imprisonment, or death sentence)
-        Administrative punishment:
-        (demotion, dismissal)
-        The period of detention begins from: (start time of detention)
+        Я, (полное имя), занимающий должность (полное название должности), выношу приговор в пределах предоставленных мне полномочий в отношении (полное имя), занимающего должность (полное название должности).
+        Данное лицо нарушило следующие статьи корпоративного законодательства:
+        (перечень статей)
+        С учётом всех смягчающих и отягчающих обстоятельств назначается следующее наказание:
+        (срок заключения, пожизненное заключение или смертная казнь)
+        Административное наказание:
+        (понижение в должности, увольнение)
+        Срок заключения начинается с: (время начала заключения)
         =============================================
-                                    ⠀          [italic]Place for seals[/italic]
+                                    ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-judgment = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    JUDICIAL DECISION
+    СУДЕБНОЕ РЕШЕНИЕ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), make a decision on the legal proceedings against (full name), in the position of (full job title).
-    Alleged violations:
+    Я, (полное имя), занимающий должность (полное название должности), выношу судебное решение в отношении (полное имя), занимающего должность (полное название должности):
 
-    Decision of the Security Service verdict:
+    Суть решения:
 
-    Time spent in detention prior to legal proceedings:
-
-    This person violated the following articles of Corporate Law:
-    (list of articles)
-    Taking into account all mitigating and aggravating circumstances, the legal punishment for this person is presented as follows:
-    (summary term, life imprisonment, or death sentence)
-    Administrative punishment:
-    (demotion, dismissal)
-    The period of detention begins from:
-    (start time of detention)
-    My decision is justified by (the fact that):
-
+    Основания для вынесения решения:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-statement-health = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
     ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
