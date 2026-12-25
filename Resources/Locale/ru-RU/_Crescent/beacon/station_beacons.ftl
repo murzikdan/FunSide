@@ -1,0 +1,75 @@
+station-beacon-crescent-command = Командование
+station-beacon-crescent-bridge = Мостик
+station-beacon-crescent-cockpit = Кабина пилота
+station-beacon-crescent-office = Офис
+station-beacon-crescent-major = Майор
+station-beacon-crescent-kommissar = Комиссар
+station-beacon-crescent-throne = Трон
+station-beacon-crescent-admiral = Адмирал
+station-beacon-crescent-hoq = ГШ
+station-beacon-crescent-briefing = Брифинг
+station-beacon-crescent-conference = Конференц-зал
+station-beacon-crescent-pdtconsole = Переключатель КПК
+
+station-beacon-crescent-security = Служба безопасности
+station-beacon-crescent-armory = Оружейная
+station-beacon-crescent-gunnery = Артиллерийская
+station-beacon-crescent-ammostorage = Хранилище боеприпасов
+station-beacon-crescent-gunport = Орудийный порт
+station-beacon-crescent-artillery = Артиллерия
+station-beacon-crescent-brig = Бриг
+station-beacon-crescent-checkpoint = Контрольный пункт
+
+station-beacon-crescent-medical = Медицинский отдел
+station-beacon-crescent-medbay = Медблок
+station-beacon-crescent-chemistry = Химическая лаборатория
+station-beacon-crescent-cloning = Клонирование
+station-beacon-crescent-morgue = Морг
+station-beacon-crescent-surgery = Хирургия
+
+station-beacon-crescent-supply = Снабжение
+station-beacon-crescent-cargo = Карго
+station-beacon-crescent-manufacturing = Производство
+station-beacon-crescent-depot = Склад
+station-beacon-crescent-factory = Фабрика
+station-beacon-crescent-logistics = Логистика
+station-beacon-crescent-assembly = Сборка
+station-beacon-crescent-salvage = Утилизация
+station-beacon-crescent-commissary = Столовая
+station-beacon-crescent-dispensary = Аптека
+station-beacon-crescent-deedconsole = Консоль документов
+
+station-beacon-crescent-engineering = Инженерный отдел
+station-beacon-crescent-ame = ДАМ
+station-beacon-crescent-solars = Солнечные панели
+station-beacon-crescent-powermonitoring = Мониторинг питания
+station-beacon-crescent-apc = РЩП
+station-beacon-crescent-smes = СМЭС
+station-beacon-crescent-substation = Подстанция
+station-beacon-crescent-atmospherics = Атмосферный отдел
+station-beacon-crescent-gasminer = Газодобытчик
+station-beacon-crescent-backuppower = Резервное питание
+station-beacon-crescent-gravgen = Генератор гравитации
+station-beacon-crescent-anchor = Якорь
+station-beacon-crescent-shield = Щит
+station-beacon-crescent-mechbay = Мехблок
+
+station-beacon-crescent-service = Сервисный отдел
+station-beacon-crescent-kitchen = Кухня
+station-beacon-crescent-bar = Бар
+station-beacon-crescent-botany = Ботаника
+station-beacon-crescent-janitor = Уборная
+station-beacon-crescent-evastorage = Хранилище EVA
+station-beacon-crescent-shipyard = Верфь
+station-beacon-crescent-dock = Док
+station-beacon-crescent-docking = Стыковка
+station-beacon-crescent-church = Церковь
+station-beacon-crescent-library = Библиотека
+station-beacon-crescent-dorms = Жилые отсеки
+
+station-beacon-crescent-cryosleep = Криосон
+station-beacon-crescent-disposals = Утилизация отходов
+station-beacon-crescent-escapepods = Спасательная капсула
+station-beacon-crescent-tools = Инструменты
+station-beacon-crescent-atm = Банкомат
+station-beacon-crescent-cams = Камеры
