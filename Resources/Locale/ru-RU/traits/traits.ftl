@@ -90,138 +90,108 @@ trait-description-Saturnine = От природы вы угрюмы и уныл�
 trait-name-Sanguine = Жизнерадостность
 trait-description-Sanguine = Вы от природы оптимистичны и жизнерадостны! Ваше настроение постоянно значительно повышено.
 trait-name-WillToLive = Воля к жизни
-trait-description-WillToLive =     Ваша воля к жизни необычайно сильна, поэтому вы сопротивляетесь смерти лучше других.
+trait-description-WillToLive = Ваша воля к жизни необычайно сильна, поэтому вы сопротивляетесь смерти лучше других.
     Порог получения состояния «Мёртв» увеличен на 10 единиц.
 trait-name-WillToDie = Воля к смерти
-trait-description-WillToDie =     Ваша воля к жизни необычайно слаба, поэтому травмы быстрее приводят вас к гибели.
+trait-description-WillToDie = Ваша воля к жизни необычайно слаба, поэтому травмы быстрее приводят вас к гибели.
     Порог получения состояния «Мёртв» уменьшен на 15 единиц.
 trait-name-Tenacity = Стойкость
-trait-description-Tenacity =     Благодаря силе духа, упорству или незаметным бионическим модификациям вы выносливее остальных.
+trait-description-Tenacity = Благодаря силе духа, упорству или незаметным бионическим модификациям вы выносливее остальных.
     Порог перехода в критическое состояние увеличен на 5 единиц.
 trait-name-GlassJaw = Хрупкость
-trait-description-GlassJaw =     Ваше тело более хрупкое, чем у большинства, поэтому вы сильнее подвержены тяжёлым травмам.
+trait-description-GlassJaw = Ваше тело более хрупкое, чем у большинства, поэтому вы сильнее подвержены тяжёлым травмам.
     Порог перехода в критическое состояние уменьшен на 10 единиц.
 trait-name-HighAdrenaline = Повышенный адреналин
-trait-description-HighAdrenaline =     По естественным причинам, из-за генетических изменений или бионических модификаций ваши надпочечники работают активнее.
+trait-description-HighAdrenaline = По естественным причинам, из-за генетических изменений или бионических модификаций ваши надпочечники работают активнее.
     При ранении ваши атаки в ближнем бою и броски наносят до 10% дополнительного урона сверх естественного бонуса от адреналина.
     Стандартный бонус адреналина к урону ближних атак и бросков составляет до 20%.
 trait-name-AdrenalDysfunction = Дисфункция надпочечников
-trait-description-AdrenalDysfunction =     Ваши надпочечники полностью нефункциональны или вовсе отсутствуют.
+trait-description-AdrenalDysfunction = Ваши надпочечники полностью нефункциональны или вовсе отсутствуют.
     При ранении ваши атаки в ближнем бою и броски не получают бонуса от адреналина.
     Стандартный бонус адреналина к урону ближних атак и бросков составляет до 20%.
 trait-name-Masochism = Мазохизм
-trait-description-Masochism =     Вы получаете удовольствие от собственной боли и переносите её легче окружающих.
+trait-description-Masochism = Вы получаете удовольствие от собственной боли и переносите её легче окружающих.
     Вы игнорируете первые 10% штрафа к атакам ближнего боя и броскам, возникающего из-за урона выносливости.
 trait-name-LowPainTolerance = Низкий болевой порог
-trait-description-LowPainTolerance =     Ваша переносимость боли значительно ниже средней, поэтому боль сильнее сковывает вас.
+trait-description-LowPainTolerance = Ваша переносимость боли значительно ниже средней, поэтому боль сильнее сковывает вас.
     При получении урона выносливости урон от ближних атак и бросков дополнительно снижается вплоть до 15%.
 trait-name-Steadfast = Несгибаемость
-trait-description-Steadfast =     Когда другие уже не выдерживают тяжести ран, вы продолжаете неуклонно двигаться вперёд.
+trait-description-Steadfast = Когда другие уже не выдерживают тяжести ран, вы продолжаете неуклонно двигаться вперёд.
     Для большинства видов [color=gray](кроме IPC и рождённых в пустоте)[/color] эта черта изменяет пороги замедления:
     - Замедление на [color=yellow]25%[/color] при [color=red]60[/color] урона заменяется на [color=yellow]17%[/color] при [color=red]70[/color] урона.
     - Замедление на [color=yellow]45%[/color] при [color=red]80[/color] урона заменяется на [color=yellow]30%[/color] при [color=red]90[/color] урона.
 trait-name-Feeble = Слабость
-trait-description-Feeble =     Ваш организм плохо переносит травмы, из-за чего повреждения сильнее влияют на скорость передвижения.
+trait-description-Feeble = Ваш организм плохо переносит травмы, из-за чего повреждения сильнее влияют на скорость передвижения.
     Для большинства видов [color=gray](кроме IPC и рождённых в пустоте)[/color] эта черта изменяет пороги замедления:
     - Замедление на [color=yellow]25%[/color] наступает уже при [color=red]45[/color] урона вместо [color=red]60[/color].
     - Замедление на [color=yellow]54%[/color] наступает при [color=red]65[/color] урона вместо [color=red]80[/color].
 trait-name-MartialArtist = Мастер боевых искусств
-trait-description-MartialArtist =     Вы прошли профессиональную подготовку по рукопашному бою — кулаками, когтями, ногами или зубами.
+trait-description-MartialArtist = Вы прошли профессиональную подготовку по рукопашному бою — кулаками, когтями, ногами или зубами.
     Ваша безоружная атака в ближнем бою теперь считается одиночной [color=orange]мощной атакой[/color] и требует меньшей точности.
     Кроме того, безоружные атаки наносят на [color=yellow]20%[/color] больше урона, выполняются на [color=yellow]25%[/color] быстрее и имеют на [color=yellow]10%[/color] большую дальность.
     Это не влияет на урон, наносимый любым видом вооружённого ближнего боя.
     Профессии [color=#9FED58]Боксёр[/color], [color=#9FED58]Мастер боевых искусств[/color] и [color=#9FED58]Гладиатор[/color] изначально обладают этой чертой.
 -stamina-info = [color=gray]У большинства видов изначально [color=#919039]100 единиц[/color] выносливости и [color=#919039]3 единицы[/color] восстановления выносливости в секунду.[/color]
-trait-name-Vigor = Vigor
-trait-description-Vigor = 
-    Whether by pure determination, fitness, or bionic augmentations, your endurance is enhanced.
-    Your stamina is increased by [color=yellow]10 points[/color].
-    Your stamina regen per second is increased by [color=yellow]0.6 points[/color].
-    Stamina regen now starts [color=lightblue]2.25 seconds[/color] after taking stamina damage, instead of [color=lightblue]3 seconds[/color].
+trait-name-Vigor = Живучесть
+trait-description-Vigor =     Благодаря силе воли, хорошей физической форме или бионическим модификациям ваша выносливость повышена.
+    Запас выносливости увеличен на [color=yellow]10 единиц[/color].
+    Скорость восстановления выносливости увеличена на [color=yellow]0,6 единицы[/color] в секунду.
+    Восстановление выносливости начинается через [color=lightblue]2,25 секунды[/color] после получения урона выносливости вместо [color=lightblue]3 секунд[/color].
     { -stamina-info }
-
-trait-name-Lethargy = Lethargy
-trait-description-Lethargy = 
-    You become tired faster than others, making you more vulnerable to exhaustion and fatigue.
-    Your stamina is decreased by [color=yellow]15 points[/color].
-    Your stamina regen per second is decreased by [color=yellow]0.6 points[/color].
-    Stamina regen now starts [color=lightblue]3.75 seconds[/color] after taking stamina damage, instead of [color=lightblue]3 seconds[/color].
+trait-name-Lethargy = Вялость
+trait-description-Lethargy =     Вы устаёте быстрее остальных и сильнее подвержены истощению.
+    Запас выносливости уменьшен на [color=yellow]15 единиц[/color].
+    Скорость восстановления выносливости уменьшена на [color=yellow]0,6 единицы[/color] в секунду.
+    Восстановление выносливости начинается через [color=lightblue]3,75 секунды[/color] после получения урона выносливости вместо [color=lightblue]3 секунд[/color].
     { -stamina-info }
-
-trait-name-SignLanguage = Sign Language
-trait-description-SignLanguage = 
-    You can understand and use Tau-Ceti Basic Sign Language (TCB-SL).
-    If you are mute for any reason, you can still communicate with sign language.
-
-trait-name-SolCommon = Sol Common
-trait-description-SolCommon = 
-    With its roots in Mandarin Chinese - Common evolved as the official language of the Sol Alliance - with officials working to tie it together with a common tongue.
-    It's spoken by state officials - taught in schools - and spoken by those who either feel a sense of national pride in the Alliance or otherwise fell sway to the culture.
-
-trait-name-NovuNederic = Novu-Nederic
-trait-description-NovuNederic = 
-    Once the language of seafarers and merchants, now the voice of spacers, terraformers, and pioneers.
-    Spoken in the New-Netherlands, this direct and pragmatic trade language carries the sharp consonants and clipped vowels of its old-world roots.
-    Built on centuries of seafaring, land reclamation, and commerce, it thrives among those who shape entire worlds — just as their ancestors shaped the land from the sea.
-
-trait-name-Tradeband = Tradeband
+trait-name-SignLanguage = Язык жестов
+trait-description-SignLanguage =     Вы понимаете и используете базовый язык жестов Тау-Кита (TCB-SL).
+    Если по какой-либо причине вы немы, то всё равно можете общаться с помощью жестов.
+trait-name-SolCommon = Общий язык Сола
+trait-description-SolCommon =     Общий язык вырос из китайского языка путунхуа и со временем стал официальным языком Альянса Сола. Власти стремились объединить население общим наречием.
+    На нём говорят государственные служащие, его преподают в школах. Им пользуются те, кто гордится принадлежностью к Альянсу или проникся его культурой.
+trait-name-NovuNederic = Нову-недерик
+trait-description-NovuNederic =     Когда-то это был язык мореходов и торговцев, а теперь на нём говорят космические путешественники, терраформировщики и первопроходцы.
+    Распространённый в Новых Нидерландах, этот прямолинейный и практичный торговый язык сохранил резкие согласные и краткие гласные своего старого мира.
+    Он сформировался за века мореплавания, осушения земель и торговли и процветает среди тех, кто создаёт целые миры, подобно предкам, отвоёвывавшим сушу у моря.
+trait-name-Tradeband = Торговый язык
 trait-description-Tradeband = [color=green]
-    This is an intermediary language, available for all factions to acquire. Spacers, Independents, TAP and trade-focused roles know this language automatically.[/color]
-    The medium language of Sector Crescent. Rooted in terran Slavic languages, but retrofitted
-    by speakers to accomodate nonhuman vocal chords as well.[color=green]
-    A translator device for this language is available, for all factions, to produce roundstart at a Pristine Microforge.[color]
-
-trait-name-Elyran = Elyran Standard
-trait-description-Elyran = 
-    Elyran Standard is the official tongue of the Republic of Elyra.
-    Constructed using elements of Farsi - Arabic - and Turkish - influence from all three of these languages can be seen throughout its grammar and vocabulary.
-
-trait-name-Voracious = Voracious
-trait-description-Voracious = 
-    Nothing gets between you and your food.
-    Your endless consumption of food and drinks is twice as fast.
-
--terrain-example = [color=gray](e.g. plastic flaps, spider webs, slime puddles, kudzu)[/color]
--slippery-example = [color=gray](e.g. banana peels, water puddles, soap, space lube)[/color]
-
-trait-name-ParkourTraining = Parkour Training
-trait-description-ParkourTraining = 
-    Whether as a hobby, lifestyle, or professional training, you are trained in the discipline of parkour.
-    You climb structures like tables [color=yellow]50%[/color] faster.
-    Slipping leaves you stunned for [color=yellow]30%[/color] shorter. { -slippery-example }
-    You gain a [color=yellow]50%[/color] resistance to slows from difficult terrain. { -terrain-example }
-
-trait-name-BadKnees = Bad Knees
-trait-description-BadKnees = 
-    Whether due to injury, age, or wear and tear, your knees aren't particularly strong or flexible.
-    You climb structures like tables [color=yellow]50%[/color] slower.
-    Slipping leaves you stunned for [color=yellow]40%[/color] longer. { -slippery-example }
-    Difficult terrain slows you down [color=yellow]35%[/color] more. { -terrain-example }
-
-trait-name-Sluggish = Sluggish
-trait-description-Sluggish = 
-    You navigate the world slower than others, perhaps due to a medical condition, inactivity, or age.
-    Your movement speed is decreased by [color=yellow]16%[/color].
-
-trait-name-SnailPaced = Snail-Paced
-trait-description-SnailPaced = 
-    You walk at a snail's pace, perhaps due to a medical condition, mobility impairment, or age.
-    Your movement speed is decreased by [color=yellow]32%[/color].
-
-trait-name-LightStep = Light Step
-trait-description-LightStep = 
-    You move with a gentle step, which makes your footsteps quieter when not wearing any kind of shoes.
-
-trait-name-Swashbuckler = Swashbuckler
-trait-description-Swashbuckler = 
-    You are an expert in swordsmanship, wielding swords, knives, and other blades with unrivaled finesse.
-    Your melee Slash bonus is increased to 35%, but your melee Blunt bonus is reduced to 25%.
-
-trait-name-Spearmaster = Spearmaster
-trait-description-Spearmaster = 
-    You have an outstanding proficiency with spears, wielding them as an extension of your body.
-    Your melee Piercing bonus is increased to 35%, but your melee Blunt bonus is reduced to 25%.
-
+    Это вспомогательный язык, который могут освоить представители любых фракций. Космонавты, независимые, TAP и персонажи торговых профессий знают его автоматически.[/color]
+    Основной язык сектора Кресент. Он основан на земных славянских языках, но со временем был приспособлен
+    носителями для использования нечеловеческими голосовыми аппаратами.[color=green]
+    Переводчик для этого языка доступен всем фракциям: его можно изготовить в безупречном микрокузне уже в начале раунда.[/color]
+trait-name-Elyran = Элиранский стандарт
+trait-description-Elyran =     Элиранский стандарт — официальный язык Республики Элира.
+    Он создан на основе фарси, арабского и турецкого языков; влияние каждого из них заметно в его грамматике и словарном составе.
+trait-name-Voracious = Ненасытность
+trait-description-Voracious =     Ничто не встанет между вами и едой.
+    Вы поглощаете пищу и напитки вдвое быстрее.
+-terrain-example = [color=gray](например, пластиковые завесы, паутина, лужи слизи, кудзу)[/color]
+-slippery-example = [color=gray](например, банановая кожура, лужи воды, мыло, космическая смазка)[/color]
+trait-name-ParkourTraining = Паркур
+trait-description-ParkourTraining =     Вы освоили паркур — как хобби, образ жизни или в ходе профессиональных тренировок.
+    Вы забираетесь на препятствия вроде столов на [color=yellow]50%[/color] быстрее.
+    После падения от скольжения вы оглушены на [color=yellow]30%[/color] меньше. { -slippery-example }
+    Сопротивление замедлению на труднопроходимой местности увеличено на [color=yellow]50%[/color]. { -terrain-example }
+trait-name-BadKnees = Больные колени
+trait-description-BadKnees =     Из-за травм, возраста или износа ваши колени недостаточно крепкие и подвижные.
+    Вы забираетесь на препятствия вроде столов на [color=yellow]50%[/color] медленнее.
+    После падения от скольжения вы оглушены на [color=yellow]40%[/color] дольше. { -slippery-example }
+    Труднопроходимая местность замедляет вас на дополнительные [color=yellow]35%[/color]. { -terrain-example }
+trait-name-Sluggish = Медлительность
+trait-description-Sluggish =     Возможно, из-за состояния здоровья, малоподвижного образа жизни или возраста вы передвигаетесь медленнее остальных.
+    Скорость передвижения снижена на [color=yellow]16%[/color].
+trait-name-SnailPaced = Черепашья скорость
+trait-description-SnailPaced =     Вы передвигаетесь со скоростью улитки — возможно, из-за состояния здоровья, ограниченной подвижности или возраста.
+    Скорость передвижения снижена на [color=yellow]32%[/color].
+trait-name-LightStep = Лёгкая поступь
+trait-description-LightStep =     Вы ступаете настолько мягко, что ваши шаги становятся тише, если на вас не надета обувь.
+trait-name-Swashbuckler = Фехтовальщик
+trait-description-Swashbuckler =     Вы мастерски владеете мечами, ножами и другими клинками, демонстрируя непревзойдённую ловкость.
+    Бонус к рубящему урону в ближнем бою увеличен до 35%, но бонус к дробящему урону снижен до 25%.
+trait-name-Spearmaster = Копейщик
+trait-description-Spearmaster =     Вы превосходно владеете копьями, обращаясь с ними как с продолжением собственного тела.
+    Бонус к колющему урону в ближнем бою увеличен до 35%, но бонус к дробящему урону снижен до 25%.
 trait-name-WeaponsGeneralist = Weapons Generalist
 trait-description-WeaponsGeneralist = 
     You are a jack of all trades with melee weapons, enabling you to be versatile with your weapon arsenal.
