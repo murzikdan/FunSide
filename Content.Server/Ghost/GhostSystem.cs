@@ -163,6 +163,8 @@ namespace Content.Server.Ghost
             // Entity can't see ghosts anymore.
             SetCanSeeGhosts(uid, false);
             _actions.RemoveAction(uid, component.BooActionEntity);
+            _actions.RemoveAction(uid, component.AltitudeUpActionEntity);
+            _actions.RemoveAction(uid, component.AltitudeDownActionEntity);
         }
 
         private void SetCanSeeGhosts(EntityUid uid, bool canSee, EyeComponent? eyeComponent = null)
@@ -194,6 +196,8 @@ namespace Content.Server.Ghost
             component.TimeOfDeath = time;
 
             _actions.AddAction(uid, ref component.BooActionEntity, component.BooAction);
+            _actions.AddAction(uid, ref component.AltitudeUpActionEntity, component.AltitudeUpAction);
+            _actions.AddAction(uid, ref component.AltitudeDownActionEntity, component.AltitudeDownAction);
             _actions.AddAction(uid, ref component.ToggleGhostHearingActionEntity, component.ToggleGhostHearingAction);
             _actions.AddAction(uid, ref component.ToggleLightingActionEntity, component.ToggleLightingAction);
             _actions.AddAction(uid, ref component.ToggleFoVActionEntity, component.ToggleFoVAction);
