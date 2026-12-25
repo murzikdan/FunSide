@@ -1,5 +1,5 @@
 ui-lobby-title = Лобби
-ui-lobby-ahelp-button = Помощь администрации
+ui-lobby-ahelp-button = Ахелп
 ui-lobby-options-button = Настройки
 ui-lobby-leave-button = Покинуть сервер
 ui-lobby-observe-button = Наблюдать
