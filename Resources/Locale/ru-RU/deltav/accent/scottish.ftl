@@ -183,92 +183,92 @@ accent-scottish-words-replace-59 = шоб
 accent-scottish-words-60 = этот
 accent-scottish-words-replace-60 = энтот
 
-accent-scottish-words-61 = have
-accent-scottish-words-replace-61 = hae
+accent-scottish-words-61 = иметь
+accent-scottish-words-replace-61 = имать
 
-accent-scottish-words-62 = are
-accent-scottish-words-replace-62 = be
+accent-scottish-words-62 = являются
+accent-scottish-words-replace-62 = есть-то
 
-accent-scottish-words-63 = is
-accent-scottish-words-replace-63 = be
+accent-scottish-words-63 = есть
+accent-scottish-words-replace-63 = енсть
 
-accent-scottish-words-64 = am
-accent-scottish-words-replace-64 = be
+accent-scottish-words-64 = я есть
+accent-scottish-words-replace-64 = я есь
 
-accent-scottish-words-66 = food
-accent-scottish-words-replace-66 = grub
+accent-scottish-words-66 = еда
+accent-scottish-words-replace-66 = харч
 
-accent-scottish-words-67 = have
-accent-scottish-words-replace-67 = hae
+accent-scottish-words-67 = иметь
+accent-scottish-words-replace-67 = имать
 
-accent-scottish-words-68 = hey
-accent-scottish-words-replace-68 = oi
+accent-scottish-words-68 = эй
+accent-scottish-words-replace-68 = эй-ка
 
-accent-scottish-words-69 = what
-accent-scottish-words-replace-69 = wot
+accent-scottish-words-69 = что
+accent-scottish-words-replace-69 = чё
 
-accent-scottish-words-70 = where
-accent-scottish-words-replace-70 = whaur
+accent-scottish-words-70 = где
+accent-scottish-words-replace-70 = де
 
-accent-scottish-words-71 = when
-accent-scottish-words-replace-71 = wen
+accent-scottish-words-71 = когда
+accent-scottish-words-replace-71 = кода
 
-accent-scottish-words-72 = myself
-accent-scottish-words-replace-72 = mesel
+accent-scottish-words-72 = себя
+accent-scottish-words-replace-72 = сам-себе
 
-accent-scottish-words-73 = himself
-accent-scottish-words-replace-73 = hesel
+accent-scottish-words-73 = себя
+accent-scottish-words-replace-73 = сам
 
-accent-scottish-words-74 = herself
-accent-scottish-words-replace-74 = shesel
+accent-scottish-words-74 = себя
+accent-scottish-words-replace-74 = сама
 
-accent-scottish-words-75 = move
-accent-scottish-words-replace-75 = moev
+accent-scottish-words-75 = двигаться
+accent-scottish-words-replace-75 = шевелиться
 
-accent-scottish-words-76 = moving
-accent-scottish-words-replace-76 = moeven
+accent-scottish-words-76 = двигается
+accent-scottish-words-replace-76 = шевелится
 
-accent-scottish-words-77 = wasn't
-accent-scottish-words-replace-77 = wis'nae
+accent-scottish-words-77 = не был
+accent-scottish-words-replace-77 = небыв
 
-accent-scottish-words-78 = wasnt
-accent-scottish-words-replace-78 = wisnae
+accent-scottish-words-78 = небыл
+accent-scottish-words-replace-78 = небыв
 
-accent-scottish-words-79 = wizard
-accent-scottish-words-replace-79 = wizer
+accent-scottish-words-79 = волшебник
+accent-scottish-words-replace-79 = колдун
 
-accent-scottish-words-80 = fool
-accent-scottish-words-replace-80 = wazzok
+accent-scottish-words-80 = дурак
+accent-scottish-words-replace-80 = балда
 
-accent-scottish-words-81 = have
-accent-scottish-words-replace-81 = hae
+accent-scottish-words-81 = иметь
+accent-scottish-words-replace-81 = имать
 
-accent-scottish-words-82 = for
-accent-scottish-words-replace-82 = fer
+accent-scottish-words-82 = для
+accent-scottish-words-replace-82 = для-то
 
-accent-scottish-words-83 = about
-accent-scottish-words-replace-83 = aboot
+accent-scottish-words-83 = около
+accent-scottish-words-replace-83 = окол
 
-accent-scottish-words-84 = ow
-accent-scottish-words-replace-84 = och
+accent-scottish-words-84 = ой
+accent-scottish-words-replace-84 = ой-ёй
 
-accent-scottish-words-85 = small
-accent-scottish-words-replace-85 = wee
+accent-scottish-words-85 = маленький
+accent-scottish-words-replace-85 = малёхонький
 
-accent-scottish-words-86 = tiny
-accent-scottish-words-replace-86 = tinnae
+accent-scottish-words-86 = крошечный
+accent-scottish-words-replace-86 = крохотулька
 
-accent-scottish-words-87 = baby
-accent-scottish-words-replace-87 = babee
+accent-scottish-words-87 = малыш
+accent-scottish-words-replace-87 = карапуз
 
-accent-scottish-words-88 = after
-accent-scottish-words-replace-88 = efter
+accent-scottish-words-88 = после
+accent-scottish-words-replace-88 = опосля
 
-accent-scottish-words-90 = gonna
-accent-scottish-words-replace-90 = gaun'ae
+accent-scottish-words-90 = собираюсь
+accent-scottish-words-replace-90 = щасбуду
 
-accent-scottish-words-91 = going to
-accent-scottish-words-replace-91 = gaun'ae
+accent-scottish-words-91 = собираюсь
+accent-scottish-words-replace-91 = щасбуду
 
 accent-scottish-words-92 = gone
 accent-scottish-words-replace-92 = gaun
