@@ -1,0 +1,9 @@
+﻿department-NCWL-description = Защищайте интересы главы государства в Тайпане. Попытайтесь вернуть контроль над системой.
+department-NCSP-description = Продавайте свои услуги тому, кто предложит больше. Продолжайте Войну конца.
+department-DSM-description = Исполняйте волю Короны. Подавите Революцию.
+department-SRM-description = Исполняйте божественную волю павшего Святого. Восстановите естественный порядок.
+department-SHI-description = Оптовая торговля и прибыль.
+department-CMM-description = Защищайте простых людей.
+department-TAP-description = Семья кочевников, странствующих среди звёзд.
+department-ATH-description = Фашистский режим из Сола.
+department-Independents-description = Выживание не гарантировано. Не высовывайтесь и держитесь ближе к друзьям.
