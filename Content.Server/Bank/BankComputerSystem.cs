@@ -29,7 +29,7 @@ public sealed class BankComputerSystem : EntitySystem
     private const int MinimumLoan = 1000;
     private const int MaximumLoan = 50000;
     private const int InterestPercent = 15;
-    private static readonly TimeSpan LoanDuration = TimeSpan.FromMinutes(20);
+    private static readonly TimeSpan LoanDuration = TimeSpan.FromHours(1);
     private float _overdueCheckTimer;
 
     public override void Initialize()
