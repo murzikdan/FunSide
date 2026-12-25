@@ -1,6 +1,7 @@
 using Content.Server.Stack;
 using Content.Server.Store.Components;
 using Content.Shared.Bank;
+using Content.Shared.Cuffs.Components;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Interaction;
 using Content.Shared.Mind;
@@ -14,7 +15,7 @@ namespace Content.Server.Bank;
 
 /// <summary>
 /// Банковские операции через компьютер. Деньги выдаются физическими купюрами SpaceCash.
-/// Внесённые купюры в первую очередь погашают задолженность.
+/// Просроченный долг попадает на доску наград; получить выплату можно за задержание должника.
 /// </summary>
 public sealed class BankComputerSystem : EntitySystem
 {
@@ -37,6 +38,7 @@ public sealed class BankComputerSystem : EntitySystem
         SubscribeLocalEvent<BankComputerComponent, ActivatableUIOpenAttemptEvent>(OnUiOpen);
         SubscribeLocalEvent<BankComputerComponent, BankComputerTakeLoanMessage>(OnTakeLoan);
         SubscribeLocalEvent<BankComputerComponent, BankComputerWithdrawMessage>(OnWithdraw);
+        SubscribeLocalEvent<BankComputerComponent, BankComputerClaimBountyMessage>(OnClaimBounty);
         SubscribeLocalEvent<CurrencyComponent, AfterInteractEvent>(OnCashInserted);
     }
 
@@ -63,17 +65,35 @@ public sealed class BankComputerSystem : EntitySystem
 
     private void UpdateOverdue(BankAccountComponent account)
     {
-        if (account.Debt <= 0 || account.Bounty > 0 || _timing.CurTime < account.LoanDueAt)
+        if (account.Debt <= 0 || account.Bounty > 0 || account.BountyClaimed ||
+            _timing.CurTime < account.LoanDueAt)
             return;
 
-        // После окончания срока система автоматически назначает награду,
-        // равную оставшейся задолженности.
         account.Bounty = account.Debt;
+    }
+
+    private List<BankBountyEntry> GetActiveBounties(EntityUid excludedMind)
+    {
+        var result = new List<BankBountyEntry>();
+        var query = EntityQueryEnumerator<BankAccountComponent, MindComponent>();
+
+        while (query.MoveNext(out var mindUid, out var account, out var mind))
+        {
+            UpdateOverdue(account);
+            if (mindUid == excludedMind || account.Bounty <= 0 ||
+                mind.CurrentEntity is not { } body ||
+                !TryComp<MetaDataComponent>(body, out var metadata))
+                continue;
+
+            result.Add(new BankBountyEntry(GetNetEntity(body), metadata.EntityName, account.Bounty));
+        }
+
+        return result;
     }
 
     private void UpdateUi(EntityUid computer, EntityUid user)
     {
-        if (!TryGetAccount(user, out _, out var account))
+        if (!TryGetAccount(user, out var mind, out var account))
             return;
 
         var remaining = account.Debt > 0
@@ -81,7 +101,8 @@ public sealed class BankComputerSystem : EntitySystem
             : 0;
 
         _ui.SetUiState(computer, BankComputerUiKey.Key,
-            new BankComputerUiState(account.Balance, account.Debt, account.Bounty, remaining));
+            new BankComputerUiState(account.Balance, account.Debt, account.Bounty, remaining,
+                GetActiveBounties(mind)));
     }
 
     private void OnTakeLoan(EntityUid uid, BankComputerComponent component, BankComputerTakeLoanMessage args)
@@ -103,6 +124,7 @@ public sealed class BankComputerSystem : EntitySystem
         account.Debt = repayment;
         account.LoanDueAt = _timing.CurTime + LoanDuration;
         account.Bounty = 0;
+        account.BountyClaimed = false;
 
         _popup.PopupEntity(Loc.GetString("bank-computer-loan-approved", ("amount", amount)), uid, args.Actor);
         UpdateUi(uid, args.Actor);
@@ -146,6 +168,7 @@ public sealed class BankComputerSystem : EntitySystem
         {
             account.LoanDueAt = TimeSpan.Zero;
             account.Bounty = 0;
+            account.BountyClaimed = false;
         }
 
         account.Balance += deposited - repayment;
@@ -154,5 +177,25 @@ public sealed class BankComputerSystem : EntitySystem
 
         _popup.PopupEntity(Loc.GetString("bank-computer-cash-deposited", ("amount", deposited)), computer, args.User);
         UpdateUi(computer, args.User);
+    }
+
+    private void OnClaimBounty(EntityUid uid, BankComputerComponent component, BankComputerClaimBountyMessage args)
+    {
+        if (!TryGetEntity(args.Target, out var targetBody) || targetBody is not { } body ||
+            !TryComp<CuffableComponent>(body, out var cuffs) || cuffs.CuffedHandCount <= 0 ||
+            !_mind.TryGetMind(body, out var debtorMind, out _) ||
+            !TryComp<BankAccountComponent>(debtorMind, out var debtorAccount) ||
+            debtorAccount.Bounty <= 0 || debtorAccount.BountyClaimed ||
+            !TryGetAccount(args.Actor, out var hunterMind, out var hunterAccount) ||
+            hunterMind == debtorMind)
+            return;
+
+        var reward = debtorAccount.Bounty;
+        debtorAccount.Bounty = 0;
+        debtorAccount.BountyClaimed = true;
+        hunterAccount.Balance += reward;
+
+        _popup.PopupEntity(Loc.GetString("bank-computer-bounty-paid", ("amount", reward)), uid, args.Actor);
+        UpdateUi(uid, args.Actor);
     }
 }
