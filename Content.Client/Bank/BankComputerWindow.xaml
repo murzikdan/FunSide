@@ -1,0 +1,27 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                       xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                       Title="{Loc 'bank-computer-window-title'}"
+                       Resizable="False"
+                       SetSize="460 390"
+                       MinSize="460 390">
+    <BoxContainer Orientation="Vertical" Margin="12" SeparationOverride="8">
+        <Label Name="BalanceLabel" Text="Баланс: —" />
+        <Label Name="DebtLabel" Text="Задолженность: —" />
+        <Label Name="DueLabel" Text="" />
+        <Label Name="BountyLabel" Text="" />
+        <controls:Separator StyleClasses="LowDivider" />
+        <Label Text="Оформить кредит (15% комиссии, срок — 20 минут)" />
+        <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+            <Button Name="Loan1000" Text="{Loc 'bank-computer-take-1000'}" />
+            <Button Name="Loan5000" Text="{Loc 'bank-computer-take-5000'}" />
+        </BoxContainer>
+        <Button Name="Loan10000" Text="{Loc 'bank-computer-take-10000'}" />
+        <controls:Separator StyleClasses="LowDivider" />
+        <Label Text="Вывод наличных" />
+        <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+            <Button Name="Withdraw1000" Text="{Loc 'bank-computer-withdraw-1000'}" />
+            <Button Name="Withdraw5000" Text="{Loc 'bank-computer-withdraw-5000'}" />
+        </BoxContainer>
+        <Label Text="{Loc 'bank-computer-deposit-hint'}" />
+    </BoxContainer>
+</controls:FancyWindow>
