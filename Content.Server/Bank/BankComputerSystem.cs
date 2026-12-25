@@ -30,6 +30,7 @@ public sealed class BankComputerSystem : EntitySystem
     private const int MaximumLoan = 50000;
     private const int InterestPercent = 15;
     private static readonly TimeSpan LoanDuration = TimeSpan.FromMinutes(20);
+    private float _overdueCheckTimer;
 
     public override void Initialize()
     {
@@ -40,6 +41,20 @@ public sealed class BankComputerSystem : EntitySystem
         SubscribeLocalEvent<BankComputerComponent, BankComputerWithdrawMessage>(OnWithdraw);
         SubscribeLocalEvent<BankComputerComponent, BankComputerClaimBountyMessage>(OnClaimBounty);
         SubscribeLocalEvent<CurrencyComponent, AfterInteractEvent>(OnCashInserted);
+    }
+
+    public override void Update(float frameTime)
+    {
+        base.Update(frameTime);
+
+        _overdueCheckTimer += frameTime;
+        if (_overdueCheckTimer < 1f)
+            return;
+
+        _overdueCheckTimer = 0f;
+        var query = EntityQueryEnumerator<BankAccountComponent>();
+        while (query.MoveNext(out var _, out var account))
+            UpdateOverdue(account);
     }
 
     private void OnUiOpen(EntityUid uid, BankComputerComponent component, ActivatableUIOpenAttemptEvent args)
