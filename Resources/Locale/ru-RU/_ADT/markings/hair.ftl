@@ -1,2 +1,2 @@
-marking-ADTAllShavedFemale = Аккуратно выбритая причёска
+marking-ADTAllShavedFemale = Аккуратная укладка
 marking-ADTAllhonor = Честь

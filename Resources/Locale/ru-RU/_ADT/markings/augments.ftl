@@ -1,4 +1,4 @@
-marking-Malstrem = Маэльстрём
-marking-Malstrem-malstrem = Маэльстрём
+marking-Malstrem = Мальстрём
+marking-Malstrem-malstrem = Мальстрём
 marking-Beholder = Наблюдатель
 marking-Beholder-beholder = Наблюдатель
