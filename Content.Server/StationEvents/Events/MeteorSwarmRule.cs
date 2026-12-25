@@ -2,6 +2,7 @@ using System.Numerics;
 using Content.Server.GameTicking.Rules.Components;
 using Content.Server.StationEvents.Components;
 using Content.Shared.GameTicking.Components;
+using Content.Shared.Space;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Physics.Components;
@@ -105,6 +106,17 @@ namespace Content.Server.StationEvents.Events
 
                 var spawnPosition = new MapCoordinates(position, mapId);
                 var meteor = Spawn("MeteorLarge", spawnPosition);
+
+                // Natural meteor waves use several height bands instead of all sharing the station plane.
+                // Keep zero reserved for the normal gameplay plane.
+                var minimumAltitude = Math.Min(component.MinimumMeteorAltitude, component.MaximumMeteorAltitude);
+                var maximumAltitude = Math.Max(component.MinimumMeteorAltitude, component.MaximumMeteorAltitude);
+                var altitude = RobustRandom.Next(minimumAltitude, maximumAltitude + 1);
+                if (altitude == 0)
+                    altitude = maximumAltitude > 0 ? 1 : -1;
+
+                EnsureComp<SpaceAltitudeComponent>(meteor).Level = altitude;
+
                 var physics = EntityManager.GetComponent<PhysicsComponent>(meteor);
                 _physics.SetBodyStatus(meteor, physics, BodyStatus.InAir);
                 _physics.SetLinearDamping(meteor, physics, 0f);
