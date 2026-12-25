@@ -351,74 +351,74 @@ accent-scottish-words-replace-122 = да к тому ж
 accent-scottish-words-123 = над
 accent-scottish-words-replace-123 = поверх
 
-accent-scottish-words-125 = human
-accent-scottish-words-replace-125 = hyooman
+accent-scottish-words-125 = человек
+accent-scottish-words-replace-125 = человечек
 
-accent-scottish-words-126 = dwarf
-accent-scottish-words-replace-126 = dorf
+accent-scottish-words-126 = дворф
+accent-scottish-words-replace-126 = дворфяра
 
-accent-scottish-words-127 = slime
-accent-scottish-words-replace-127 = oozi
+accent-scottish-words-127 = слизь
+accent-scottish-words-replace-127 = сопля
 
-accent-scottish-words-128 = rat
-accent-scottish-words-replace-128 = raki
+accent-scottish-words-128 = крыса
+accent-scottish-words-replace-128 = крысёныш
 
-accent-scottish-words-129 = arachnid
-accent-scottish-words-replace-129 = aranaki
+accent-scottish-words-129 = арахнид
+accent-scottish-words-replace-129 = паучара
 
-accent-scottish-words-130 = spider
-accent-scottish-words-replace-130 = hisser
+accent-scottish-words-130 = паук
+accent-scottish-words-replace-130 = паукан
 
-accent-scottish-words-131 = isn't
-accent-scottish-words-replace-131 = be'nae
+accent-scottish-words-131 = не является
+accent-scottish-words-replace-131 = не-а
 
-accent-scottish-words-132 = aren't
-accent-scottish-words-replace-132 = be'nae
+accent-scottish-words-132 = не являются
+accent-scottish-words-replace-132 = не-а
 
-accent-scottish-words-133 = ain't
-accent-scottish-words-replace-133 = be'nae
+accent-scottish-words-133 = не
+accent-scottish-words-replace-133 = не-а
 
-accent-scottish-words-134 = isnt
-accent-scottish-words-replace-134 = benae
+accent-scottish-words-134 = неявляется
+accent-scottish-words-replace-134 = не-а
 
-accent-scottish-words-135 = arent
-accent-scottish-words-replace-135 = benae
+accent-scottish-words-135 = неявляются
+accent-scottish-words-replace-135 = не-а
 
-accent-scottish-words-136 = aint
-accent-scottish-words-replace-136 = benae
+accent-scottish-words-136 = неа
+accent-scottish-words-replace-136 = не-а
 
-accent-scottish-words-137 = zombie
-accent-scottish-words-replace-137 = rotter
+accent-scottish-words-137 = зомби
+accent-scottish-words-replace-137 = ходячий
 
-accent-scottish-words-138 = zomb
-accent-scottish-words-replace-138 = rotter
+accent-scottish-words-138 = зомб
+accent-scottish-words-replace-138 = ходячий
 
-accent-scottish-words-139 = clown
-accent-scottish-words-replace-139 = honki
+accent-scottish-words-139 = клоун
+accent-scottish-words-replace-139 = скоморох
 
-accent-scottish-words-140 = cluwn
-accent-scottish-words-replace-140 = hunki
+accent-scottish-words-140 = клуун
+accent-scottish-words-replace-140 = скоморох
 
-accent-scottish-words-141 = carp
-accent-scottish-words-replace-141 = fin
+accent-scottish-words-141 = карп
+accent-scottish-words-replace-141 = карпик
 
-accent-scottish-words-142 = crusher
-accent-scottish-words-replace-142 = axe
+accent-scottish-words-142 = крушитель
+accent-scottish-words-replace-142 = ломатель
 
-accent-scottish-words-143 = coward
-accent-scottish-words-replace-143 = leaflover
+accent-scottish-words-143 = трус
+accent-scottish-words-replace-143 = трусишка
 
-accent-scottish-words-144 = idiot
-accent-scottish-words-replace-144 = eejit
+accent-scottish-words-144 = идиот
+accent-scottish-words-replace-144 = кретин
 
-accent-scottish-words-145 = stupid
-accent-scottish-words-replace-145 = diteit
+accent-scottish-words-145 = тупой
+accent-scottish-words-replace-145 = дубовый
 
-accent-scottish-words-146 = officer
-accent-scottish-words-replace-146 = bobby
+accent-scottish-words-146 = офицер
+accent-scottish-words-replace-146 = служивый
 
-accent-scottish-words-147 = seccie
-accent-scottish-words-replace-147 = bobby
+accent-scottish-words-147 = секьюрити
+accent-scottish-words-replace-147 = служивый
 
 accent-scottish-words-148 = a
 accent-scottish-words-replace-148 = ae
