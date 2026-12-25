@@ -1,0 +1,10 @@
+marking-VoxBeak = Клюв вокса
+marking-VoxLArmScales = Левая рука вокса
+marking-VoxLFootScales = Левая ступня вокса
+marking-VoxLHandScales = Левая кисть вокса
+marking-VoxLLegScales = Левая нога вокса
+marking-VoxRArmScales = Правая рука вокса
+marking-VoxRFootScales = Правая ступня вокса
+marking-VoxRHandScales = Правая кисть вокса
+marking-VoxRLegScales = Правая нога вокса
+marking-VoxTail = Хвост вокса
