@@ -210,213 +210,205 @@ doc-text-printer-disposal-report =
                                 ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-application-appointment-interim = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR ACTING APPOINTMENT
+ЗАЯВЛЕНИЕ О НАЗНАЧЕНИИ ИСПОЛНЯЮЩИМ ОБЯЗАННОСТИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the approval of my appointment as Acting Head of (full department name)/Captain.
-    Upon assuming the position, I undertake to follow the Standard Operating Procedures and, until the arrival of the Head of (full department name)/Captain from Central Command, ensure order and management of the department, as well as the safekeeping of valuable items and equipment entrusted to me.
+    Я, (полное имя), занимающий должность (полное название должности), прошу утвердить моё назначение исполняющим обязанности главы (полное название отдела)/капитана.
+    Вступая в должность, обязуюсь соблюдать стандартные операционные процедуры и до прибытия главы (полное название отдела)/капитана с Центрального командования обеспечивать порядок и управление отделом, а также сохранность доверенных мне ценных предметов и оборудования.
 
-    Upon the arrival of the Head of the department/Captain from Central Command, I undertake to return elevated access, valuable items, and equipment.
+    После прибытия главы отдела/капитана с Центрального командования обязуюсь вернуть расширенный доступ, ценные предметы и оборудование.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-application-employment = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        JOB APPLICATION
+ЗАЯВЛЕНИЕ О ПРИЁМЕ НА РАБОТУ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the current position of (full job title), request to be appointed as an employee of (department name) in the position of (full job title).
-    I undertake to follow the department's Standard Operating Procedures. I undertake to return the department's work equipment and gear upon transfer.
+    Я, (полное имя), занимающий должность (полное название должности), прошу принять меня на работу в (название отдела) на должность (полное название должности).
+    Обязуюсь соблюдать стандартные операционные процедуры отдела. В случае перевода обязуюсь вернуть рабочее оборудование и снаряжение отдела.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-letter-resignation = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        RESIGNATION LETTER
+ЗАЯВЛЕНИЕ ОБ УВОЛЬНЕНИИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the current position of (full job title), want to resign from the department (department name) for the reason (reason).
-    I undertake to pay the fine stipulated by the terms of the termination of the fixed-term/permanent contract, at the Central Command station.
+    Я, (полное имя), занимающий должность (полное название должности), желаю уволиться из отдела (название отдела) по причине (причина).
+    Обязуюсь выплатить штраф, предусмотренный условиями расторжения срочного/бессрочного контракта, на станции Центрального командования.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-application-access = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR ACCESS
+ЗАЯВЛЕНИЕ НА ПОЛУЧЕНИЕ ДОСТУПА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the following accesses:
+    Я, (полное имя), занимающий должность (полное название должности), прошу предоставить следующие уровни доступа:
 
-    Reason for obtaining elevated access:
-
+    Причина необходимости расширенного доступа:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-application-equipment = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR EQUIPMENT ACQUISITION
+ЗАЯВЛЕНИЕ НА ПОЛУЧЕНИЕ ОБОРУДОВАНИЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the issuance of the following department equipment (department name)/personal equipment:
+    Я, (полное имя), занимающий должность (полное название должности), прошу выдать следующее оборудование отдела (название отдела)/личное оборудование:
 
-    Reason for obtaining equipment:
-
+    Причина необходимости получения оборудования:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-appeal = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                            ADDRESS
+ОБРАЩЕНИЕ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the consideration of (full name), in the position of (full job title), for my address.
-    Content of the address:
+    Я, (полное имя), занимающий должность (полное название должности), прошу рассмотреть обращение к (полное имя), занимающему должность (полное название должности).
+    Содержание обращения:
 
-    Reasons for writing it:
-
+    Причины обращения:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-evacuation-shuttle-request = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR EVACUATION SHUTTLE
+ЗАПРОС ЭВАКУАЦИОННОГО ШАТТЛА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    Dear Central Command! I, (full name), in the position of (full job title), request the initiation of evacuation protocols and the dispatch of an evacuation shuttle, having decided to end the shift.
-    Reason for ending the shift:
-
+    Уважаемое Центральное командование! Я, (полное имя), занимающий должность (полное название должности), прошу запустить протоколы эвакуации и отправить эвакуационный шаттл, поскольку принял решение завершить смену.
+    Причина завершения смены:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-shuttle-registration-request = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        REQUEST FOR SHUTTLE REGISTRATION
+ЗАЯВЛЕНИЕ О РЕГИСТРАЦИИ ШАТТЛА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the registration of the shuttle in the NanoTrasen system for identification.
-    Shuttle dimensions:
+    Я, (полное имя), занимающий должность (полное название должности), прошу зарегистрировать шаттл в системе NanoTrasen для его идентификации.
+    Габариты шаттла:
 
-    Shuttle class:
+    Класс шаттла:
 
-    Responsible for construction:
+    Ответственный за постройку:
 
-    Requested name:
-
+    Запрашиваемое название:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-request-call-members-central-committee-dso = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR CALLING MEMBERS OF THE CENTRAL COMMITTEE
+ЗАПРОС НА ВЫЗОВ ЧЛЕНОВ ЦЕНТРАЛЬНОГО КОМИТЕТА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the consideration for calling to the station:
+    Я, (полное имя), занимающий должность (полное название должности), прошу рассмотреть вопрос о вызове на станцию:
 
-    Reason for the call:
-
+    Причина вызова:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-request-to-establish-threat-level = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR THREAT LEVEL ASSESSMENT
+ЗАПРОС НА УСТАНОВЛЕНИЕ УРОВНЯ УГРОЗЫ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the consideration for the establishment of a threat level at the station:
+    Я, (полное имя), занимающий должность (полное название должности), прошу рассмотреть вопрос об установлении на станции следующего уровня угрозы:
 
-    Reason for code establishment:
-
+    Причина установления кода:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-request-change-salary = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            REQUEST FOR SALARY CHANGE
+ЗАПРОС НА ИЗМЕНЕНИЕ ЗАРАБОТНОЙ ПЛАТЫ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the consideration for an increase/decrease in salary by (amount or percentage) for the employee (full name) in the position of (full job title)/department (department name)/current shift.
-    Reason for the increase/decrease in salary:
-
+    Я, (полное имя), занимающий должность (полное название должности), прошу рассмотреть вопрос об увеличении/уменьшении заработной платы сотрудника (полное имя), занимающего должность (полное название должности)/отдел (название отдела)/текущая смена, на (сумма или процент).
+    Причина увеличения/уменьшения заработной платы:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-request-for-non-listed-employment = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
     ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
