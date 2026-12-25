@@ -1,0 +1,16 @@
+bank-computer-existing-debt = У вас уже есть непогашенный кредит.
+bank-computer-loan-approved = Кредит на {$amount} кредитов одобрен.
+bank-computer-insufficient-funds = На банковском счёте недостаточно средств.
+bank-computer-cash-deposited = Внесено {$amount} кредитов. Средства направлены на погашение долга.
+bank-computer-window-title = Банковская система
+bank-computer-balance = Баланс: {$amount} кредитов
+bank-computer-debt = Задолженность: {$amount} кредитов
+bank-computer-bounty = Награда за просрочку: {$amount} кредитов
+bank-computer-due = До срока погашения: {$seconds} сек.
+bank-computer-no-debt = Активных кредитов нет.
+bank-computer-take-1000 = Взять кредит 1 000
+bank-computer-take-5000 = Взять кредит 5 000
+bank-computer-take-10000 = Взять кредит 10 000
+bank-computer-withdraw-1000 = Снять 1 000
+bank-computer-withdraw-5000 = Снять 5 000
+bank-computer-deposit-hint = Используйте пачку наличных на компьютере, чтобы внести деньги и погасить долг.
