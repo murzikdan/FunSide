@@ -1,0 +1,6 @@
+capturepoint-grace-period-fail = Точка ещё не завершила подготовку. Попробуйте позже. И как вы вообще сюда попали?
+capturepoint-same-faction-fail = Ваша фракция уже захватывает эту точку.
+shipnode-grace-period-fail = База данных клонирования тихо гудит. Пока вам не следует её трогать.
+shipnode-same-faction-fail = Это база данных клонирования вашей фракции. Защитите её!
+shipnode-defusing = Обезвреживание...
+shipnode-sabotaging = Саботаж...
