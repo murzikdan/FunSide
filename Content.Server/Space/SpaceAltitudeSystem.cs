@@ -1,17 +1,25 @@
+using System.Numerics;
 using Content.Shared.Ghost;
 using Content.Shared.Movement.Components;
 using Content.Shared.Space;
+using Robust.Server.GameObjects;
+using Robust.Shared.Physics.Components;
+using Robust.Shared.Physics.Systems;
 
 namespace Content.Server.Space;
 
 /// <summary>
-/// Server-authoritative altitude controls for ghosts and active jetpack users.
-/// Height remains gameplay metadata; this does not add Z physics to RobustToolbox.
+/// Server-authoritative altitude controls for ghosts, active jetpack users,
+/// and the space grappling hook. Height is gameplay metadata, not engine Z physics.
 /// </summary>
 public sealed class SpaceAltitudeSystem : EntitySystem
 {
     private const int MinimumAltitude = -10;
     private const int MaximumAltitude = 10;
+    private const float GrapplePullStrength = 8f;
+
+    [Dependency] private readonly TransformSystem _transform = default!;
+    [Dependency] private readonly SharedPhysicsSystem _physics = default!;
 
     public override void Initialize()
     {
@@ -21,6 +29,7 @@ public sealed class SpaceAltitudeSystem : EntitySystem
         SubscribeLocalEvent<GhostComponent, SpaceAltitudeDownActionEvent>(OnGhostDescend);
         SubscribeLocalEvent<JetpackUserComponent, SpaceAltitudeUpActionEvent>(OnJetpackAscend);
         SubscribeLocalEvent<JetpackUserComponent, SpaceAltitudeDownActionEvent>(OnJetpackDescend);
+        SubscribeLocalEvent<SpaceGrapplingHookActionEvent>(OnGrapplingHook);
     }
 
     private void OnGhostAscend(EntityUid uid, GhostComponent component, SpaceAltitudeUpActionEvent args)
@@ -57,6 +66,37 @@ public sealed class SpaceAltitudeSystem : EntitySystem
 
         ChangeAltitude(uid, -1);
         args.Handled = true;
+    }
+
+    private void OnGrapplingHook(SpaceGrapplingHookActionEvent args)
+    {
+        if (args.Handled || args.Performer == args.Target ||
+            !TryComp<SpaceAltitudeComponent>(args.Target, out var targetAltitude))
+            return;
+
+        var targetPosition = _transform.GetWorldPosition(args.Target);
+        var userPosition = _transform.GetWorldPosition(args.Performer);
+        var offset = targetPosition - userPosition;
+
+        // The target action already validates visibility and range. Keep a second
+        // server-side sanity check so stale or invalid targets cannot be pulled to.
+        if (offset.LengthSquared() < 0.01f || offset.LengthSquared() > 64f)
+            return;
+
+        ChangeAltitude(args.Performer, targetAltitude.Level - GetAltitude(args.Performer));
+
+        if (TryComp<PhysicsComponent>(args.Performer, out var physics))
+        {
+            var direction = Vector2.Normalize(offset);
+            _physics.ApplyLinearImpulse(args.Performer, direction * physics.Mass * GrapplePullStrength, body: physics);
+        }
+
+        args.Handled = true;
+    }
+
+    private int GetAltitude(EntityUid uid)
+    {
+        return TryComp<SpaceAltitudeComponent>(uid, out var altitude) ? altitude.Level : 0;
     }
 
     private void ChangeAltitude(EntityUid uid, int delta)
