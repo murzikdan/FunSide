@@ -36,75 +36,59 @@ trait-name-Hemophilia = Гемофилия
 trait-description-Hemophilia = Способность вашего организма образовывать тромбы нарушена.
     Вы истекаете кровью вдвое дольше, у вас легко появляются синяки, а получаемый урон от тупых ударов увеличен на 10%.
 trait-name-Paracusia = Слуховые галлюцинации
-trait-description-Paracusia =     Трудности жизни в глубоком космосе привели к хроническим и частым слуховым галлюцинациям.
+trait-description-Paracusia = Трудности жизни в глубоком космосе привели к хроническим и частым слуховым галлюцинациям.
     Вы слышите звуки, которых на самом деле не существует.
 trait-name-PirateAccent = Пиратский акцент
-trait-description-PirateAccent =     Общение с космическими пиратами или увлечение их культурой повлияло на вашу речь.
+trait-description-PirateAccent = Общение с космическими пиратами или увлечение их культурой повлияло на вашу речь.
     Теперь вы разговариваете так, как принято среди пиратов.
 trait-name-Accentless = Без акцента
-trait-description-Accentless =     Возможно, вы выросли в изоляции от других представителей своего вида.
+trait-description-Accentless = Возможно, вы выросли в изоляции от других представителей своего вида.
     Поэтому у вас отсутствует характерный для вашей расы акцент.
 trait-name-FrontalLisp = Межзубный шепелявый выговор
-trait-description-FrontalLisp =     Особенность развития речи заставляет вас произносить звуки «с» и «з» подобно английскому «th».
+trait-description-FrontalLisp = Особенность развития речи заставляет вас произносить звуки «с» и «з» подобно английскому «th».
     Иными словами, вы шепелявите.
 trait-name-Stutter = Заикание
-trait-description-Stutter =     Из-за речевого расстройства, тревоги или стресса вы часто запинаетесь во время разговора.
+trait-description-Stutter = Из-за речевого расстройства, тревоги или стресса вы часто запинаетесь во время разговора.
 trait-name-Southern = Южный говор
-trait-description-Southern =     У вас своеобразная манера речи с характерной южной протяжностью.
+trait-description-Southern = У вас своеобразная манера речи с характерной южной протяжностью.
 trait-name-GermanAccent = Немецкий акцент
-trait-description-GermanAccent =     Вы говорите с немецким акцентом.
+trait-description-GermanAccent = Вы говорите с немецким акцентом.
 trait-name-RussianAccent = Русский акцент
-trait-description-RussianAccent =     Вы говорите с русским акцентом.
+trait-description-RussianAccent = Вы говорите с русским акцентом.
 trait-name-FrenchAccent = Французский акцент
-trait-description-FrenchAccent =     Вы говорите с французским акцентом.
+trait-description-FrenchAccent = Вы говорите с французским акцентом.
 trait-name-ItalianAccent = Итальянский акцент
-trait-description-ItalianAccent =     Вы говорите с итальянским акцентом.
+trait-description-ItalianAccent = Вы говорите с итальянским акцентом.
 trait-name-SpanishAccent = Испанский акцент
-trait-description-SpanishAccent =     Вы говорите с испанским акцентом.
-trait-name-Snoring = Snoring
-trait-description-Snoring = You tend to snore loudly while sleeping.
-
-trait-name-CPRTraining = CPR Training
-trait-description-CPRTraining = At some point in your life, you have received training in how to perform CPR.
-                                This trait is automatically given for free to medical doctors, and is intended for non-medical characters
-
-trait-name-Nearsighted = Nearsighted
-trait-description-Nearsighted = Your eyes are not what they once were, you have difficulty seeing things far away without corrective glasses.
-
-trait-name-NormalVisionHarpy = Trichromat Modification
-trait-description-NormalVisionHarpy = 
-    Your eyes have been modified by means of advanced medicine to see in the standard colors of Red, Green, and Blue.
-    You do not have the usual vision anomaly that your species may possess.
-
-trait-name-SkeletonAccent = Skeleton Accent
-trait-description-SkeletonAccent = You have a humerus skeleton accent that will rattle others to the bone!
-
-trait-name-NormalVision = Trichromat Modification
-trait-description-NormalVision = 
-    Your eyes have been modified by means of advanced medicine to see in the standard colors of Red, Green, and Blue.
-    You do not have the usual vision anomaly that your species may possess.
-
-trait-name-Thieving = Thieving
-trait-description-Thieving = 
-    You are deft with your hands, and talented at convincing people of their belongings.
-    You can identify pocketed items, steal them quieter, and steal ~33% faster.
-
-trait-name-ForeignerLight = Foreigner (light)
-trait-description-ForeignerLight = 
-    You struggle to learn this station's primary language, and as such, cannot speak it. You can, however, comprehend what others say in that language.
-    To help you overcome this obstacle, you are equipped with a translator that helps you speak in this station's primary language.
-
-trait-name-Foreigner = Foreigner
-trait-description-Foreigner = 
-    For one reason or another you do not speak this station's primary language.
-    Instead, you have a translator issued to you that only you can use.
-
-trait-name-Saturnine = Saturnine
-trait-description-Saturnine = You are naturally dour and morose. Your mood is permanently decreased by a large amount.
-
-trait-name-Sanguine = Sanguine
-trait-description-Sanguine = You are naturally upbeat and cheerful! Your mood is permanently increased by a large amount.
-
+trait-description-SpanishAccent = Вы говорите с испанским акцентом.
+trait-name-Snoring = Храп
+trait-description-Snoring =     Вы склонны громко храпеть во сне.
+trait-name-CPRTraining = Обучение сердечно-лёгочной реанимации
+trait-description-CPRTraining =     Когда-то в жизни вы прошли обучение сердечно-лёгочной реанимации.
+    Эта черта бесплатно выдаётся врачам и предназначена для персонажей немедицинских профессий.
+trait-name-Nearsighted = Близорукость
+trait-description-Nearsighted =     Ваше зрение уже не такое, как прежде: без корректирующих очков вам трудно разглядеть удалённые предметы.
+trait-name-NormalVisionHarpy = Трихроматическое зрение
+trait-description-NormalVisionHarpy =     Благодаря передовым медицинским технологиям ваши глаза были изменены и теперь воспринимают стандартные цвета: красный, зелёный и синий.
+    У вас больше нет обычной для вашего вида аномалии зрения.
+trait-name-SkeletonAccent = Акцент скелета
+trait-description-SkeletonAccent =     У вас костяной акцент — от ваших слов у окружающих кости начинают греметь!
+trait-name-NormalVision = Трихроматическое зрение
+trait-description-NormalVision =     Благодаря передовым медицинским технологиям ваши глаза были изменены и теперь воспринимают стандартные цвета: красный, зелёный и синий.
+    У вас больше нет обычной для вашего вида аномалии зрения.
+trait-name-Thieving = Ловкие руки
+trait-description-Thieving =     Вы проворны и умеете убеждать людей расстаться со своими вещами.
+    Вы можете обнаруживать предметы в карманах, красть их тише и совершать кражи примерно на 33% быстрее.
+trait-name-ForeignerLight = Иностранец (лёгкая степень)
+trait-description-ForeignerLight =     Вам трудно выучить основной язык станции, поэтому вы не можете на нём говорить. Однако вы понимаете речь окружающих.
+    Чтобы помочь вам преодолеть этот барьер, вам выдали переводчик, позволяющий говорить на основном языке станции.
+trait-name-Foreigner = Иностранец
+trait-description-Foreigner =     По той или иной причине вы не владеете основным языком станции.
+    Вместо этого вам выдали персональный переводчик, которым можете пользоваться только вы.
+trait-name-Saturnine = Мрачность
+trait-description-Saturnine =     От природы вы угрюмы и унылы. Ваше настроение постоянно значительно снижено.
+trait-name-Sanguine = Жизнерадостность
+trait-description-Sanguine =     Вы от природы оптимистичны и жизнерадостны! Ваше настроение постоянно значительно повышено.
 trait-name-WillToLive = Will To Live
 trait-description-WillToLive = 
     You have an unusually strong "will to live", and will resist death more than others.
