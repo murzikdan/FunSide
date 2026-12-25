@@ -1,4 +1,4 @@
-﻿using Content.Server.StationEvents.Events;
+using Content.Server.StationEvents.Events;
 
 namespace Content.Server.StationEvents.Components;
 
@@ -37,4 +37,14 @@ public sealed partial class MeteorSwarmRuleComponent : Component
 
     [DataField("minAngularVelocity")]
     public float MinAngularVelocity = -0.25f;
+
+    /// <summary>
+    /// Lowest and highest relative altitude used for naturally spawned meteor waves.
+    /// The normal plane (zero) is intentionally excluded.
+    /// </summary>
+    [DataField("minimumMeteorAltitude")]
+    public int MinimumMeteorAltitude = -3;
+
+    [DataField("maximumMeteorAltitude")]
+    public int MaximumMeteorAltitude = 3;
 }
