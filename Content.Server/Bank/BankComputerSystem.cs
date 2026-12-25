@@ -13,8 +13,8 @@ using Robust.Shared.Timing;
 namespace Content.Server.Bank;
 
 /// <summary>
-/// Банковские операции через компьютер. Денежные средства выдаются физическими
-/// купюрами SpaceCash, а внесённые купюры сначала погашают задолженность.
+/// Банковские операции через компьютер. Деньги выдаются физическими купюрами SpaceCash.
+/// Внесённые купюры в первую очередь погашают задолженность.
 /// </summary>
 public sealed class BankComputerSystem : EntitySystem
 {
@@ -37,7 +37,7 @@ public sealed class BankComputerSystem : EntitySystem
         SubscribeLocalEvent<BankComputerComponent, ActivatableUIOpenAttemptEvent>(OnUiOpen);
         SubscribeLocalEvent<BankComputerComponent, BankComputerTakeLoanMessage>(OnTakeLoan);
         SubscribeLocalEvent<BankComputerComponent, BankComputerWithdrawMessage>(OnWithdraw);
-        SubscribeLocalEvent<BankComputerComponent, AfterInteractEvent>(OnCashInserted);
+        SubscribeLocalEvent<CurrencyComponent, AfterInteractEvent>(OnCashInserted);
     }
 
     private void OnUiOpen(EntityUid uid, BankComputerComponent component, ActivatableUIOpenAttemptEvent args)
@@ -48,7 +48,7 @@ public sealed class BankComputerSystem : EntitySystem
     private bool TryGetAccount(EntityUid user, out EntityUid mind, out BankAccountComponent account)
     {
         account = default!;
-        mind = EntityUid.Invalid;
+        mind = default;
 
         if (!_mind.TryGetMind(user, out mind, out _))
             return false;
@@ -66,7 +66,8 @@ public sealed class BankComputerSystem : EntitySystem
         if (account.Debt <= 0 || account.Bounty > 0 || _timing.CurTime < account.LoanDueAt)
             return;
 
-        // При просрочке автоматически создаётся награда в размере долга.
+        // После окончания срока система автоматически назначает награду,
+        // равную оставшейся задолженности.
         account.Bounty = account.Debt;
     }
 
@@ -96,7 +97,7 @@ public sealed class BankComputerSystem : EntitySystem
         }
 
         var amount = Math.Clamp(args.Amount, MinimumLoan, MaximumLoan);
-        var repayment = amount + (amount * InterestPercent / 100);
+        var repayment = amount + amount * InterestPercent / 100;
 
         account.Balance += amount;
         account.Debt = repayment;
@@ -127,11 +128,11 @@ public sealed class BankComputerSystem : EntitySystem
         UpdateUi(uid, args.Actor);
     }
 
-    private void OnCashInserted(EntityUid uid, BankComputerComponent component, AfterInteractEvent args)
+    private void OnCashInserted(EntityUid uid, CurrencyComponent currency, AfterInteractEvent args)
     {
-        if (args.Handled || !args.CanReach || args.Used == EntityUid.Invalid ||
-            !TryComp<CurrencyComponent>(args.Used, out _) ||
-            !TryComp<StackComponent>(args.Used, out var stack) ||
+        if (args.Handled || !args.CanReach || args.Target is not { } computer ||
+            !HasComp<BankComputerComponent>(computer) ||
+            !TryComp<StackComponent>(uid, out var stack) ||
             !TryGetAccount(args.User, out _, out var account))
             return;
 
@@ -139,7 +140,6 @@ public sealed class BankComputerSystem : EntitySystem
         if (deposited <= 0)
             return;
 
-        // Внесённые деньги в первую очередь гасят долг. Остаток попадает на счёт.
         var repayment = Math.Min(deposited, account.Debt);
         account.Debt -= repayment;
         if (account.Debt == 0)
@@ -149,7 +149,7 @@ public sealed class BankComputerSystem : EntitySystem
         }
 
         account.Balance += deposited - repayment;
-        _stacks.SetCount(args.Used, 0, stack);
+        _stacks.SetCount(uid, 0, stack);
         args.Handled = true;
 
         _popup.PopupEntity(Loc.GetString("bank-computer-cash-deposited", ("amount", deposited)), computer, args.User);
