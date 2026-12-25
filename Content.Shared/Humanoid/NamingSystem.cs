@@ -14,6 +14,15 @@ namespace Content.Shared.Humanoid
         [Dependency] private readonly IRobustRandom _random = default!;
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
 
+        private string PickName(string datasetId)
+        {
+            // Localized datasets resolve their entries through the active server culture.
+            if (_prototypeManager.TryIndex<LocalizedDatasetPrototype>(datasetId, out var localized))
+                return Loc.GetString(_random.Pick(localized.Values));
+
+            return _random.Pick(_prototypeManager.Index<DatasetPrototype>(datasetId).Values);
+        }
+
         public string GetName(string species, Gender? gender = null)
         {
             // if they have an old species or whatever just fall back to human I guess?
@@ -58,9 +67,9 @@ namespace Content.Shared.Humanoid
             switch (gender)
             {
                 case Gender.Male:
-                    return _random.Pick(_prototypeManager.Index<DatasetPrototype>(speciesProto.MaleFirstNames).Values);
+                    return PickName(speciesProto.MaleFirstNames);
                 case Gender.Female:
-                    return _random.Pick(_prototypeManager.Index<DatasetPrototype>(speciesProto.FemaleFirstNames).Values);
+                    return PickName(speciesProto.FemaleFirstNames);
                 default:
                     if (_random.Prob(0.5f))
                         return _random.Pick(_prototypeManager.Index<DatasetPrototype>(speciesProto.MaleFirstNames).Values);
@@ -71,7 +80,7 @@ namespace Content.Shared.Humanoid
 
         public string GetLastName(SpeciesPrototype speciesProto)
         {
-            return _random.Pick(_prototypeManager.Index<DatasetPrototype>(speciesProto.LastNames).Values);
+            return PickName(speciesProto.LastNames);
         }
     }
 }
