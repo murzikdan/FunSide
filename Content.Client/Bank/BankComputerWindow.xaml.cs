@@ -43,6 +43,21 @@ public sealed partial class BankComputerWindow : FancyWindow, IComputerWindow<Ba
         DueLabel.Text = state.Debt > 0
             ? Loc.GetString("bank-computer-due", ("seconds", state.SecondsUntilDue))
             : string.Empty;
+
+        BountyList.Children.Clear();
+        foreach (var bounty in state.ActiveBounties)
+        {
+            var button = new Button
+            {
+                Text = $"{bounty.Name} — {bounty.Amount} кредитов",
+                HorizontalExpand = true,
+            };
+            button.OnPressed += _ => Send(new BankComputerClaimBountyMessage(bounty.Target));
+            BountyList.AddChild(button);
+        }
+
+        if (state.ActiveBounties.Count == 0)
+            BountyList.AddChild(new Label { Text = Loc.GetString("bank-computer-no-bounties") });
     }
 
     private void Send(BoundUserInterfaceMessage message)
