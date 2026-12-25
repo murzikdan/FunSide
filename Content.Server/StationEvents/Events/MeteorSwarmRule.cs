@@ -62,11 +62,48 @@ namespace Content.Server.StationEvents.Events
 
             var center = playableArea.Value.Center;
 
+            // Keep meteors in a wave apart so they do not spawn on top of each other.
+            const float minimumMeteorSpacing = 4f;
+            const int maximumPositionAttempts = 32;
+            var spawnedPositions = new Vector2[component.MeteorsPerWave];
+            var spawnedCount = 0;
+
             for (var i = 0; i < component.MeteorsPerWave; i++)
             {
-                var angle = new Angle(RobustRandom.NextFloat() * MathF.Tau);
-                var offset = angle.RotateVec(new Vector2((maximumDistance - minimumDistance) * RobustRandom.NextFloat() + minimumDistance, 0));
-                var spawnPosition = new MapCoordinates(center + offset, mapId);
+                Vector2 offset = default;
+                Vector2 position = default;
+                var foundPosition = false;
+
+                for (var attempt = 0; attempt < maximumPositionAttempts; attempt++)
+                {
+                    var angle = new Angle(RobustRandom.NextFloat() * MathF.Tau);
+                    offset = angle.RotateVec(new Vector2((maximumDistance - minimumDistance) * RobustRandom.NextFloat() + minimumDistance, 0));
+                    position = center + offset;
+
+                    var overlapsAnotherMeteor = false;
+                    for (var j = 0; j < spawnedCount; j++)
+                    {
+                        if (Vector2.DistanceSquared(position, spawnedPositions[j]) < minimumMeteorSpacing * minimumMeteorSpacing)
+                        {
+                            overlapsAnotherMeteor = true;
+                            break;
+                        }
+                    }
+
+                    if (overlapsAnotherMeteor)
+                        continue;
+
+                    foundPosition = true;
+                    break;
+                }
+
+                // Do not force a meteor into an occupied position if the area is unusually crowded.
+                if (!foundPosition)
+                    continue;
+
+                spawnedPositions[spawnedCount++] = position;
+
+                var spawnPosition = new MapCoordinates(position, mapId);
                 var meteor = Spawn("MeteorLarge", spawnPosition);
                 var physics = EntityManager.GetComponent<PhysicsComponent>(meteor);
                 _physics.SetBodyStatus(meteor, physics, BodyStatus.InAir);
