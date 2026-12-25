@@ -1,4 +1,5 @@
-# Названия частей тела
+# Локализация названий частей тела для TargetBodyPart
+
 body-part-Head = голова
 body-part-Torso = туловище
 body-part-Groin = пах
@@ -11,7 +12,7 @@ body-part-LeftFoot = левая ступня
 body-part-RightLeg = правая нога
 body-part-RightFoot = правая ступня
 
-body-part-Hands = кисти
+body-part-Hands = кисти рук
 body-part-Arms = руки
 body-part-Legs = ноги
 body-part-Feet = ступни
