@@ -22,5 +22,8 @@ public sealed partial class BankAccountComponent : Component
     public int Bounty;
 
     [DataField]
+    public bool BountyClaimed;
+
+    [DataField]
     public string AccountName = string.Empty;
 }
