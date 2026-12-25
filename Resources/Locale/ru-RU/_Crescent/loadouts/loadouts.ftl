@@ -1,2 +1,2 @@
-loadout-category-JobsEmpire = Божественный Мандат Сола
-loadout-category-JobsEmpireFreeholder = Землевладелец
+loadout-category-JobsEmpire = Божественный мандат Сола
+loadout-category-JobsEmpireFreeholder = Вольные держатели

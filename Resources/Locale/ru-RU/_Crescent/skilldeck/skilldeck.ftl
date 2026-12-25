@@ -1,1 +1,1 @@
-skilldeck-slot-name = Слот колоды навыков
+skilldeck-slot-name = Ячейка колоды навыков
