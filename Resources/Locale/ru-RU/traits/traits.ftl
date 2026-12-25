@@ -62,99 +62,76 @@ trait-description-ItalianAccent = Вы говорите с итальянски�
 trait-name-SpanishAccent = Испанский акцент
 trait-description-SpanishAccent = Вы говорите с испанским акцентом.
 trait-name-Snoring = Храп
-trait-description-Snoring =     Вы склонны громко храпеть во сне.
+trait-description-Snoring = Вы склонны громко храпеть во сне.
 trait-name-CPRTraining = Обучение сердечно-лёгочной реанимации
-trait-description-CPRTraining =     Когда-то в жизни вы прошли обучение сердечно-лёгочной реанимации.
+trait-description-CPRTraining = Когда-то в жизни вы прошли обучение сердечно-лёгочной реанимации.
     Эта черта бесплатно выдаётся врачам и предназначена для персонажей немедицинских профессий.
 trait-name-Nearsighted = Близорукость
-trait-description-Nearsighted =     Ваше зрение уже не такое, как прежде: без корректирующих очков вам трудно разглядеть удалённые предметы.
+trait-description-Nearsighted = Ваше зрение уже не такое, как прежде: без корректирующих очков вам трудно разглядеть удалённые предметы.
 trait-name-NormalVisionHarpy = Трихроматическое зрение
-trait-description-NormalVisionHarpy =     Благодаря передовым медицинским технологиям ваши глаза были изменены и теперь воспринимают стандартные цвета: красный, зелёный и синий.
+trait-description-NormalVisionHarpy = Благодаря передовым медицинским технологиям ваши глаза были изменены и теперь воспринимают стандартные цвета: красный, зелёный и синий.
     У вас больше нет обычной для вашего вида аномалии зрения.
 trait-name-SkeletonAccent = Акцент скелета
-trait-description-SkeletonAccent =     У вас костяной акцент — от ваших слов у окружающих кости начинают греметь!
+trait-description-SkeletonAccent = У вас костяной акцент — от ваших слов у окружающих кости начинают греметь!
 trait-name-NormalVision = Трихроматическое зрение
-trait-description-NormalVision =     Благодаря передовым медицинским технологиям ваши глаза были изменены и теперь воспринимают стандартные цвета: красный, зелёный и синий.
+trait-description-NormalVision = Благодаря передовым медицинским технологиям ваши глаза были изменены и теперь воспринимают стандартные цвета: красный, зелёный и синий.
     У вас больше нет обычной для вашего вида аномалии зрения.
 trait-name-Thieving = Ловкие руки
-trait-description-Thieving =     Вы проворны и умеете убеждать людей расстаться со своими вещами.
+trait-description-Thieving = Вы проворны и умеете убеждать людей расстаться со своими вещами.
     Вы можете обнаруживать предметы в карманах, красть их тише и совершать кражи примерно на 33% быстрее.
 trait-name-ForeignerLight = Иностранец (лёгкая степень)
-trait-description-ForeignerLight =     Вам трудно выучить основной язык станции, поэтому вы не можете на нём говорить. Однако вы понимаете речь окружающих.
+trait-description-ForeignerLight = Вам трудно выучить основной язык станции, поэтому вы не можете на нём говорить. Однако вы понимаете речь окружающих.
     Чтобы помочь вам преодолеть этот барьер, вам выдали переводчик, позволяющий говорить на основном языке станции.
 trait-name-Foreigner = Иностранец
-trait-description-Foreigner =     По той или иной причине вы не владеете основным языком станции.
+trait-description-Foreigner = По той или иной причине вы не владеете основным языком станции.
     Вместо этого вам выдали персональный переводчик, которым можете пользоваться только вы.
 trait-name-Saturnine = Мрачность
-trait-description-Saturnine =     От природы вы угрюмы и унылы. Ваше настроение постоянно значительно снижено.
+trait-description-Saturnine = От природы вы угрюмы и унылы. Ваше настроение постоянно значительно снижено.
 trait-name-Sanguine = Жизнерадостность
-trait-description-Sanguine =     Вы от природы оптимистичны и жизнерадостны! Ваше настроение постоянно значительно повышено.
-trait-name-WillToLive = Will To Live
-trait-description-WillToLive = 
-    You have an unusually strong "will to live", and will resist death more than others.
-    Your damage threshold for becoming Dead is increased by 10 points.
-
-trait-name-WillToDie = Will To Die
-trait-description-WillToDie = 
-    You have an unusually weak "will to live", and will succumb to injuries sooner than others.
-    Your damage threshold for becoming Dead is decreased by 15 points.
-
-trait-name-Tenacity = Tenacity
-trait-description-Tenacity = 
-    Whether it be through raw grit, willpower, or subtle bionic augmentations, you are hardier than others.
-    Your damage threshold for becoming Critical is increased by 5 points.
-
-trait-name-GlassJaw = Glass Jaw
-trait-description-GlassJaw = 
-    Your body is more fragile than others, resulting in a greater susceptibility to critical injuries
-    Your damage threshold for becoming Critical is decreased by 10 points.
-
-trait-name-HighAdrenaline = High Adrenaline
-trait-description-HighAdrenaline = 
-    Whether by natural causes, genetic or bionic augmentation, you have a more potent adrenal gland.
-    When injured, your melee/throwing attacks deal up to 10% more damage, in addition to the natural bonuses from adrenaline.
-    The standard adrenaline bonuses to melee/throwing damage are up to a 20% increase.
-
-trait-name-AdrenalDysfunction = Adrenal Dysfunction
-trait-description-AdrenalDysfunction = 
-    Your adrenal gland is completely nonfunctional, or potentially missing outright.
-    Your melee/throwing attacks do not benefit from Adrenaline when injured.
-    The standard adrenaline bonuses to melee/throwing damage are up to a 20% increase.
-
-trait-name-Masochism = Masochism
-trait-description-Masochism = 
-    Deriving enjoyment from your own pain, you are not as inhibited by it as others.
-    You ignore the first 10% of stamina damage penalties to your melee/throwing attacks.
-
-trait-name-LowPainTolerance = Low Pain Tolerance
-trait-description-LowPainTolerance = 
-    Your tolerance for pain is far below average, and its effects are more inhibiting.
-    Your melee/throwing damage is penalized by up to an additional 15% when taking stamina damage.
-
-trait-name-Steadfast = Steadfast
-trait-description-Steadfast = 
-    When others would buckle from the weight of your injuries, you still march forward unrelentingly.
-    For most species [color=gray](excluding IPC/Voidborn)[/color], this trait modifies:
-    - [color=yellow]25%[/color] movement slow at [color=red]60[/color] damage ➔ [color=yellow]17%[/color] movement slow at [color=red]70[/color] damage
-    - [color=yellow]45%[/color] movement slow at [color=red]80[/color] damage ➔ [color=yellow]30%[/color] movement slow at [color=red]90[/color] damage
-
-trait-name-Feeble = Feeble
-trait-description-Feeble = 
-    Your body responds poorly to injuries, making damage affect your movement more severely.
-    For most species [color=gray](excluding IPC/Voidborn)[/color], this trait modifies:
-    - [color=yellow]25%[/color] movement slow at [color=red]60[/color] damage ➔ [color=yellow]30%[/color] movement slow at [color=red]45[/color] damage
-    - [color=yellow]45%[/color] movement slow at [color=red]80[/color] damage ➔ [color=yellow]54%[/color] movement slow at [color=red]65[/color] damage
-
-trait-name-MartialArtist = Martial Artist
-trait-description-MartialArtist = 
-    You have received formal training in unarmed combat, whether with fists, claws, feet, or teeth.
-    Your unarmed melee attack is now considered a single-target [color=orange]Power Attack[/color], requiring less precision.
-    Additionally, your unarmed melee attacks deal [color=yellow]20%[/color] more damage, attack [color=yellow]25%[/color] faster, and have [color=yellow]10%[/color] increased range.
-    This has no effect on damage dealt with any form of armed melee.
-    The [color=#9FED58]Boxer[/color], [color=#9FED58]Martial Artist[/color], and [color=#9FED58]Gladiator[/color] jobs start with this trait by default.
-
--stamina-info = [color=gray]Most species start with [color=#919039]100 points[/color] of stamina and [color=#919039]3 points[/color] of stamina regen per second.[/color]
-
+trait-description-Sanguine = Вы от природы оптимистичны и жизнерадостны! Ваше настроение постоянно значительно повышено.
+trait-name-WillToLive = Воля к жизни
+trait-description-WillToLive =     Ваша воля к жизни необычайно сильна, поэтому вы сопротивляетесь смерти лучше других.
+    Порог получения состояния «Мёртв» увеличен на 10 единиц.
+trait-name-WillToDie = Воля к смерти
+trait-description-WillToDie =     Ваша воля к жизни необычайно слаба, поэтому травмы быстрее приводят вас к гибели.
+    Порог получения состояния «Мёртв» уменьшен на 15 единиц.
+trait-name-Tenacity = Стойкость
+trait-description-Tenacity =     Благодаря силе духа, упорству или незаметным бионическим модификациям вы выносливее остальных.
+    Порог перехода в критическое состояние увеличен на 5 единиц.
+trait-name-GlassJaw = Хрупкость
+trait-description-GlassJaw =     Ваше тело более хрупкое, чем у большинства, поэтому вы сильнее подвержены тяжёлым травмам.
+    Порог перехода в критическое состояние уменьшен на 10 единиц.
+trait-name-HighAdrenaline = Повышенный адреналин
+trait-description-HighAdrenaline =     По естественным причинам, из-за генетических изменений или бионических модификаций ваши надпочечники работают активнее.
+    При ранении ваши атаки в ближнем бою и броски наносят до 10% дополнительного урона сверх естественного бонуса от адреналина.
+    Стандартный бонус адреналина к урону ближних атак и бросков составляет до 20%.
+trait-name-AdrenalDysfunction = Дисфункция надпочечников
+trait-description-AdrenalDysfunction =     Ваши надпочечники полностью нефункциональны или вовсе отсутствуют.
+    При ранении ваши атаки в ближнем бою и броски не получают бонуса от адреналина.
+    Стандартный бонус адреналина к урону ближних атак и бросков составляет до 20%.
+trait-name-Masochism = Мазохизм
+trait-description-Masochism =     Вы получаете удовольствие от собственной боли и переносите её легче окружающих.
+    Вы игнорируете первые 10% штрафа к атакам ближнего боя и броскам, возникающего из-за урона выносливости.
+trait-name-LowPainTolerance = Низкий болевой порог
+trait-description-LowPainTolerance =     Ваша переносимость боли значительно ниже средней, поэтому боль сильнее сковывает вас.
+    При получении урона выносливости урон от ближних атак и бросков дополнительно снижается вплоть до 15%.
+trait-name-Steadfast = Несгибаемость
+trait-description-Steadfast =     Когда другие уже не выдерживают тяжести ран, вы продолжаете неуклонно двигаться вперёд.
+    Для большинства видов [color=gray](кроме IPC и рождённых в пустоте)[/color] эта черта изменяет пороги замедления:
+    - Замедление на [color=yellow]25%[/color] при [color=red]60[/color] урона заменяется на [color=yellow]17%[/color] при [color=red]70[/color] урона.
+    - Замедление на [color=yellow]45%[/color] при [color=red]80[/color] урона заменяется на [color=yellow]30%[/color] при [color=red]90[/color] урона.
+trait-name-Feeble = Слабость
+trait-description-Feeble =     Ваш организм плохо переносит травмы, из-за чего повреждения сильнее влияют на скорость передвижения.
+    Для большинства видов [color=gray](кроме IPC и рождённых в пустоте)[/color] эта черта изменяет пороги замедления:
+    - Замедление на [color=yellow]25%[/color] наступает уже при [color=red]45[/color] урона вместо [color=red]60[/color].
+    - Замедление на [color=yellow]54%[/color] наступает при [color=red]65[/color] урона вместо [color=red]80[/color].
+trait-name-MartialArtist = Мастер боевых искусств
+trait-description-MartialArtist =     Вы прошли профессиональную подготовку по рукопашному бою — кулаками, когтями, ногами или зубами.
+    Ваша безоружная атака в ближнем бою теперь считается одиночной [color=orange]мощной атакой[/color] и требует меньшей точности.
+    Кроме того, безоружные атаки наносят на [color=yellow]20%[/color] больше урона, выполняются на [color=yellow]25%[/color] быстрее и имеют на [color=yellow]10%[/color] большую дальность.
+    Это не влияет на урон, наносимый любым видом вооружённого ближнего боя.
+    Профессии [color=#9FED58]Боксёр[/color], [color=#9FED58]Мастер боевых искусств[/color] и [color=#9FED58]Гладиатор[/color] изначально обладают этой чертой.
+-stamina-info = [color=gray]У большинства видов изначально [color=#919039]100 единиц[/color] выносливости и [color=#919039]3 единицы[/color] восстановления выносливости в секунду.[/color]
 trait-name-Vigor = Vigor
 trait-description-Vigor = 
     Whether by pure determination, fitness, or bionic augmentations, your endurance is enhanced.
