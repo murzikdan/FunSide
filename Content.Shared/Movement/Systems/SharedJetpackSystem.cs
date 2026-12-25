@@ -134,6 +134,8 @@ public abstract class SharedJetpackSystem : EntitySystem
     private void OnJetpackGetAction(EntityUid uid, JetpackComponent component, GetItemActionsEvent args)
     {
         args.AddAction(ref component.ToggleActionEntity, component.ToggleAction);
+        args.AddAction(ref component.AltitudeUpActionEntity, component.AltitudeUpAction);
+        args.AddAction(ref component.AltitudeDownActionEntity, component.AltitudeDownAction);
     }
 
     private bool IsEnabled(EntityUid uid)
