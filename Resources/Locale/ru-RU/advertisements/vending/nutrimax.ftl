@@ -1,0 +1,9 @@
+﻿advertisement-nutrimax-1 = Мы любим растения!
+advertisement-nutrimax-2 = Разве вы не хотите немного?
+advertisement-nutrimax-3 = Самые зелёные пальцы в галактике.
+advertisement-nutrimax-4 = Мы любим большие растения.
+advertisement-nutrimax-5 = Мягкая почва...
+advertisement-nutrimax-6 = Теперь в комплекте ведёрки!
+advertisement-nutrimax-7 = Чем больше растение, тем лучше!
+thankyou-nutrimax-1 = Пора сажать!
+thankyou-nutrimax-2 = Пора повозиться с землёй!
