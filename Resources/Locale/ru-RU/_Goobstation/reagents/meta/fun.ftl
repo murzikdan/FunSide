@@ -1,0 +1,3 @@
+reagent-name-binglejuice = сок бинглов
+reagent-desc-binglejuice = Бинг-бонг.
+reagent-popup-binglejuice = Эта мысль наверняка хоть раз приходила вам в голову. Мысль о том, что вы зашли слишком далеко…
