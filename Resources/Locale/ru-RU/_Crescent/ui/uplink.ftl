@@ -1,1 +1,1 @@
-announcer-menu-title = Говорите — вас услышат
+announcer-menu-title = Говори — и тебя услышат
