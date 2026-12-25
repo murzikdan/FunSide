@@ -213,7 +213,7 @@ accent-ohio-words-replace-62 = харизмобакс
 accent-ohio-words-63 = деньги
 accent-ohio-words-replace-63 = харизмобаксы
 
-accent-ohio-words-64 = kill you
+accent-ohio-words-64 = убить тебя
 accent-ohio-words-replace-64 = отправить тебя в Бразилию
 
 accent-ohio-words-65 = член
@@ -231,7 +231,7 @@ accent-ohio-words-replace-68 = булочка
 accent-ohio-words-69 = жопа
 accent-ohio-words-replace-69 = булочка
 
-accent-ohio-words-70 = kill yourself
+accent-ohio-words-70 = убей себя
 accent-ohio-words-replace-70 = сам отправься в Бразилию, бездарный житель Огайо без харизмы
 
 accent-ohio-words-71 = фелинид
