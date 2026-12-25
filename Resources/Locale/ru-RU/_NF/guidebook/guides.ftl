@@ -1,0 +1,14 @@
+guide-entry-nf14 = Новый Полумесяц
+guide-entry-bank = Государственный банк НЛТП
+guide-entry-shipyard = Верфь
+guide-entry-shipyard-ambition = Амбиция
+guide-entry-shipyard-brigand = Разбойник
+guide-entry-shipyard-ceres = Церера
+guide-entry-shipyard-gasbender = Газовый мастер
+guide-entry-shipyard-harbormaster = Начальник порта
+guide-entry-shipyard-kilderkin = Килдеркин
+guide-entry-shipyard-lantern = Фонарь
+guide-entry-shipyard-legman = Посыльный
+guide-entry-shipyard-liquidator = Ликвидатор
+guide-entry-shipyard-pioneer = Первопроходец
+guide-entry-shipyard-searchlight = Прожектор
