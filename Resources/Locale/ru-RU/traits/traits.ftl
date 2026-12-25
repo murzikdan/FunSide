@@ -301,49 +301,49 @@ trait-name-CyberEyesOmni = Киберглаза: премиальный комп
 trait-description-CyberEyesOmni = Этот дорогой имплант объединяет преимущества охранного, медицинского и диагностического модулей.
     Он считается контрабандой для всех, кто не служит в станционной службе безопасности, и работодатель может отключить его перед отправкой на станцию.
 trait-name-DispelPower = Проекция нормальности
-trait-description-DispelPower =     Ваши ментальные способности позволяют навязывать нормальность явлениям Ноосферы.
+trait-description-DispelPower = Ваши ментальные способности позволяют навязывать нормальность явлениям Ноосферы.
     Эта способность, известная как «Рассеивание», позволяет уничтожать потусторонних существ силой мысли
     или мгновенно прекращать психические эффекты.
 trait-name-MetapsionicPower = Метапсион
-trait-description-MetapsionicPower =     Вы способны интуитивно ощущать активацию псионических способностей и посылать сканирующий импульс,
+trait-description-MetapsionicPower = Вы способны интуитивно ощущать активацию псионических способностей и посылать сканирующий импульс,
     определяющий наличие поблизости псионов. Импульс охватывает большую область, но не позволяет точно обнаружить отдельных существ.
     Всё же это лучше, чем ничего не видеть.
 trait-name-HealingWordPower = Исцеляющее слово
-trait-description-HealingWordPower =     Ваши ментальные способности позволяют исцелять раненых.
+trait-description-HealingWordPower = Ваши ментальные способности позволяют исцелять раненых.
     Эта способность, известная как «Исцеляющее слово», позволяет лечить себя и других силой мысли.
 trait-name-XenoglossyPower = Ксеноглоссия
-trait-description-XenoglossyPower =     Продвинутая форма телепатии. Ксеноглоссия позволяет передавать смысл напрямую в сознание слушателя с помощью эмоциональных и метафизических понятий, а не слов.
+trait-description-XenoglossyPower = Продвинутая форма телепатии. Ксеноглоссия позволяет передавать смысл напрямую в сознание слушателя с помощью эмоциональных и метафизических понятий, а не слов.
     Псион, использующий ксеноглоссию, будет понятен любому существу: каждый услышит его речь на своём родном языке.
     Кроме того, ксеноглоссия позволяет улавливать эмоциональный смысл мыслей собеседника и понимать любую устную речь так, словно она звучит на родном языке псиона.
 trait-name-PsychognomyPower = Психогном
-trait-description-PsychognomyPower =     Особый талант, основанный на телепатии. Психогномия позволяет считывать скрытый отпечаток телепатических сообщений.
+trait-description-PsychognomyPower = Особый талант, основанный на телепатии. Психогномия позволяет считывать скрытый отпечаток телепатических сообщений.
     Психогном может получить дополнительную информацию из телепатического сигнала и увидеть смутные очертания его источника.
     Эта информация неточна и полезна главным образом для того, чтобы сузить круг возможных отправителей.
 trait-name-Redshirt = Красная рубашка
-trait-description-Redshirt =     «Нам сказали, что здесь можно дышать.
+trait-description-Redshirt = «Нам сказали, что здесь можно дышать.
     Зайти, сделать дело и выйти — никто не пострадает.
     Что-то тащит меня вверх по склону.
     Я опускаю взгляд на свою красную рубашку.
     Я снова смотрю на свою красную рубашку».
     Порог смерти снижен на 100 единиц.
 trait-name-BrittleBoneDisease = Несовершенный остеогенез
-trait-description-BrittleBoneDisease =     Это генетическое заболевание также называют болезнью хрупких костей. Кости людей с этим нарушением легко ломаются,
+trait-description-BrittleBoneDisease = Это генетическое заболевание также называют болезнью хрупких костей. Кости людей с этим нарушением легко ломаются,
     иногда даже при обычном движении. Эта черта снижает порог получения критических травм на 50 единиц.
 trait-name-LightAmplification = Киберглаза: усилитель света
-trait-description-LightAmplification =     Ваши киберглаза оснащены усилителем света, позволяющим переключаться между обычным зрением и режимом «Ночное видение».
+trait-description-LightAmplification = Ваши киберглаза оснащены усилителем света, позволяющим переключаться между обычным зрением и режимом «Ночное видение».
 trait-name-ThermographicVision = Киберглаза: термографический сканер
-trait-description-ThermographicVision =     Ваши киберглаза оснащены термографическим сканером. При активации он делает снимок окружающего пространства и выделяет все биологические формы жизни.
+trait-description-ThermographicVision = Ваши киберглаза оснащены термографическим сканером. При активации он делает снимок окружающего пространства и выделяет все биологические формы жизни.
     С его помощью можно обнаруживать людей даже сквозь стены станции.
 trait-name-VoidbornBlackeye = Чёрный глаз
-trait-description-VoidbornBlackeye =     В обмен на несколько очков вы теряете особые способности рождённых в пустоте и уважение сородичей.
+trait-description-VoidbornBlackeye = В обмен на несколько очков вы теряете особые способности рождённых в пустоте и уважение сородичей.
     По сути, вы остаетесь рождённым в пустоте только по названию.
 trait-name-LyreBird = Лирохвост
-trait-description-LyreBird =     Ваш талант к подражанию намного превосходит обычные способности. Вы можете безупречно воспроизводить песни целиком.
+trait-description-LyreBird = Ваш талант к подражанию намного превосходит обычные способности. Вы можете безупречно воспроизводить песни целиком.
     Станьте собственным симфоническим оркестром, джаз-бэндом или метал-группой.
 trait-name-NaniteAutoRepairBots = Наноботы автоматического ремонта
-trait-description-NaniteAutoRepairBots =     Ваш корпус оснащён ремонтными нанодронами. Как только датчики обнаруживают структурные повреждения, дроны активируются и восстанавливают вашу работоспособность.
+trait-description-NaniteAutoRepairBots = Ваш корпус оснащён ремонтными нанодронами. Как только датчики обнаруживают структурные повреждения, дроны активируются и восстанавливают вашу работоспособность.
 trait-name-BionicLeg = Бионические ноги
-trait-description-BionicLeg =     Одна или несколько ваших конечностей заменены дорогими современными бионическими протезами. Это может быть реалистичная синтетическая плоть или заметная металлическая конструкция.
+trait-description-BionicLeg = Одна или несколько ваших конечностей заменены дорогими современными бионическими протезами. Это может быть реалистичная синтетическая плоть или заметная металлическая конструкция.
     Эти протезы увеличивают скорость передвижения и позволяют быстрее убегать от опасности или добираться до нужного места.
 # trait-name-FlareShieldingModule = Модуль глаз IPC: защита от вспышек
 # trait-description-FlareShieldingModule =
@@ -351,88 +351,55 @@ trait-description-BionicLeg =     Одна или несколько ваших 
 #    Это защищает от большинства ослепляющих вспышек, например от сварочной дуги. Модуль предназначен только для IPC,
 #    поскольку для его установки не требуется процедура замены глаз.
 
-trait-name-SecurityEyesModule = IPC Eye Module: Sechud
-trait-description-SecurityEyesModule = 
-    A module installed in IPCs that work for the security department and similar, this module is considered contraband and may be removed if the unit isn't working for the security department.
-
-trait-name-MedicalEyesModule = IPC Eye Module: Medical
-trait-description-MedicalEyesModule = 
-    Your eyes have been upgraded to include a built-in Medical Hud and chemical analyzer, allowing you to track the relative health condition of biological organisms and discern the chemicals in any solution.
-
-trait-name-DiagnosticEyesModule = IPC Eye Module: Diagnostics
-trait-description-DiagnosticEyesModule = 
-    Your eyes have been upgraded to include a built-in Diagnostic Hud and flare shielding, allowing you to track the condition of synthetic entities and providing eye protection against welding arcs.
-
-trait-name-OmniEyesModule = IPC Eye Module: Premium Model
-trait-description-OmniEyesModule = 
-    This upgrade provides the combined benefits of a SecHud, MedHud, and a Diagnostics Module.
-    Note that this module is considered Contraband for anyone not under the employ of station Security personel,
-    and may be disabled by your employer before dispatch to the station.
-
-trait-name-LightAmplificationModule = IPC Eye Module: Light Amplification
-trait-description-LightAmplificationModule = 
-    Your vision has been enhanced with a light amplifier module, enabling the user to toggle between standard sight and "Night Vision" mode.
-
-trait-name-ThermographicVisionModule = IPC Eye Module: Thermographic Scanner
-trait-description-ThermographicVisionModule = 
-    Your vision has been enhanced with a Thermographic Scanner. When enabled, it captures a snapshot of the user's surroundings, while highlighting all
-    biological life forms. It can even detect individuals through the walls of a station.
-
-trait-name-Vampirism = Vampirism
-trait-description-Vampirism = 
-    Your body has evolved to be able to suck blood from beings that contain it and metabolize it into useful compounds.
-    You cannot eat normal food, but drinking blood satiates your hunger and thirst, and also improves your health.
-
-trait-name-MothFlight = True Flight
-trait-description-MothFlight = 
-    Unlike other mothpeople, your body is light enough and your wings are strong enough to be able to fly under normal gravity.
-    Flight is faster than running; however, it is strenuous and quickly drains your stamina.
-
-trait-name-Featherweight = Featherweight
-trait-description-Featherweight = 
-    Your body is unusually lightweight for your species.
-    This trait reduces the density of your body by 50%, making dragging / picking things up harder.
-
-trait-name-Bodybuilder = Bodybuilder
-trait-description-Bodybuilder = 
-    Through extensive training or body modification, you have achieved the pinnacle of physique.
-    This trait increases the density of your body by 55, making dragging / picking things up easier.
-
-trait-name-RestrictedGear = Restricted Gear
-trait-description-RestrictedGear = 
-    Either through personal ownership or theft, you have access to equipment that isn't particularly standard issue.
-    Note that starting with an item [color=red]doesn't certify its legality[/color]. Conceal it or justify it.
-    (You equip other jobs' items in the loadouts menu)
-
-trait-name-SurgeryTraining = Surgery Training
-trait-description-SurgeryTraining = 
-    At some point in your life you acquired the knowledge and experience necessary for performing surgery effectively.
-    This trait boosts your surgery speed to 1.6, and is intended for non-medical characters, as medical jobs already have faster surgery.
-    (This is slightly faster than a medical intern (1.5) but slower than a normal doctor (1.75))
-
-trait-name-ExperiencedSurgeon = Experienced Surgeon
-trait-description-ExperiencedSurgeon = 
-    Surgery is your specialty. You are faster than most at your craft.
-    This trait boosts your surgery speed to 2.5, which is the same as the innate boost CMO gets.
-    (This is either a boost from 1.75 or 2 depending on your job)
-
-trait-name-BionicPryArm = Prybar Prosthetics
-trait-description-BionicPryArm = 
-    Your arms have been reinforced with steel and hydraulics. You can force your way out of some unpleasant situations.
-    This trait gives you cybernetic DX-1 Pryarms, which let you pry open unpowered doors easily.
-    (They essentially function like a crowbar)
-
-trait-name-Moffic = Moffic
-trait-description-Moffic = 
-    The language of the mothpeople borders on complete unintelligibility.
-    Some species with compatible mouthparts (IPC's speakers, Harpies' Larynx, and Chitinid's buzzing) are able to learn it.
-
-trait-name-Chittin = Chittin
-trait-description-Chittin = 
-    A language consisting of clicks, buzzes, and some variety of harsh insect sounds.
-    Most of what makes up their speech comes from their antennae, making it a near-impossible language for those without to learn.
-    However, some species with compatible mouthparts (IPC's speakers, Harpies' Larynx, and Mothpeople's buzzing and antennae) are still able to learn it.
-
+trait-name-SecurityEyesModule = Модуль глаз IPC: охранный визор
+trait-description-SecurityEyesModule =     Модуль для IPC, работающих в службе безопасности и смежных подразделениях. Он считается контрабандой и может быть снят, если устройство не служит в отделе безопасности.
+trait-name-MedicalEyesModule = Модуль глаз IPC: медицинский визор
+trait-description-MedicalEyesModule =     Ваши глаза оснащены встроенным медицинским визором и химическим анализатором. Они позволяют отслеживать состояние живых организмов и определять состав растворов.
+trait-name-DiagnosticEyesModule = Модуль глаз IPC: диагностика
+trait-description-DiagnosticEyesModule =     Ваши глаза оснащены встроенным диагностическим визором и защитой от вспышек. Вы можете отслеживать состояние синтетических существ и защищать глаза от сварочных дуг.
+trait-name-OmniEyesModule = Модуль глаз IPC: премиальная модель
+trait-description-OmniEyesModule =     Это улучшение объединяет преимущества охранного, медицинского и диагностического модулей.
+    Модуль считается контрабандой для всех, кто не служит в станционной службе безопасности, и работодатель может отключить его перед отправкой на станцию.
+trait-name-LightAmplificationModule = Модуль глаз IPC: усилитель света
+trait-description-LightAmplificationModule =     Ваше зрение усилено специальным модулем, позволяющим переключаться между обычным зрением и режимом «Ночное видение».
+trait-name-ThermographicVisionModule = Модуль глаз IPC: термографический сканер
+trait-description-ThermographicVisionModule =     Ваше зрение дополнено термографическим сканером. При активации он делает снимок окружающего пространства и выделяет все биологические формы жизни.
+    С его помощью можно обнаруживать людей даже сквозь стены станции.
+trait-name-Vampirism = Вампиризм
+trait-description-Vampirism =     Ваш организм эволюционировал и теперь способен высасывать кровь из существ, в чьих жилах она течёт, а затем перерабатывать её в полезные вещества.
+    Вы не можете питаться обычной едой, но кровь утоляет голод и жажду, а также улучшает ваше здоровье.
+trait-name-MothFlight = Настоящий полёт
+trait-description-MothFlight =     В отличие от других мотыльколюдей, ваше тело достаточно лёгкое, а крылья достаточно сильные, чтобы летать при обычной гравитации.
+    Полёт быстрее бега, однако требует усилий и быстро расходует выносливость.
+trait-name-Featherweight = Лёгкий вес
+trait-description-Featherweight =     Для вашего вида вы необычайно легковесны.
+    Эта черта снижает плотность вашего тела на 50%, из-за чего становится труднее тащить вас и поднимать предметы.
+trait-name-Bodybuilder = Культурист
+trait-description-Bodybuilder =     Благодаря упорным тренировкам или модификации тела вы достигли вершины физического развития.
+    Эта черта увеличивает плотность вашего тела на 55%, облегчая перетаскивание и поднятие предметов.
+trait-name-RestrictedGear = Особое снаряжение
+trait-description-RestrictedGear =     Благодаря личным связям или краже у вас есть доступ к снаряжению, которое обычно не выдают сотрудникам.
+    Помните: наличие предмета при старте [color=red]не делает его законным[/color]. Спрячьте его или объясните, откуда он у вас.
+    (Предметы других профессий можно экипировать в меню комплектов снаряжения.)
+trait-name-SurgeryTraining = Обучение хирургии
+trait-description-SurgeryTraining =     В какой-то момент жизни вы приобрели знания и опыт, необходимые для проведения операций.
+    Эта черта увеличивает скорость хирургии до 1,6. Она предназначена для персонажей немедицинских профессий, поскольку медики и так оперируют быстрее.
+    (Это немного быстрее, чем у медицинского интерна (1,5), но медленнее, чем у обычного врача (1,75).)
+trait-name-ExperiencedSurgeon = Опытный хирург
+trait-description-ExperiencedSurgeon =     Хирургия — ваша специализация. Вы оперируете быстрее большинства коллег.
+    Эта черта увеличивает скорость хирургии до 2,5 — столько же даёт врождённый бонус главного врача.
+    (В зависимости от профессии это повышает скорость с 1,75 или 2.)
+trait-name-BionicPryArm = Протезы-ломики
+trait-description-BionicPryArm =     Ваши руки усилены сталью и гидравликой. Теперь вы можете силой выбираться из некоторых неприятных ситуаций.
+    Эта черта даёт вам кибернетические силовые руки DX-1, позволяющие легко вскрывать обесточенные двери.
+    (По сути, они работают как лом.)
+trait-name-Moffic = Моффик
+trait-description-Moffic =     Язык мотыльколюдей почти совершенно непонятен другим видам.
+    Его способны освоить некоторые существа с подходящими органами речи: IPC с динамиками, гарпии с гортанью и хитиниты, использующие жужжание.
+trait-name-Chittin = Хиттин
+trait-description-Chittin =     Язык состоит из щелчков, жужжания и разнообразных резких насекомоподобных звуков.
+    Большая часть речи формируется с помощью усиков, поэтому существам без них почти невозможно его выучить.
+    Однако некоторые виды с подходящими органами речи всё же могут освоить его: IPC с динамиками, гарпии с гортанью и мотыльколюди, использующие жужжание и усики.
 trait-name-IPCInefficientCogitator = Inefficient Cogitator
 trait-description-IPCInefficientCogitator = 
     Due to running with an outdated driver, your positronic brain consumes much more power than standard.
