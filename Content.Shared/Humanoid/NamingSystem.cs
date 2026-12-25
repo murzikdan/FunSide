@@ -72,9 +72,9 @@ namespace Content.Shared.Humanoid
                     return PickName(speciesProto.FemaleFirstNames);
                 default:
                     if (_random.Prob(0.5f))
-                        return _random.Pick(_prototypeManager.Index<DatasetPrototype>(speciesProto.MaleFirstNames).Values);
+                        return PickName(speciesProto.MaleFirstNames);
                     else
-                        return _random.Pick(_prototypeManager.Index<DatasetPrototype>(speciesProto.FemaleFirstNames).Values);
+                        return PickName(speciesProto.FemaleFirstNames);
             }
         }
 
