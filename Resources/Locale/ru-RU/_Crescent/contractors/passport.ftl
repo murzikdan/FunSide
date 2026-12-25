@@ -1,6 +1,6 @@
 # кларизианцы
 clarizian_view_imperial_passport = Представитель монархического режима, следующего за давно умершим императором.
-american_view_solarian_passport = Представитель режима, возникшего на руинах павшей империи.
+clarizian_view_solarian_passport = Представитель режима, возникшего на руинах павшей империи.
 clarizian_view_coalition_passport = Представитель какой-то захолустной пиратской банды.
 clarizian_view_union_passport = Представитель молодой и наивной нации.
 clarizian_view_american_passport = Представитель жестокой и конкурентной микроимперии. Возможно, он будет полезен.
@@ -24,7 +24,7 @@ authority_view_clarizian_passport = Подданный королевы из д�
 
 # имперцы
 imperial_view_union_passport = Представитель нации, основанной в результате мятежа простолюдинов.
-american_view_solarian_passport = Представитель нации, основанной мятежниками и повстанцами.
+imperial_view_solarian_passport = Представитель нации, основанной мятежниками и повстанцами.
 imperial_view_coalition_passport = Член банды преступников. Отребье.
 imperial_view_kul-tanyr_passport = Представитель бывших вассалов Империи.
 imperial_view_american_passport = Представитель остатков Американского содружества.
