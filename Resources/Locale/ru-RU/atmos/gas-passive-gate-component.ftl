@@ -1,1 +1,1 @@
-gas-passive-gate-examined = Расходомер показывает [color=lightblue]{$flowRate} литров/сек[/color].
+gas-passive-gate-examined = Расходомер показывает [color=lightblue]{$flowRate} л/с[/color].
