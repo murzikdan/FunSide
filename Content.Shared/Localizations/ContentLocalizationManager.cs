@@ -38,6 +38,7 @@ namespace Content.Shared.Localizations
             _loc.AddFunction(culture, "NATURALPERCENT", FormatNaturalPercent);
             //HULLROT EDIT: needed for formatting sign language to only 1 word and 10 characters
             _loc.AddFunction(culture, "FORMATSIGNLANGUAGE", FormatSignLanguage);
+            _loc.AddFunction(culture, "MANY", FormatManyRussian);
 
 
             /*
@@ -50,6 +51,33 @@ namespace Content.Shared.Localizations
 
             _loc.AddFunction(cultureEn, "MAKEPLURAL", FormatMakePlural);
             _loc.AddFunction(cultureEn, "MANY", FormatMany);
+        }
+
+        private ILocValue FormatManyRussian(LocArgs args)
+        {
+            var unit = ((LocValueString) args.Args[0]).Value;
+            var count = ((LocValueNumber) args.Args[1]).Value;
+
+            // Russian grammatical forms for the time unit used in reagent guidebook descriptions.
+            if (unit == "second")
+            {
+                var integer = (long) Math.Abs(count);
+                var fraction = Math.Abs(count - Math.Truncate(count)) > 0.0001f;
+                var lastTwo = integer % 100;
+                var last = integer % 10;
+
+                if (fraction || lastTwo is >= 11 and <= 14)
+                    return new LocValueString("секунд");
+
+                return last switch
+                {
+                    1 => new LocValueString("секунду"),
+                    >= 2 and <= 4 => new LocValueString("секунды"),
+                    _ => new LocValueString("секунд")
+                };
+            }
+
+            return FormatMany(args);
         }
 
         private ILocValue FormatMany(LocArgs args)
