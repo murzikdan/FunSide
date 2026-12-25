@@ -270,86 +270,86 @@ accent-scottish-words-replace-90 = щасбуду
 accent-scottish-words-91 = собираюсь
 accent-scottish-words-replace-91 = щасбуду
 
-accent-scottish-words-92 = gone
-accent-scottish-words-replace-92 = gaun
+accent-scottish-words-92 = ушёл
+accent-scottish-words-replace-92 = свалил
 
-accent-scottish-words-93 = talk
-accent-scottish-words-replace-93 = blather
+accent-scottish-words-93 = говорить
+accent-scottish-words-replace-93 = балакать
 
-accent-scottish-words-94 = talking
-accent-scottish-words-replace-94 = blatherin'
+accent-scottish-words-94 = разговаривает
+accent-scottish-words-replace-94 = балакат
 
-accent-scottish-words-95 = now
-accent-scottish-words-replace-95 = nou
+accent-scottish-words-95 = сейчас
+accent-scottish-words-replace-95 = щас
 
-accent-scottish-words-96 = talked
-accent-scottish-words-replace-96 = blathered
+accent-scottish-words-96 = говорил
+accent-scottish-words-replace-96 = балакал
 
-accent-scottish-words-97 = give
-accent-scottish-words-replace-97 = gie
+accent-scottish-words-97 = дать
+accent-scottish-words-replace-97 = подай
 
-accent-scottish-words-98 = gimme
-accent-scottish-words-replace-98 = gie's
+accent-scottish-words-98 = дай-ка
+accent-scottish-words-replace-98 = дайка
 
-accent-scottish-words-99 = give me
-accent-scottish-words-replace-99 = gie's
+accent-scottish-words-99 = дай мне
+accent-scottish-words-replace-99 = подкинь
 
-accent-scottish-words-100 = do you
-accent-scottish-words-replace-100 = d'ya
+accent-scottish-words-100 = ты
+accent-scottish-words-replace-100 = ты чё
 
-accent-scottish-words-101 = with
-accent-scottish-words-replace-101 = wi
+accent-scottish-words-101 = с
+accent-scottish-words-replace-101 = с-ка
 
-accent-scottish-words-102 = without
-accent-scottish-words-replace-102 = wi'ou
+accent-scottish-words-102 = без
+accent-scottish-words-replace-102 = без-ка
 
-accent-scottish-words-103 = whether
-accent-scottish-words-replace-103 = we'er
+accent-scottish-words-103 = ли
+accent-scottish-words-replace-103 = али
 
-accent-scottish-words-104 = ever
-accent-scottish-words-replace-104 = e'er
+accent-scottish-words-104 = когда-либо
+accent-scottish-words-replace-104 = когданить
 
-accent-scottish-words-105 = whenever
-accent-scottish-words-replace-105 = wen'er
+accent-scottish-words-105 = всякий раз
+accent-scottish-words-replace-105 = кажныйраз
 
-accent-scottish-words-106 = whatever
-accent-scottish-words-replace-106 = wot'er
+accent-scottish-words-106 = что угодно
+accent-scottish-words-replace-106 = чёпопало
 
-accent-scottish-words-107 = how
-accent-scottish-words-replace-107 = hou
+accent-scottish-words-107 = как
+accent-scottish-words-replace-107 = кака
 
-accent-scottish-words-108 = however
-accent-scottish-words-replace-108 = hou'er
+accent-scottish-words-108 = однако
+accent-scottish-words-replace-108 = одначе
 
-accent-scottish-words-109 = think
-accent-scottish-words-replace-109 = reckon
+accent-scottish-words-109 = думать
+accent-scottish-words-replace-109 = смекать
 
-accent-scottish-words-111 = hamlet
-accent-scottish-words-replace-111 = hammy
+accent-scottish-words-111 = Гамлет
+accent-scottish-words-replace-111 = Гамлетик
 
-accent-scottish-words-112 = hampster
-accent-scottish-words-replace-112 = hammy
+accent-scottish-words-112 = хомяк
+accent-scottish-words-replace-112 = хомячок
 
-accent-scottish-words-113 = nukie
-accent-scottish-words-replace-113 = reddie
+accent-scottish-words-113 = ядерщик
+accent-scottish-words-replace-113 = краснопуз
 
-accent-scottish-words-114 = nuclear op
-accent-scottish-words-replace-114 = reddie
+accent-scottish-words-114 = ядерный оп
+accent-scottish-words-replace-114 = красный опер
 
-accent-scottish-words-115 = nuclear operative
-accent-scottish-words-replace-115 = reddie
+accent-scottish-words-115 = ядерный оперативник
+accent-scottish-words-replace-115 = красный оперативник
 
-accent-scottish-words-116 = nuclear agent
-accent-scottish-words-replace-116 = reddie
+accent-scottish-words-116 = ядерный агент
+accent-scottish-words-replace-116 = красный агент
 
-accent-scottish-words-121 = more
-accent-scottish-words-replace-121 = maer
+accent-scottish-words-121 = больше
+accent-scottish-words-replace-121 = поболе
 
-accent-scottish-words-122 = moreover
-accent-scottish-words-replace-122 = maero'er
+accent-scottish-words-122 = более того
+accent-scottish-words-replace-122 = да к тому ж
 
-accent-scottish-words-123 = over
-accent-scottish-words-replace-123 = o'er
+accent-scottish-words-123 = над
+accent-scottish-words-replace-123 = поверх
 
 accent-scottish-words-125 = human
 accent-scottish-words-replace-125 = hyooman
