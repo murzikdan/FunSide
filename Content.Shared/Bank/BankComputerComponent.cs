@@ -3,7 +3,9 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Bank;
 
 [RegisterComponent]
-public sealed partial class BankComputerComponent : Component;
+public sealed partial class BankComputerComponent : Component
+{
+}
 
 [Serializable, NetSerializable]
 public enum BankComputerUiKey : byte
