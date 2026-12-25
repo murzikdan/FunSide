@@ -411,255 +411,244 @@ doc-text-printer-request-change-salary =
                                 ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-request-for-non-listed-employment = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            REQUEST FOR NON-STANDARD EMPLOYMENT
+    ЗАПРОС НА НЕШТАТНОЕ ТРУДОУСТРОЙСТВО
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the consideration for the employment of (full name) in the current shift for a non-standard position.
-    Full job title:
+    Я, (полное имя), занимающий должность (полное название должности), прошу рассмотреть возможность трудоустройства (полное имя) на текущую смену на внештатную должность.
+    Полное название должности:
 
-    Responsible head or staff for the employee:
+    Ответственный руководитель или сотрудник:
 
-    Duties to be performed in the position:
+    Обязанности на данной должности:
 
-    Accesses granted to the employee:
+    Предоставляемые сотруднику уровни доступа:
 
-    Reason for employment:
-
+    Причина трудоустройства:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-request-for-promotion = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                REQUEST FOR PROMOTION
+    ЗАПРОС НА ПОВЫШЕНИЕ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the consideration for the promotion of (full name), in the position of (full job title), according to the command hierarchy. The employee has obtained the necessary qualifications for this job.
-    Requested position:
+    Я, (полное имя), занимающий должность (полное название должности), прошу рассмотреть повышение (полное имя), занимающего должность (полное название должности), в соответствии с иерархией командования. Сотрудник получил необходимую квалификацию для этой должности.
+    Запрашиваемая должность:
 
-    Responsible head or staff for the employee:
+    Ответственный руководитель или сотрудник:
 
-    Reason for the promotion:
-
+    Причина повышения:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-request-documents = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            REQUEST FOR DOCUMENT PROVISION
+    ЗАПРОС НА ПРЕДОСТАВЛЕНИЕ ДОКУМЕНТОВ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of Internal Affairs Agent, request the provision of a copy/original of the documents for verification of compliance with Corporate Law:
-
+    Я, (полное имя), занимающий должность агента внутренних расследований, прошу предоставить копии/оригиналы документов для проверки их соответствия корпоративному законодательству:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-request-euthanasia = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR EUTHANASIA
+    ЗАПРОС НА ЭВТАНАЗИЮ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the capacity of (full job title), request the assistance of the medical department in euthanizing as a medical treatment for the reason of (specify reason for request). I am familiar with the consequences of this decision and the medical staff has determined that this decision is rational and humane. I have no complaints about the medical department in their adherence to euthanasia protocols.
-    At the end of the procedure, please dispose of the body by (method of disposal) if possible.
+    Я, (полное имя), в качестве (полное название должности), прошу медицинский отдел провести эвтаназию в качестве медицинской процедуры по причине (указать причину запроса). Я ознакомлен с последствиями данного решения, а медицинский персонал подтвердил, что оно является рациональным и гуманным. Претензий к медицинскому отделу по поводу соблюдения протоколов эвтаназии не имею.
+    По завершении процедуры, если это возможно, прошу утилизировать тело следующим способом: (способ утилизации).
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-request-construction-work = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-        REQUEST FOR CONSTRUCTION WORK
+    ЗАПРОС НА СТРОИТЕЛЬНЫЕ РАБОТЫ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the construction work in (department or object name) for the reason (reason for the request).
-    List of construction works:
-
+    Я, (полное имя), занимающий должность (полное название должности), прошу провести строительные работы в (название отдела или объекта) по причине (причина запроса).
+    Перечень строительных работ:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-request-modernization = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                REQUEST FOR MODERNIZATION
+    ЗАПРОС НА МОДЕРНИЗАЦИЮ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the modernization of the equipment in (department or object name) for the reason (reason for the request).
-    List of modernizations:
-
+    Я, (полное имя), занимающий должность (полное название должности), прошу модернизировать оборудование в (название отдела или объекта) по причине (причина запроса).
+    Перечень улучшений:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-complaint-violation-labor-rules = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            COMPLAINT ABOUT LABOR ORDER VIOLATION
+    ЖАЛОБА НА НАРУШЕНИЕ ТРУДОВОГО РЕГЛАМЕНТА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), believe that during the work of the department (department name), the following violations were committed:
+    Я, (полное имя), занимающий должность (полное название должности), считаю, что в ходе работы отдела (название отдела) были допущены следующие нарушения:
 
-    I request an internal investigation into these violations.
+    Прошу провести внутреннее расследование указанных нарушений.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-complaint-offense = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        COMPLAINT ABOUT VIOLATION OF LAW
+    ЖАЛОБА НА НАРУШЕНИЕ ЗАКОНА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), believe that (full name), in the position of (full job title), violated the Corporate Law because (reason).
-    What happened from my point of view:
-
+    Я, (полное имя), занимающий должность (полное название должности), считаю, что (полное имя), занимающий должность (полное название должности), нарушил корпоративное законодательство по причине (причина).
+    Описание произошедшего с моей точки зрения:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-permission-equipment = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-        PERMISSION FOR USE OF EQUIPMENT
+    РАЗРЕШЕНИЕ НА ИСПОЛЬЗОВАНИЕ ОБОРУДОВАНИЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of head of the department (full name of the department), authorize (full name), in the position of (full job title), to use the following work equipment of the department:
-
+    Я, (полное имя), в должности главы отдела (полное название отдела), разрешаю (полное имя), занимающему должность (полное название должности), использовать следующее рабочее оборудование отдела:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-permission-to-travel-in-case-of-threat = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            PERMISSION FOR MOVEMENT IN CASE OF THREAT
+    РАЗРЕШЕНИЕ НА ПЕРЕДВИЖЕНИЕ ПРИ УГРОЗЕ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), authorize the employee (full name), in the position of (full job title), to move around the station to perform their work duties.
-    Threat code levels for which this permission is given:
+    Я, (полное имя), занимающий должность (полное название должности), разрешаю сотруднику (полное имя), занимающему должность (полное название должности), перемещаться по станции для выполнения служебных обязанностей.
+    Уровни угрозы, при которых действует разрешение:
 
-    Authorized parts of the station for the employee's presence (you can specify the entire station):
-
+    Разрешённые для посещения части станции (можно указать всю станцию):
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-search-permission = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        PERMISSION FOR SEARCH
+    РАЗРЕШЕНИЕ НА ОБЫСК
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), authorize the search of (full name)/(full name of the department), in the position of (full job title).
-    Reason for the search:
-
+    Я, (полное имя), занимающий должность (полное название должности), разрешаю провести обыск (полное имя)/(полное название отдела), занимающего должность (полное название должности).
+    Причина проведения обыска:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-permission-to-carry-weapons = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    PERMISSION FOR WEAPON CARRYING
+    РАЗРЕШЕНИЕ НА НОШЕНИЕ ОРУЖИЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), authorize (full name), in the position of (full job title), to carry a weapon as long as it is used for its intended purpose. In case of violation, the permission is revoked and the weapon is confiscated by the Security Service.
-    Weapon and type of ammunition:
+    Я, (полное имя), занимающий должность (полное название должности), разрешаю (полное имя), занимающему должность (полное название должности), носить оружие при условии использования его по назначению. В случае нарушения разрешение аннулируется, а оружие конфискуется службой безопасности.
+    Оружие и тип боеприпасов:
 
-    Method of obtaining the weapon and ammunition:
+    Способ получения оружия и боеприпасов:
 
-    Reason for issuing the permission:
-
+    Причина выдачи разрешения:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-prescription-drug-authorization = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                PERMISSION FOR PRESCRIPTION MEDICATION
+    РАЗРЕШЕНИЕ НА РЕЦЕПТУРНЫЙ ПРЕПАРАТ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), authorize the storage and use of the prescription medication or narcotic "(full name of the substance)" for the patient (full name), in the position of (full job title).
-    Diagnosed condition:
+    Я, (полное имя), занимающий должность (полное название должности), разрешаю хранение и применение рецептурного препарата или наркотического вещества «(полное название вещества)» пациентом (полное имя), занимающим должность (полное название должности).
+    Диагностированное состояние:
 
-    Reason for prescribing the medication:
-
+    Причина назначения препарата:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-permission-dispose-body = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
     ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
