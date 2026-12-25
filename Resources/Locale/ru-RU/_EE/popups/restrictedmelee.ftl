@@ -1,1 +1,1 @@
-restricted-melee-component-attack-fail-too-large = Вы не можете как следует ухватиться за { CAPITALIZE(THE($item))}: похоже, он рассчитан на более крупные руки.
+restricted-melee-component-attack-fail-too-large = Не удаётся как следует ухватиться за { CAPITALIZE(THE($item))}: похоже, этот предмет рассчитан на более крупные руки.
