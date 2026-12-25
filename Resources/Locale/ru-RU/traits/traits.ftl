@@ -273,16 +273,16 @@ trait-name-Azaziba = Синта-Азазиба
 trait-description-Azaziba = Язык Могеша, сочетающий устную речь и жесты.
     После выхода Могеша на галактическую арену его популярность пошла на спад, однако он по-прежнему широко распространён среди унати, не подчинившихся культурному господству Гегемонии.
 trait-name-BionicArm = Бионическая рука
-trait-description-BionicArm =     Одна или несколько ваших конечностей заменены дорогими современными бионическими протезами. Это может быть реалистичная синтетическая плоть или заметная металлическая конструкция.
+trait-description-BionicArm = Одна или несколько ваших конечностей заменены дорогими современными бионическими протезами. Это может быть реалистичная синтетическая плоть или заметная металлическая конструкция.
     Протез значительно увеличивает силу владельца и позволяет голыми руками вскрывать преграды.
 trait-name-PlateletFactories = Тромбоцитарные фабрики
-trait-description-PlateletFactories =     Ваш организм дополнен рядом биоинженерных органов, повышающих шансы на долгосрочное выживание. Они будут поддерживать вас даже при тяжёлых травмах — вплоть до самой смерти, но не после неё.
+trait-description-PlateletFactories = Ваш организм дополнен рядом биоинженерных органов, повышающих шансы на долгосрочное выживание. Они будут поддерживать вас даже при тяжёлых травмах — вплоть до самой смерти, но не после неё.
     Естественное лечение больше не ограничено и постепенно восстанавливает любые виды урона, включая необычные повреждения вроде радиационного облучения и рака.
 trait-name-DermalArmor = Дермальная броня
-trait-description-DermalArmor =     Ваша кожа заменена гибкой, но прочной оболочкой из твёрдого полимера, покрытой слоем синтетической плоти.
+trait-description-DermalArmor = Ваша кожа заменена гибкой, но прочной оболочкой из твёрдого полимера, покрытой слоем синтетической плоти.
     Эта модификация снижает весь физический урон на 1,5 единицы, но увеличивает получаемый урон от электричества на 25%.
 trait-name-CyberEyes = Базовая система киберглаз
-trait-description-CyberEyes =     Один или оба ваших глаза заменены модульными механическими имплантами.
+trait-description-CyberEyes = Один или оба ваших глаза заменены модульными механическими имплантами.
     Их базовая функция — компенсировать недостатки естественного зрения владельца.
     Возможности имплантов можно расширить с помощью различных коммерчески доступных модулей.
 # trait-name-FlareShielding = Киберглаза: защита от повреждения глаз
@@ -291,92 +291,65 @@ trait-description-CyberEyes =     Один или оба ваших глаза �
 #    Это защищает от большинства ослепляющих вспышек, например от сварочной дуги.
 
 trait-name-CyberEyesSecurity = Киберглаза: модуль охраны
-trait-description-CyberEyesSecurity =     Ваши киберглаза дополнены встроенным охранным визором.
+trait-description-CyberEyesSecurity = Ваши киберглаза дополнены встроенным охранным визором.
     Эта модификация считается контрабандой для всех, кто не служит в станционной службе безопасности. Работодатель может отключить её перед отправкой на станцию.
 trait-name-CyberEyesMedical = Киберглаза: медицинский модуль
-trait-description-CyberEyesMedical =     Ваши киберглаза дополнены медицинским визором и анализатором химических веществ. Они позволяют отслеживать состояние живых организмов и определять состав растворов.
+trait-description-CyberEyesMedical = Ваши киберглаза дополнены медицинским визором и анализатором химических веществ. Они позволяют отслеживать состояние живых организмов и определять состав растворов.
 trait-name-CyberEyesDiagnostic = Киберглаза: диагностический модуль
-trait-description-CyberEyesDiagnostic =     Ваши киберглаза дополнены диагностическим визором и защитой от вспышек. Вы можете отслеживать состояние синтетических существ и защищать глаза от сварочных дуг.
+trait-description-CyberEyesDiagnostic = Ваши киберглаза дополнены диагностическим визором и защитой от вспышек. Вы можете отслеживать состояние синтетических существ и защищать глаза от сварочных дуг.
 trait-name-CyberEyesOmni = Киберглаза: премиальный комплект
-trait-description-CyberEyesOmni =     Этот дорогой имплант объединяет преимущества охранного, медицинского и диагностического модулей.
+trait-description-CyberEyesOmni = Этот дорогой имплант объединяет преимущества охранного, медицинского и диагностического модулей.
     Он считается контрабандой для всех, кто не служит в станционной службе безопасности, и работодатель может отключить его перед отправкой на станцию.
-trait-name-DispelPower = Normality Projection
-trait-description-DispelPower = 
-    Your Mentalic abilities include the power to enforce normality upon Noospheric phenomena.
-    This power, commonly known as "Dispel", allows the user to destroy otherworldly entities with their mind,
-    or to immediately end psychic effects.
-
-trait-name-MetapsionicPower = Metapsion
-trait-description-MetapsionicPower = 
-    You are able to intuitively sense the activation of psionic abilities, as well as send out a 'scanning' pulse
-    to detect whether or not psions are nearby. This ability has a wide area of effect, and cannot precisely
-    scan individual entities. Still, it is better than being blind.
-
-trait-name-HealingWordPower = Healing Word
-trait-description-HealingWordPower = 
-    Your Mentalic abilities includes the power to heal the wounded.
-    This power, commonly known as "Healing Word", allows the user to heal themselves or others with their mind.
-
-trait-name-XenoglossyPower = Xenoglossy
-trait-description-XenoglossyPower = 
-    An advanced form of Telepathy, Xenoglossy is the ability to speak using emotional and metaphysical concepts,
-    rather than words, to impart meaning directly into the minds of a listener. When speaking using Xenoglossy, a psion can be
-    universally understood by any entity, who will hear the words as if spoken in one's own native tongue. Additionally,
-    Xenoglossy grants the ability to divine the underlying emotional meaning from the minds of other speakers,
-    allowing its user to understand any spoken language as if it was the user's own native tongue.
-
-trait-name-PsychognomyPower = Psychognomist
-trait-description-PsychognomyPower = 
-    A special talent derived from Telepathy, Psychognomy is the ability to read the underlying imprint of telepathic messages.
-    A Psychognomist can glean additional information from their telepathy, seeing vague outlines of what the source of a message
-    might be. This information is not precise, and is largely only useful for narrowing down who the source of a message might be.
-
-trait-name-Redshirt = Redshirt
-trait-description-Redshirt = 
-    "They said this air would be breathable.
-    Get in, get out again, and no one gets hurt.
-    Something is pulling me up the hill.
-    I look down in my red shirt.
-    I look down in my red shirt."
-    Reduces your threshold for death by 100 points.
-
-trait-name-BrittleBoneDisease = Osteogenesis Imperfecta
-trait-description-BrittleBoneDisease = 
-    Also known as "brittle bone disease", people with this genetic disorder have bones that are easily broken,
-    often simply by moving. This trait reduces your threshold for critical injury by 50 points.
-
-trait-name-LightAmplification = Cyber-Eyes: Light Amplification Module
-trait-description-LightAmplification = 
-    Your Cyber-Eyes have been enhanced with a light amplifier module, enabling the user to toggle between standard sight and "Night Vision" mode.
-
-trait-name-ThermographicVision = Cyber-Eyes: Thermographic Scanner Module
-trait-description-ThermographicVision = 
-    Your Cyber-Eyes have been enhanced with a Thermographic Scanner. When enabled, it captures a snapshot of the user's surroundings, while highlighting all
-    biological life forms. It can even detect individuals through the walls of a station.
-
-trait-name-VoidbornBlackeye = Blackeye
-trait-description-VoidbornBlackeye = 
-    You lose your special Voidborn powers & respect amongst your peers, in return for some points. Effectively, you are only a Voidborn in name, not in practice.
-
-trait-name-LyreBird = Lyre Bird
-trait-description-LyreBird = 
-    Your talent for mimicry vastly exceeds the norms of others. You have the ability to perfectly imitate songs in their entirety.
-    Be your own full symphony orchestra, jazz group, or metal band.
-
-trait-name-NaniteAutoRepairBots = Nanite Auto-Repair Bots
-trait-description-NaniteAutoRepairBots = 
-    Your chassis has been outfitted with Nanite Repair Drones. Whenever your sensors detect that you've recieved structural damage, the NRDs will activate to bring you back to operational standards.
-
-trait-name-BionicLeg = Bionic Legs
-trait-description-BionicLeg = 
-    One or more of your limbs have been replaced with an expensive, state of the art bionic. It could be either one made of highly realistic synthflesh,
-    or a more obvious metal limb. This limb provides enhanced speed to it's user, allowing you to run away from situations faster or get to a place faster.
-
-# trait-name-FlareShieldingModule = IPC Eye Module: Flare Shielding
+trait-name-DispelPower = Проекция нормальности
+trait-description-DispelPower =     Ваши ментальные способности позволяют навязывать нормальность явлениям Ноосферы.
+    Эта способность, известная как «Рассеивание», позволяет уничтожать потусторонних существ силой мысли
+    или мгновенно прекращать психические эффекты.
+trait-name-MetapsionicPower = Метапсион
+trait-description-MetapsionicPower =     Вы способны интуитивно ощущать активацию псионических способностей и посылать сканирующий импульс,
+    определяющий наличие поблизости псионов. Импульс охватывает большую область, но не позволяет точно обнаружить отдельных существ.
+    Всё же это лучше, чем ничего не видеть.
+trait-name-HealingWordPower = Исцеляющее слово
+trait-description-HealingWordPower =     Ваши ментальные способности позволяют исцелять раненых.
+    Эта способность, известная как «Исцеляющее слово», позволяет лечить себя и других силой мысли.
+trait-name-XenoglossyPower = Ксеноглоссия
+trait-description-XenoglossyPower =     Продвинутая форма телепатии. Ксеноглоссия позволяет передавать смысл напрямую в сознание слушателя с помощью эмоциональных и метафизических понятий, а не слов.
+    Псион, использующий ксеноглоссию, будет понятен любому существу: каждый услышит его речь на своём родном языке.
+    Кроме того, ксеноглоссия позволяет улавливать эмоциональный смысл мыслей собеседника и понимать любую устную речь так, словно она звучит на родном языке псиона.
+trait-name-PsychognomyPower = Психогном
+trait-description-PsychognomyPower =     Особый талант, основанный на телепатии. Психогномия позволяет считывать скрытый отпечаток телепатических сообщений.
+    Психогном может получить дополнительную информацию из телепатического сигнала и увидеть смутные очертания его источника.
+    Эта информация неточна и полезна главным образом для того, чтобы сузить круг возможных отправителей.
+trait-name-Redshirt = Красная рубашка
+trait-description-Redshirt =     «Нам сказали, что здесь можно дышать.
+    Зайти, сделать дело и выйти — никто не пострадает.
+    Что-то тащит меня вверх по склону.
+    Я опускаю взгляд на свою красную рубашку.
+    Я снова смотрю на свою красную рубашку».
+    Порог смерти снижен на 100 единиц.
+trait-name-BrittleBoneDisease = Несовершенный остеогенез
+trait-description-BrittleBoneDisease =     Это генетическое заболевание также называют болезнью хрупких костей. Кости людей с этим нарушением легко ломаются,
+    иногда даже при обычном движении. Эта черта снижает порог получения критических травм на 50 единиц.
+trait-name-LightAmplification = Киберглаза: усилитель света
+trait-description-LightAmplification =     Ваши киберглаза оснащены усилителем света, позволяющим переключаться между обычным зрением и режимом «Ночное видение».
+trait-name-ThermographicVision = Киберглаза: термографический сканер
+trait-description-ThermographicVision =     Ваши киберглаза оснащены термографическим сканером. При активации он делает снимок окружающего пространства и выделяет все биологические формы жизни.
+    С его помощью можно обнаруживать людей даже сквозь стены станции.
+trait-name-VoidbornBlackeye = Чёрный глаз
+trait-description-VoidbornBlackeye =     В обмен на несколько очков вы теряете особые способности рождённых в пустоте и уважение сородичей.
+    По сути, вы остаетесь рождённым в пустоте только по названию.
+trait-name-LyreBird = Лирохвост
+trait-description-LyreBird =     Ваш талант к подражанию намного превосходит обычные способности. Вы можете безупречно воспроизводить песни целиком.
+    Станьте собственным симфоническим оркестром, джаз-бэндом или метал-группой.
+trait-name-NaniteAutoRepairBots = Наноботы автоматического ремонта
+trait-description-NaniteAutoRepairBots =     Ваш корпус оснащён ремонтными нанодронами. Как только датчики обнаруживают структурные повреждения, дроны активируются и восстанавливают вашу работоспособность.
+trait-name-BionicLeg = Бионические ноги
+trait-description-BionicLeg =     Одна или несколько ваших конечностей заменены дорогими современными бионическими протезами. Это может быть реалистичная синтетическая плоть или заметная металлическая конструкция.
+    Эти протезы увеличивают скорость передвижения и позволяют быстрее убегать от опасности или добираться до нужного места.
+# trait-name-FlareShieldingModule = Модуль глаз IPC: защита от вспышек
 # trait-description-FlareShieldingModule =
-#    Your cybereyes have been fitted with a photochromic lense that automatically darkens in response to intense stimuli.
-#    This provides immunity from most bright flashes of light, such as those from welding arcs, exclusive to IPCs because it only needs the module
-#    skipping the eye insertion process.
+#    Ваши киберглаза оснащены фотохромной линзой, которая автоматически затемняется при воздействии яркого света.
+#    Это защищает от большинства ослепляющих вспышек, например от сварочной дуги. Модуль предназначен только для IPC,
+#    поскольку для его установки не требуется процедура замены глаз.
 
 trait-name-SecurityEyesModule = IPC Eye Module: Sechud
 trait-description-SecurityEyesModule = 
