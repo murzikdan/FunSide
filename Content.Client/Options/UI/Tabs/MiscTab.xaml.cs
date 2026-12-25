@@ -43,7 +43,13 @@ namespace Content.Client.Options.UI.Tabs
             foreach (var layout in Enum.GetValues(typeof(ScreenType)))
             {
                 var name = layout.ToString()!;
-                HudLayoutOption.AddItem(name, id);
+                var displayName = layout switch
+                {
+                    ScreenType.Separated => Loc.GetString("ui-options-hud-layout-separated"),
+                    ScreenType.Overlay => Loc.GetString("ui-options-hud-layout-overlay"),
+                    _ => name,
+                };
+                HudLayoutOption.AddItem(displayName, id);
                 if (name == hudLayout)
                 {
                     HudLayoutOption.SelectId(id);

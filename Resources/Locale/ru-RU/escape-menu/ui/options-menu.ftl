@@ -327,3 +327,6 @@ cmd-options-help = Использование: options [вкладка]
 ui-options-function-look-up = Смотреть вверх / прицелиться
 ui-options-function-auto-get-up = Автоматически вставать после падения
 ui-options-function-hold-look-up = Удерживать клавишу для прицеливания
+
+ui-options-hud-layout-separated = Раздельный (классический)
+ui-options-hud-layout-overlay = Объединённый (общий экран)
