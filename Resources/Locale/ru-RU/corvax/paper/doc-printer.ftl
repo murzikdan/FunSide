@@ -651,231 +651,219 @@ doc-text-printer-prescription-drug-authorization =
                                 ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-permission-dispose-body = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    PERMISSION FOR BODY DISPOSAL
+    РАЗРЕШЕНИЕ НА УТИЛИЗАЦИЮ ТЕЛА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), authorize the disposal of the body of (full name), in the position of (full job title) due to the impossibility of its resuscitation and cloning.
-    Method of disposal:
-
+    Я, (полное имя), занимающий должность (полное название должности), разрешаю утилизировать тело (полное имя), занимающего должность (полное название должности), ввиду невозможности реанимации и клонирования.
+    Способ утилизации:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-construction-permit = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        PERMISSION FOR CONSTRUCTION
+    РАЗРЕШЕНИЕ НА СТРОИТЕЛЬСТВО
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), authorize (full name), in the position of (full job title), to carry out the reconfiguration of part of the station (indication of the reconfiguration location) for the reason (reason for reconfiguration).
-    Agreed scope of reconfiguration:
-
+    Я, (полное имя), занимающий должность (полное название должности), разрешаю (полное имя), занимающему должность (полное название должности), провести перепланировку части станции (указать место перепланировки) по причине (причина перепланировки).
+    Согласованный объём работ:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-permission-to-extend-marriage = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                PERMISSION FOR MARRIAGE EXTENSION
+    РАЗРЕШЕНИЕ НА РАСШИРЕНИЕ БРАКА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), give my permission for the extension of the marriage contracted between:
-    (Full name), in the position of (full job title)
+    Я, (полное имя), занимающий должность (полное название должности), даю согласие на расширение брака, заключённого между:
+    (Полное имя), занимающим должность (полное название должности)
     ⠀...
-    (Full name), in the position of (full job title)
-    For the inclusion of new spouses in this marriage:
-    (Full name), in the position of (full job title)
+    (Полное имя), занимающим должность (полное название должности)
+    Для включения в этот брак новых супругов:
+    (Полное имя), занимающим должность (полное название должности)
     ⠀...
-    (Full name), in the position of (full job title)
+    (Полное имя), занимающим должность (полное название должности)
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-order-dismissal = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                            ORDER FOR DISMISSAL
+    ПРИКАЗ ОБ УВОЛЬНЕНИИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), order the dismissal of the employee (full name) from the department (department name) in the position of (dismissed employee's full job title) for the reason:
-
+    Я, (полное имя), занимающий должность (полное название должности), приказываю уволить сотрудника (полное имя) из отдела (название отдела) с должности (полное название должности увольняемого) по следующей причине:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-order-deprivation-access = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        ORDER TO REVOKE ACCESS
+    ПРИКАЗ ОБ ОТЗЫВЕ ДОСТУПА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), order to revoke the following access from the employee (full name) in the position of (full job title):
-
+    Я, (полное имя), занимающий должность (полное название должности), приказываю отозвать у сотрудника (полное имя), занимающего должность (полное название должности), следующие уровни доступа:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-order-encouragement = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                            ORDER FOR ENCOURAGEMENT
+    ПРИКАЗ О ПООЩРЕНИИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title) award (full name), in the position of (awardee's full job title), with a medal/certificate/memento/prize in the amount of (prize amount) for the following merits:
-
+    Я, (полное имя), занимающий должность (полное название должности), награждаю (полное имя), занимающего должность (полное название должности награждаемого), медалью/грамотой/памятным подарком/премией в размере (размер премии) за следующие заслуги:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-order-parole-prisoner = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    ORDER FOR PRISONER PAROLE
+    ПРИКАЗ ОБ УСЛОВНО-ДОСРОЧНОМ ОСВОБОЖДЕНИИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), authorize the release of the prisoner (full name) to the brig/permanent brig. After the issuance of the parole, the prisoner will be assigned a civilian profession with mandatory work until the end of the shift.
-    Assigned profession:
+    Я, (полное имя), занимающий должность (полное название должности), разрешаю освободить заключённого (полное имя) из брига/перманентного брига. После освобождения заключённому будет назначена гражданская профессия с обязательным выполнением работы до конца смены.
+    Назначенная профессия:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-order-recognizing-sentience-creature = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            ORDER OF RECOGNITION OF SENTIENCE OF A CREATURE
+    ПРИКАЗ О ПРИЗНАНИИ СУЩЕСТВА РАЗУМНЫМ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    During the testing of the creature, signs of higher brain activity and intelligence of this creature were identified, its ability to think, learn, understand morality, and the presence of common sense in actions. Thus, I, (full name), in the position of (full job title), based on the principles of equality of rights of all sentient beings established by the OPRS, recognize this creature as sentient.
-    Appearance of the creature:
+    В ходе изучения существа были обнаружены признаки развитой мозговой деятельности и интеллекта, способности мыслить, обучаться, понимать мораль и руководствоваться здравым смыслом. Таким образом, я, (полное имя), занимающий должность (полное название должности), руководствуясь принципами равенства прав всех разумных существ, установленными ОПРС, признаю данное существо разумным.
+    Внешний вид существа:
 
-    Assigned full name of the creature:
+    Присвоенное существу полное имя:
 
-    Creature accepted/not accepted as a passenger of the station until the end of the shift.
+    Существо принято/не принято в качестве пассажира станции до конца смены.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-order-medical-intervention = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-    ORDER FOR MEDICAL INTERVENTION
+    ПРИКАЗ О МЕДИЦИНСКОМ ВМЕШАТЕЛЬСТВЕ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), order the medical intervention for the purpose of (description of the purpose of the medical intervention), in relation to (full name) in the position of (full job title).
-    Basis for the operation:
-
+    Я, (полное имя), занимающий должность (полное название должности), приказываю провести медицинское вмешательство с целью (описание цели вмешательства) в отношении (полное имя), занимающего должность (полное название должности).
+    Основание для проведения процедуры:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-product-manufacturing-order = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    ORDER FOR PRODUCT MANUFACTURING
+    ЗАКАЗ НА ИЗГОТОВЛЕНИЕ ПРОДУКЦИИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request the department (department name) to manufacture the product.
-    List of required products:
+    Я, (полное имя), занимающий должность (полное название должности), прошу отдел (название отдела) изготовить следующую продукцию.
+    Перечень необходимых изделий:
 
-    Reason for the order:
-
+    Причина заказа:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-order-purchase-resources-equipment = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color] [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            ORDER FOR THE PURCHASE OF RESOURCES AND EQUIPMENT
+    ЗАКАЗ НА ЗАКУПКУ РЕСУРСОВ И ОБОРУДОВАНИЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    List of items to order:
+    Перечень заказываемых предметов:
 
-    Delivery location:
+    Место доставки:
 
-    Reason:
-
+    Причина:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-ordering-special-equipment = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    ORDER FOR SPECIAL EQUIPMENT
+    ЗАКАЗ НА СПЕЦИАЛЬНОЕ ОБОРУДОВАНИЕ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), request special equipment for the station from Central Command.
-    List of requested equipment:
-
-    Reason for request:
-
+    Я, (полное имя), занимающий должность (полное название должности), прошу Центральное командование предоставить станции специальное оборудование.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-order-purchase-weapons = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
     ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
