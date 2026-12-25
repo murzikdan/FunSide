@@ -1,0 +1,17 @@
+- type: entity
+  id: SpaceGrapplingHook
+  parent: BaseItem
+  name: крюк-кошка
+  description: Магнитный трос для перемещения между высотными слоями космоса.
+  components:
+  - type: Sprite
+    sprite: Objects/Tools/fulton.rsi
+    state: extraction_pack
+  - type: Item
+    size: Normal
+  - type: ActionGrant
+    actions:
+    - ActionSpaceGrapplingHook
+  - type: ItemActionGrant
+    actions:
+    - ActionSpaceGrapplingHook
