@@ -1,0 +1,15 @@
+- type: entity
+  id: ActionSpaceGrapplingHook
+  name: Крюк-кошка
+  description: Зацепиться за метеорит на другой высоте и подтянуться к нему.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: EntityTargetAction
+    icon:
+      sprite: Objects/Tools/fulton.rsi
+      state: extraction_pack
+    itemIconStyle: NoItem
+    range: 8
+    checkCanAccess: true
+    canTargetSelf: false
+    event: !type:SpaceGrapplingHookActionEvent
