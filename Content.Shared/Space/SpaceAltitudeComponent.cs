@@ -16,6 +16,18 @@ public sealed partial class SpaceAltitudeComponent : Component
     /// </summary>
     [DataField, AutoNetworkedField]
     public int Level;
+
+    /// <summary>Target height while a grappling hook is pulling the entity.</summary>
+    [DataField, AutoNetworkedField]
+    public int GrappleTargetLevel;
+
+    /// <summary>Time accumulated toward the next gradual height step.</summary>
+    [DataField, AutoNetworkedField]
+    public float GrappleAltitudeAccumulator;
+
+    /// <summary>Whether this entity is currently changing height due to a grappling hook.</summary>
+    [DataField, AutoNetworkedField]
+    public bool GrappleAltitudeActive;
 }
 
 /// <summary>Move one altitude level upward.</summary>
