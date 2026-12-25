@@ -1,1 +1,1 @@
-chat-speech-verb-name-xelthia = Ксельтия
+chat-speech-verb-name-xelthia = Кселтия
