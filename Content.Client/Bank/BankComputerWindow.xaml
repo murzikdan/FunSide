@@ -22,6 +22,11 @@
             <Button Name="Withdraw1000" Text="{Loc 'bank-computer-withdraw-1000'}" />
             <Button Name="Withdraw5000" Text="{Loc 'bank-computer-withdraw-5000'}" />
         </BoxContainer>
+        <controls:Separator StyleClasses="LowDivider" />
+        <Label Text="Доска наград за задержание должников" />
+        <ScrollContainer MinSize="0 70" MaxSize="0 110" HorizontalExpand="True">
+            <BoxContainer Name="BountyList" Orientation="Vertical" SeparationOverride="4" />
+        </ScrollContainer>
         <Label Text="{Loc 'bank-computer-deposit-hint'}" />
     </BoxContainer>
 </controls:FancyWindow>
