@@ -14,3 +14,5 @@ bank-computer-take-10000 = Взять кредит 10 000
 bank-computer-withdraw-1000 = Снять 1 000
 bank-computer-withdraw-5000 = Снять 5 000
 bank-computer-deposit-hint = Используйте пачку наличных на компьютере, чтобы внести деньги и погасить долг.
+bank-computer-bounty-paid = Вы получили награду: {$amount} кредитов.
+bank-computer-no-bounties = Активных контрактов нет.
