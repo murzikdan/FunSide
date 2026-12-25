@@ -1,82 +1,66 @@
 trait-name-Blindness = Слепота
-trait-description-Blindness =     Вы практически полностью слепы и не можете чётко видеть предметы, находящиеся дальше нескольких метров.
+trait-description-Blindness = Вы практически полностью слепы и не можете чётко видеть предметы, находящиеся дальше нескольких метров.
     [color=red]Это состояние невозможно вылечить.[/color]
 trait-examined-Blindness = [color=lightblue]Глаза {CAPITALIZE(POSS-ADJ($target))} мутные и расфокусированные. Похоже, {SUBJECT($target)} почти ничего не видит.[/color]
 trait-name-Narcolepsy = Нарколепсия
-trait-description-Narcolepsy =     Из-за неврологического расстройства вам трудно контролировать циклы сна и бодрствования.
+trait-description-Narcolepsy = Из-за неврологического расстройства вам трудно контролировать циклы сна и бодрствования.
     Поэтому в течение дня вы можете неоднократно ненадолго засыпать.
 trait-name-Pacifist = Пацифизм
-trait-description-Pacifist =     По моральным убеждениям или вследствие модификации тела
+trait-description-Pacifist = По моральным убеждениям или вследствие модификации тела
     вы не способны причинить вред другому живому существу или даже рискнуть навредить ему,
     независимо от того, какую угрозу оно представляет.
 trait-name-SelfAware = Самоосознанность
-trait-description-SelfAware =     Вы прекрасно чувствуете собственное тело и его реакции.
+trait-description-SelfAware = Вы прекрасно чувствуете собственное тело и его реакции.
     Вы можете точно оценить тяжесть ран и ожогов, как с помощью анализатора здоровья,
     а также определить наличие токсического урона или удушья.
 trait-name-LightweightDrunk = Быстрое опьянение
-trait-description-LightweightDrunk =     Ваш организм необычайно восприимчив к воздействию алкоголя.
+trait-description-LightweightDrunk = Ваш организм необычайно восприимчив к воздействию алкоголя.
     Поэтому алкоголь значительно сильнее влияет на ваши когнитивные функции.
     Примечание: это касается только [color=blue]визуальных эффектов[/color] опьянения и не влияет на порог алкогольного отравления.
 trait-name-HeavyweightDrunk = Устойчивость к алкоголю
-trait-description-HeavyweightDrunk =     Ваш организм выработал исключительную устойчивость к алкоголю — даже напитки, кажется, побаиваются вас.
+trait-description-HeavyweightDrunk = Ваш организм выработал исключительную устойчивость к алкоголю — даже напитки, кажется, побаиваются вас.
     Поэтому алкоголь гораздо слабее влияет на ваши когнитивные функции.
     Примечание: это касается только [color=blue]визуальных эффектов[/color] опьянения и не влияет на порог алкогольного отравления.
 trait-name-LiquorLifeline = Алкоголь — лучшее лекарство
-trait-description-LiquorLifeline =     Забудьте о враче — лучше загляните в бар за своей «этаноловой микстурой»!
+trait-description-LiquorLifeline = Забудьте о враче — лучше загляните в бар за своей «этаноловой микстурой»!
     В состоянии опьянения вы постепенно исцеляете урон [color=red]от ушибов[/color], [color=orange]жара[/color], [color=orange]электричества[/color] и [color=orange]холода[/color]. Скорость лечения зависит от степени опьянения.
     Вы также получаете преимущества черты [color=lightblue]«Устойчивость к алкоголю»[/color].
 trait-name-Muted = Немота
-trait-description-Muted =     Из-за особенностей развития организма или установленных модификаций вы не способны пользоваться устной речью.
+trait-description-Muted = Из-за особенностей развития организма или установленных модификаций вы не способны пользоваться устной речью.
     Это может затруднять общение с окружающими и использование радиосвязи.
     Чтобы компенсировать это ограничение, вас обучили галактическому языку жестов.
 trait-name-BloodDeficiency = Дефицит крови
-trait-description-BloodDeficiency =     Ваш организм теряет больше крови, чем способен восполнить.
+trait-description-BloodDeficiency = Ваш организм теряет больше крови, чем способен восполнить.
     Вы постепенно теряете кровь и без лечения в конце концов умрёте от кровопотери.
 trait-name-Hemophilia = Гемофилия
-trait-description-Hemophilia =     Способность вашего организма образовывать тромбы нарушена.
+trait-description-Hemophilia = Способность вашего организма образовывать тромбы нарушена.
     Вы истекаете кровью вдвое дольше, у вас легко появляются синяки, а получаемый урон от тупых ударов увеличен на 10%.
-trait-name-Paracusia = Paracusia
-trait-description-Paracusia = 
-    The challenges of deep space life have led you to experience chronic and frequent auditory hallucinations,
-    causing you to perceive sounds that are not really there.
-
-trait-name-PirateAccent = Pirate Accent
-trait-description-PirateAccent = 
-    Your interactions with space pirates or a fascination with their culture
-    have influenced your speech, causing you to communicate in a manner characteristic of pirates.
-
-trait-name-Accentless = Accentless
-trait-description-Accentless = 
-    You may have developed in isolation or separation from other repsentatives of your species,
-    which resulted in you not having the typical accent that your species peers may possess.
-
-trait-name-FrontalLisp = Frontal Lisp
-trait-description-FrontalLisp = 
-    An abnormality in the development of your speech has caused you to pronounce the "s" and "z" sounds similarly to "th".
-    In other words, you thpeak with a lithp.
-
-trait-name-Stutter = Stutter
-trait-description-Stutter = 
-    Either due to a speech disorder, or due to anxiety or stress, you often find yourself stuttering while trying to speak.
-
-trait-name-Southern = Southern Drawl
-trait-description-Southern = You have a different way of speakin'.
-
-trait-name-GermanAccent = German accent
-trait-description-GermanAccent = You speak with a German accent.
-
-trait-name-RussianAccent = Russian accent
-trait-description-RussianAccent = You speak with a Russian accent.
-
-trait-name-FrenchAccent = French accent
-trait-description-FrenchAccent = You speak with a French accent.
-
-trait-name-ItalianAccent = Italian accent
-trait-description-ItalianAccent = You speak with a Italian accent.
-
-trait-name-SpanishAccent = Spanish accent
-trait-description-SpanishAccent = You speak with a Spanish accent.
-
+trait-name-Paracusia = Слуховые галлюцинации
+trait-description-Paracusia =     Трудности жизни в глубоком космосе привели к хроническим и частым слуховым галлюцинациям.
+    Вы слышите звуки, которых на самом деле не существует.
+trait-name-PirateAccent = Пиратский акцент
+trait-description-PirateAccent =     Общение с космическими пиратами или увлечение их культурой повлияло на вашу речь.
+    Теперь вы разговариваете так, как принято среди пиратов.
+trait-name-Accentless = Без акцента
+trait-description-Accentless =     Возможно, вы выросли в изоляции от других представителей своего вида.
+    Поэтому у вас отсутствует характерный для вашей расы акцент.
+trait-name-FrontalLisp = Межзубный шепелявый выговор
+trait-description-FrontalLisp =     Особенность развития речи заставляет вас произносить звуки «с» и «з» подобно английскому «th».
+    Иными словами, вы шепелявите.
+trait-name-Stutter = Заикание
+trait-description-Stutter =     Из-за речевого расстройства, тревоги или стресса вы часто запинаетесь во время разговора.
+trait-name-Southern = Южный говор
+trait-description-Southern =     У вас своеобразная манера речи с характерной южной протяжностью.
+trait-name-GermanAccent = Немецкий акцент
+trait-description-GermanAccent =     Вы говорите с немецким акцентом.
+trait-name-RussianAccent = Русский акцент
+trait-description-RussianAccent =     Вы говорите с русским акцентом.
+trait-name-FrenchAccent = Французский акцент
+trait-description-FrenchAccent =     Вы говорите с французским акцентом.
+trait-name-ItalianAccent = Итальянский акцент
+trait-description-ItalianAccent =     Вы говорите с итальянским акцентом.
+trait-name-SpanishAccent = Испанский акцент
+trait-description-SpanishAccent =     Вы говорите с испанским акцентом.
 trait-name-Snoring = Snoring
 trait-description-Snoring = You tend to snore loudly while sleeping.
 
