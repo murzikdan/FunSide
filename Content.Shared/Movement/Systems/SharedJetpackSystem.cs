@@ -1,4 +1,4 @@
-using Content.Shared.Actions;
+using Content.Shared.Actions;\nusing Content.Shared.Space;
 using Content.Shared.CCVar;
 using Content.Shared.Gravity;
 using Content.Shared.Interaction.Events;
@@ -15,7 +15,7 @@ namespace Content.Shared.Movement.Systems;
 
 public abstract class SharedJetpackSystem : EntitySystem
 {
-    [Dependency] private readonly MovementSpeedModifierSystem _movementSpeedModifier = default!;
+    [Dependency] private readonly SharedActionsSystem _actions = default!;\n    [Dependency] private readonly MovementSpeedModifierSystem _movementSpeedModifier = default!;
     [Dependency] protected readonly SharedAppearanceSystem Appearance = default!;
     [Dependency] protected readonly SharedContainerSystem Container = default!;
     [Dependency] private readonly SharedMoverController _mover = default!;
@@ -92,6 +92,8 @@ public abstract class SharedJetpackSystem : EntitySystem
     private void SetupUser(EntityUid user, EntityUid jetpackUid)
     {
         var userComp = EnsureComp<JetpackUserComponent>(user);
+        _actions.AddAction(user, ref userComp.AltitudeUpActionEntity, "ActionSpaceAltitudeUp");
+        _actions.AddAction(user, ref userComp.AltitudeDownActionEntity, "ActionSpaceAltitudeDown");
         _mover.SetRelay(user, jetpackUid);
 
         if (TryComp<PhysicsComponent>(user, out var physics))
@@ -102,8 +104,12 @@ public abstract class SharedJetpackSystem : EntitySystem
 
     private void RemoveUser(EntityUid uid)
     {
-        if (!RemComp<JetpackUserComponent>(uid))
+        if (!TryComp<JetpackUserComponent>(uid, out var userComp))
             return;
+
+        _actions.RemoveAction(uid, userComp.AltitudeUpActionEntity);
+        _actions.RemoveAction(uid, userComp.AltitudeDownActionEntity);
+        RemComp<JetpackUserComponent>(uid);
 
         if (TryComp<PhysicsComponent>(uid, out var physics))
             _physics.SetBodyStatus(uid, physics, BodyStatus.OnGround);
@@ -134,8 +140,6 @@ public abstract class SharedJetpackSystem : EntitySystem
     private void OnJetpackGetAction(EntityUid uid, JetpackComponent component, GetItemActionsEvent args)
     {
         args.AddAction(ref component.ToggleActionEntity, component.ToggleAction);
-        args.AddAction(ref component.AltitudeUpActionEntity, component.AltitudeUpAction);
-        args.AddAction(ref component.AltitudeDownActionEntity, component.AltitudeDownAction);
     }
 
     private bool IsEnabled(EntityUid uid)
