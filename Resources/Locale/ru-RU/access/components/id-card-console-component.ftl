@@ -6,6 +6,7 @@ id-card-console-window-job-title-label = Должность:
 id-card-console-window-eject-button = Извлечь
 id-card-console-window-insert-button = Вставить
 id-card-console-window-job-selection-label = Шаблоны должностей (задают отдел и значок должности):
+
 access-id-card-console-component-no-hands-error = У вас нет рук.
 id-card-console-privileged-id = Карта с правами
 id-card-console-target-id = Целевая карта
