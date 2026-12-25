@@ -109,8 +109,7 @@ public sealed class BankComputerSystem : EntitySystem
 
     private void OnWithdraw(EntityUid uid, BankComputerComponent component, BankComputerWithdrawMessage args)
     {
-        if (!TryGetAccount(args.Actor, out _, out var account) ||
-            !Transform(args.Actor).Coordinates.IsValid(EntityManager))
+        if (!TryGetAccount(args.Actor, out _, out var account))
             return;
 
         var amount = Math.Clamp(args.Amount, 1, 100000);
@@ -153,7 +152,7 @@ public sealed class BankComputerSystem : EntitySystem
         _stacks.SetCount(args.Used, 0, stack);
         args.Handled = true;
 
-        _popup.PopupEntity(Loc.GetString("bank-computer-cash-deposited", ("amount", deposited)), uid, args.User);
-        UpdateUi(uid, args.User);
+        _popup.PopupEntity(Loc.GetString("bank-computer-cash-deposited", ("amount", deposited)), computer, args.User);
+        UpdateUi(computer, args.User);
     }
 }
