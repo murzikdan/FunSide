@@ -93,95 +93,95 @@ accent-scottish-words-replace-29 = балакать
 accent-scottish-words-30 = друг
 accent-scottish-words-replace-30 = приятель
 
-accent-scottish-words-31 = too
-accent-scottish-words-replace-31 = tae
+accent-scottish-words-31 = слишком
+accent-scottish-words-replace-31 = чересчур
 
-accent-scottish-words-32 = my
-accent-scottish-words-replace-32 = me
+accent-scottish-words-32 = мой
+accent-scottish-words-replace-32 = мой-то
 
-accent-scottish-words-33 = not
-accent-scottish-words-replace-33 = nae
+accent-scottish-words-33 = не
+accent-scottish-words-replace-33 = не-а
 
-accent-scottish-words-34 = dad
-accent-scottish-words-replace-34 = da
+accent-scottish-words-34 = папа
+accent-scottish-words-replace-34 = батя
 
-accent-scottish-words-35 = mom
-accent-scottish-words-replace-35 = maw
+accent-scottish-words-35 = мама
+accent-scottish-words-replace-35 = мамка
 
-accent-scottish-words-36 = newbie
-accent-scottish-words-replace-36 = greenbeard
+accent-scottish-words-36 = новичок
+accent-scottish-words-replace-36 = салага
 
-accent-scottish-words-37 = noob
-accent-scottish-words-replace-37 = greenbeard
+accent-scottish-words-37 = нуб
+accent-scottish-words-replace-37 = салага
 
-accent-scottish-words-38 = noobie
-accent-scottish-words-replace-38 = greenbeard
+accent-scottish-words-38 = новичок
+accent-scottish-words-replace-38 = салага
 
-accent-scottish-words-39 = professional
-accent-scottish-words-replace-39 = greybeard
+accent-scottish-words-39 = профессионал
+accent-scottish-words-replace-39 = мастерюга
 
-accent-scottish-words-40 = veteran
-accent-scottish-words-replace-40 = greybeard
+accent-scottish-words-40 = ветеран
+accent-scottish-words-replace-40 = старожил
 
-accent-scottish-words-41 = fuck
-accent-scottish-words-replace-41 = feck
+accent-scottish-words-41 = блядь
+accent-scottish-words-replace-41 = ё-моё
 
-accent-scottish-words-42 = would
-accent-scottish-words-replace-42 = wou
+accent-scottish-words-42 = бы
+accent-scottish-words-replace-42 = б
 
-accent-scottish-words-43 = should
-accent-scottish-words-replace-43 = shou
+accent-scottish-words-43 = следует
+accent-scottish-words-replace-43 = надоб
 
-accent-scottish-words-44 = could
-accent-scottish-words-replace-44 = cou
+accent-scottish-words-44 = мог бы
+accent-scottish-words-replace-44 = могобы
 
-accent-scottish-words-45 = would've
-accent-scottish-words-replace-45 = wou'hae
+accent-scottish-words-45 = было бы
+accent-scottish-words-replace-45 = было б
 
-accent-scottish-words-46 = should've
-accent-scottish-words-replace-46 = shou'hae
+accent-scottish-words-46 = следовало бы
+accent-scottish-words-replace-46 = надоб было
 
-accent-scottish-words-47 = could've
-accent-scottish-words-replace-47 = cou'hae
+accent-scottish-words-47 = смог бы
+accent-scottish-words-replace-47 = смогобы
 
-accent-scottish-words-48 = wouldve
-accent-scottish-words-replace-48 = wouhae
+accent-scottish-words-48 = былобы
+accent-scottish-words-replace-48 = былоб
 
-accent-scottish-words-49 = shouldve
-accent-scottish-words-replace-49 = shouhae
+accent-scottish-words-49 = следовалобы
+accent-scottish-words-replace-49 = надоб
 
-accent-scottish-words-50 = couldve
-accent-scottish-words-replace-50 = couhae
+accent-scottish-words-50 = смогбы
+accent-scottish-words-replace-50 = смогб
 
-accent-scottish-words-51 = would'nt
-accent-scottish-words-replace-51 = wou'nae
+accent-scottish-words-51 = не стал бы
+accent-scottish-words-replace-51 = не сталоб
 
-accent-scottish-words-52 = should'nt
-accent-scottish-words-replace-52 = shou'nae
+accent-scottish-words-52 = не следовало бы
+accent-scottish-words-replace-52 = не надоб
 
-accent-scottish-words-53 = could'nt
-accent-scottish-words-replace-53 = cou'nae
+accent-scottish-words-53 = не смог бы
+accent-scottish-words-replace-53 = не смогоб
 
-accent-scottish-words-54 = wouldnt
-accent-scottish-words-replace-54 = wounae
+accent-scottish-words-54 = несталбы
+accent-scottish-words-replace-54 = несталоб
 
-accent-scottish-words-55 = shouldnt
-accent-scottish-words-replace-55 = shounae
+accent-scottish-words-55 = ненадоб
+accent-scottish-words-replace-55 = ненад
 
-accent-scottish-words-56 = couldnt
-accent-scottish-words-replace-56 = counae
+accent-scottish-words-56 = несмогбы
+accent-scottish-words-replace-56 = несмогб
 
-accent-scottish-words-57 = have
-accent-scottish-words-replace-57 = hae
+accent-scottish-words-57 = иметь
+accent-scottish-words-replace-57 = иметь-то
 
-accent-scottish-words-58 = no
-accent-scottish-words-replace-58 = nae
+accent-scottish-words-58 = нет
+accent-scottish-words-replace-58 = не-а
 
-accent-scottish-words-59 = to
-accent-scottish-words-replace-59 = tae
+accent-scottish-words-59 = чтобы
+accent-scottish-words-replace-59 = шоб
 
-accent-scottish-words-60 = the
-accent-scottish-words-replace-60 = tha
+accent-scottish-words-60 = этот
+accent-scottish-words-replace-60 = энтот
 
 accent-scottish-words-61 = have
 accent-scottish-words-replace-61 = hae
