@@ -23,3 +23,6 @@ public sealed partial class SpaceAltitudeUpActionEvent : InstantActionEvent { }
 
 /// <summary>Move one altitude level downward.</summary>
 public sealed partial class SpaceAltitudeDownActionEvent : InstantActionEvent { }
+
+/// <summary>Launch a tether at an entity in another altitude band and pull toward it.</summary>
+public sealed partial class SpaceGrapplingHookActionEvent : EntityTargetActionEvent { }
