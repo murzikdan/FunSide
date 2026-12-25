@@ -420,50 +420,50 @@ accent-scottish-words-replace-146 = служивый
 accent-scottish-words-147 = секьюрити
 accent-scottish-words-replace-147 = служивый
 
-accent-scottish-words-148 = a
-accent-scottish-words-replace-148 = ae
+accent-scottish-words-148 = один
+accent-scottish-words-replace-148 = раз
 
-accent-scottish-words-149 = certain
-accent-scottish-words-replace-149 = cocksure
+accent-scottish-words-149 = определённый
+accent-scottish-words-replace-149 = верный
 
-accent-scottish-words-150 = to all
-accent-scottish-words-replace-150 = t'all
+accent-scottish-words-150 = всем
+accent-scottish-words-replace-150 = всем-ка
 
-accent-scottish-words-151 = old
-accent-scottish-words-replace-151 = ol'
+accent-scottish-words-151 = старый
+accent-scottish-words-replace-151 = старенький
 
-accent-scottish-words-152 = filthy
-accent-scottish-words-replace-152 = manky
+accent-scottish-words-152 = грязный
+accent-scottish-words-replace-152 = замызганный
 
-accent-scottish-words-153 = i do not know
-accent-scottish-words-replace-153 = ah dinnae ken
+accent-scottish-words-153 = я не знаю
+accent-scottish-words-replace-153 = понятия не имею
 
-accent-scottish-words-154 = dumbass
-accent-scottish-words-replace-154 = bampot
+accent-scottish-words-154 = придурок
+accent-scottish-words-replace-154 = балбес
 
-accent-scottish-words-155 = there
-accent-scottish-words-replace-155 = thare
+accent-scottish-words-155 = там
+accent-scottish-words-replace-155 = тамо
 
-accent-scottish-words-156 = from
-accent-scottish-words-replace-156 = frae
+accent-scottish-words-156 = из
+accent-scottish-words-replace-156 = изо
 
-accent-scottish-words-157 = highland
-accent-scottish-words-replace-157 = hielan
+accent-scottish-words-157 = хайленд
+accent-scottish-words-replace-157 = горец
 
-accent-scottish-words-158 = high
-accent-scottish-words-replace-158 = hie
+accent-scottish-words-158 = высокий
+accent-scottish-words-replace-158 = высоченный
 
-accent-scottish-words-159 = syndicate agent
-accent-scottish-words-replace-159 = snakey bastard
+accent-scottish-words-159 = агент синдиката
+accent-scottish-words-replace-159 = синдикатский гад
 
-accent-scottish-words-160 = syndicate
-accent-scottish-words-replace-160 = snake
+accent-scottish-words-160 = синдикат
+accent-scottish-words-replace-160 = змеюки
 
-accent-scottish-words-161 = syndicates
-accent-scottish-words-replace-161 = snakes
+accent-scottish-words-161 = синдикаты
+accent-scottish-words-replace-161 = змеюки
 
-accent-scottish-words-162 = nukies
-accent-scottish-words-replace-162 = reddies
+accent-scottish-words-162 = нюки
+accent-scottish-words-replace-162 = краснопузы
 
-accent-scottish-words-163 = syndicate agents
-accent-scottish-words-replace-163 = snakey bastards
+accent-scottish-words-163 = агенты синдиката
+accent-scottish-words-replace-163 = синдикатские гады
