@@ -1060,138 +1060,143 @@ doc-text-printer-judgment =
     Автор документа:
     Должность автора:
 
-    Я, (полное имя), занимающий должность (полное название должности), выношу судебное решение в отношении (полное имя), занимающего должность (полное название должности):
+    Я, (полное имя), занимающий должность (полное название должности), выношу решение по судебному делу в отношении (полное имя), занимающего должность (полное название должности).
+    Предполагаемые нарушения:
 
-    Суть решения:
+    Решение службы безопасности по итогам разбирательства:
 
-    Основания для вынесения решения:
+    Время, проведённое под стражей до судебного разбирательства:
+
+    Данное лицо нарушило следующие статьи корпоративного законодательства:
+    (перечень статей)
+    С учётом всех смягчающих и отягчающих обстоятельств назначается следующее наказание:
+    (срок заключения, пожизненное заключение или смертная казнь)
+    Административное наказание:
+    (понижение в должности, увольнение)
+    Срок заключения начинается с:
+    (время начала заключения)
+    Моё решение обосновано следующим:
     =============================================
                                 ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-statement-health = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    HEALTH CONDITION CONCLUSION
+    ЗАКЛЮЧЕНИЕ О СОСТОЯНИИ ЗДОРОВЬЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    The patient (full name), in the position of (full job title), was referred for a medical examination due to (reason for examination). A complete examination of the patient was carried out, and the necessary studies and tests were conducted.
-    Composition of the medical commission:
-    (Doctor's full name, full job title or specialization)
-    Patient's condition upon admission:
+    Пациент (полное имя), занимающий должность (полное название должности), направлен на медицинское обследование по причине (причина обследования). Пациент прошёл полное обследование, были проведены необходимые исследования и анализы.
+    Состав медицинской комиссии:
+    (Полное имя врача, полное название должности или специализация)
+    Состояние пациента при поступлении:
 
-    Diagnosis:
+    Диагноз:
 
-    Patient's psychological condition:
+    Психологическое состояние пациента:
 
-    Treatment provided during hospitalization:
-
+    Лечение, проведённое во время госпитализации:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-decision-to-start-trial = 
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станция XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            DECISION ON THE START OF A LEGAL PROCEEDING
+    РЕШЕНИЕ О НАЧАЛЕ СУДЕБНОГО РАЗБИРАТЕЛЬСТВА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Время с начала смены и дата:
+    Автор документа:
+    Должность автора:
 
-    I, (full name), in the position of (full job title), report the beginning of a legal proceeding for the case of (full name) due to the complexity and ambiguity of the case.
-    Alleged violations:
-
+    Я, (полное имя), занимающий должность (полное название должности), сообщаю о начале судебного разбирательства по делу (полное имя) ввиду сложности и неоднозначности дела.
+    Предполагаемые нарушения:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-error-loading-form-header = 
     ⠀[color=#B50F1D] ███░██████░███[/color]
-    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Document template[/head]
-    ⠀[color=#B50F1D] █░░░░████░░░░█[/color]             [head=3]Syndicate[/head]
-    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Station XX-000 SY[/bold]
+    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]      [head=3]Шаблон документа[/head]
+    ⠀[color=#B50F1D] █░░░░████░░░░█[/color]               [head=3]Синдикат[/head]
+    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]           [bold]Станция XX-000 SY[/bold]
     ⠀[color=#B50F1D] ███░██████░███[/color]
     =============================================
-                        DOCUMENT TITLE
+    НАЗВАНИЕ ДОКУМЕНТА
     =============================================
-    Time from the start of the shift and date:
-    Agent callsign:
+    Время с начала смены и дата:
+    Позывной агента:
 
-    Full content of the document with all necessary information and description
+    Полный текст документа со всей необходимой информацией и описанием
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-notice-of-liquidation = 
     ⠀[color=#B50F1D] ███░██████░███[/color]
-    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Document template[/head]
-    ⠀[color=#B50F1D] █░░░░████░░░░█[/color]             [head=3]Syndicate[/head]
-    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Station XX-000 SY[/bold]
+    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]      [head=3]Шаблон документа[/head]
+    ⠀[color=#B50F1D] █░░░░████░░░░█[/color]               [head=3]Синдикат[/head]
+    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]           [bold]Станция XX-000 SY[/bold]
     ⠀[color=#B50F1D] ███░██████░███[/color]
     =============================================
-                        NOTICE OF LIQUIDATION
+    УВЕДОМЛЕНИЕ О ЛИКВИДАЦИИ
     =============================================
-    Time from the start of the shift and date:
-    Agent callsign:
+    Время с начала смены и дата:
+    Позывной агента:
 
-    Dear (full name), in the position of (full job title)! The Syndicate leadership has decided on your immediate liquidation during this shift. Please prepare your will in advance and send it to the Medical Department of the station. The destruction of your body will be carried out by the Syndicate forces.
-    Reason for liquidation:
-
+    Уважаемый(ая) (полное имя), занимающий(ая) должность (полное название должности)! Руководство Синдиката приняло решение о вашей немедленной ликвидации в течение этой смены. Просим заранее подготовить завещание и передать его медицинскому отделу станции. Уничтожение вашего тела будет осуществлено силами Синдиката.
+    Причина ликвидации:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-business-deal = 
     ⠀[color=#B50F1D] ███░██████░███[/color]
-    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Document template[/head]
-    ⠀[color=#B50F1D] █░░░░████░░░░█[/color]             [head=3]Syndicate[/head]
-    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Station XX-000 SY[/bold]
+    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]      [head=3]Шаблон документа[/head]
+    ⠀[color=#B50F1D] █░░░░████░░░░█[/color]               [head=3]Синдикат[/head]
+    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]           [bold]Станция XX-000 SY[/bold]
     ⠀[color=#B50F1D] ███░██████░███[/color]
     =============================================
-                                BUSINESS DEAL
+    ДЕЛОВОЕ ПРЕДЛОЖЕНИЕ
     =============================================
-    Time from the start of the shift and date:
-    Agent callsign:
+    Время с начала смены и дата:
+    Позывной агента:
 
-    The Syndicate kindly proposes to conclude a deal between the station and the agent (agent callsign). On the part of the station, it is necessary:
+    Синдикат любезно предлагает заключить сделку между станцией и агентом (позывной агента). Со стороны станции необходимо выполнить следующее:
 
-    Reason for fulfilling the terms of the deal:
-
+    Причина выполнения условий сделки:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-note-beginning-military-actions = 
     ⠀[color=#B50F1D] ███░██████░███[/color]
-    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Document template[/head]
-    ⠀[color=#B50F1D] █░░░░████░░░░█[/color]             [head=3]Syndicate[/head]
-    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Station XX-000 SY[/bold]
+    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]      [head=3]Шаблон документа[/head]
+    ⠀[color=#B50F1D] █░░░░████░░░░█[/color]               [head=3]Синдикат[/head]
+    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]           [bold]Станция XX-000 SY[/bold]
     ⠀[color=#B50F1D] ███░██████░███[/color]
     =============================================
-                    NOTE ON THE START OF MILITARY ACTIONS
+    УВЕДОМЛЕНИЕ О НАЧАЛЕ ВОЕННЫХ ДЕЙСТВИЙ
     =============================================
-    Time from the start of the shift and date:
-    Agent callsign:
+    Время с начала смены и дата:
+    Позывной агента:
 
-    Disrespectful corporate rats of NanoTrasen! The Syndicate officially declares the start of military actions against you, as well as the beginning of an operation for your extermination.
-    Reason for the note:
-
+    Жалкие корпоративные крысы NanoTrasen! Синдикат официально объявляет вам о начале военных действий, а также о запуске операции по вашему уничтожению.
+    Причина отправки уведомления:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
 doc-text-printer-report-accomplishment-goals = 
     ⠀[color=#B50F1D] ███░██████░███[/color]
-    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Document template[/head]
-    ⠀[color=#B50F1D] █░░░░████░░░░█[/color]             [head=3]Syndicate[/head]
-    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Station XX-000 SY[/bold]
+    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]      [head=3]Шаблон документа[/head]
+    ⠀[color=#B50F1D] █░░░░████░░░░█[/color]               [head=3]Синдикат[/head]
+    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]           [bold]Станция XX-000 SY[/bold]
     ⠀[color=#B50F1D] ███░██████░███[/color]
     =============================================
-                        PERFORMANCE REPORT
+    ОТЧЁТ О ВЫПОЛНЕНИИ ЗАДАНИЙ
     =============================================
-    Time from the start of the shift and date:
-    Agent callsign:
+    Время с начала смены и дата:
+    Позывной агента:
 
-    I, (agent callsign), have successfully completed the objectives assigned to me by the Syndicate leadership. Please accept the performance report.
-    Report:
-
+    Я, (позывной агента), успешно выполнил задачи, поставленные передо мной руководством Синдиката. Прошу принять отчёт о проделанной работе.
+    Отчёт:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+                                ⠀          [italic]Место для печатей[/italic]
