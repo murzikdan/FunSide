@@ -8,3 +8,23 @@
     icon: { sprite: Actions/escapeinventory.rsi, state: cancel-escape }
     event: !type:EscapeInventoryCancelActionEvent
     useDelay: 2
+
+- type: entity
+  id: ActionSpaceAltitudeUp
+  name: Ascend
+  description: Move to the next higher space altitude.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: InstantAction
+    icon: { sprite: Interface/Actions/flight.rsi, state: flight_on }
+    event: !type:SpaceAltitudeUpActionEvent
+
+- type: entity
+  id: ActionSpaceAltitudeDown
+  name: Descend
+  description: Move to the next lower space altitude.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: InstantAction
+    icon: { sprite: Interface/Actions/flight.rsi, state: flight_off }
+    event: !type:SpaceAltitudeDownActionEvent
