@@ -1,5 +1,6 @@
 using Content.Shared.Space;
 using Robust.Client.GameObjects;
+using Robust.Client.Player;
 using Robust.Shared.Maths;
 
 namespace Content.Client.Space;
