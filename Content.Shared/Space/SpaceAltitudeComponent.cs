@@ -1,3 +1,4 @@
+using Content.Shared.Actions;
 using Robust.Shared.GameStates;
 
 namespace Content.Shared.Space;
@@ -16,3 +17,9 @@ public sealed partial class SpaceAltitudeComponent : Component
     [DataField, AutoNetworkedField]
     public int Level;
 }
+
+/// <summary>Move one altitude level upward.</summary>
+public sealed partial class SpaceAltitudeUpActionEvent : InstantActionEvent;
+
+/// <summary>Move one altitude level downward.</summary>
+public sealed partial class SpaceAltitudeDownActionEvent : InstantActionEvent;
