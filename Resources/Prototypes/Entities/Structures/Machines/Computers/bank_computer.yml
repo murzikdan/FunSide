@@ -1,0 +1,15 @@
+- type: entity
+  parent: BaseComputer
+  id: ComputerBank
+  name: банковский компьютер
+  description: Позволяет управлять банковским счётом и оформлять кредиты.
+  components:
+  - type: BankComputer
+  - type: ActivatableUI
+    key: enum.BankComputerUiKey.Key
+  - type: UserInterface
+    interfaces:
+      enum.BankComputerUiKey.Key:
+        type: BankComputerBoundUserInterface
+      enum.WiresUiKey.Key:
+        type: WiresBoundUserInterface
