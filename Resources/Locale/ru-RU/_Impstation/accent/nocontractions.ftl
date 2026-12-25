@@ -200,107 +200,73 @@ accent-nocontractions-words-99 = ктол
 accent-nocontractions-words-replace-99 = кто будет
 accent-nocontractions-words-100 = что'р
 accent-nocontractions-words-replace-100 = что
-accent-nocontractions-words-101 = whatre
-accent-nocontractions-words-replace-101 = what are
-
-accent-nocontractions-words-102 = what'll
-accent-nocontractions-words-replace-102 = what will
-
-accent-nocontractions-words-103 = whatll
-accent-nocontractions-words-replace-103 = what will
-
-accent-nocontractions-words-104 = where's
-accent-nocontractions-words-replace-104 = where is
-
-accent-nocontractions-words-105 = wheres
-accent-nocontractions-words-replace-105 = where is
-
-accent-nocontractions-words-106 = where'd
-accent-nocontractions-words-replace-106 = where did
-
-accent-nocontractions-words-107 = whered
-accent-nocontractions-words-replace-107 = where did
-
-accent-nocontractions-words-108 = when's
-accent-nocontractions-words-replace-108 = when is
-
-accent-nocontractions-words-109 = whens
-accent-nocontractions-words-replace-109 = when is
-
-accent-nocontractions-words-110 = why's
-accent-nocontractions-words-replace-110 = why is
-
-accent-nocontractions-words-111 = whys
-accent-nocontractions-words-replace-111 = why is
-
-accent-nocontractions-words-112 = why'd
-accent-nocontractions-words-replace-112 = why did
-
-accent-nocontractions-words-113 = how's
-accent-nocontractions-words-replace-113 = how is
-
-accent-nocontractions-words-114 = hows
-accent-nocontractions-words-replace-114 = how is
-
-accent-nocontractions-words-115 = here's
-accent-nocontractions-words-replace-115 = here is
-
-accent-nocontractions-words-116 = heres
-accent-nocontractions-words-replace-116 = here is
-
-accent-nocontractions-words-117 = there's
-accent-nocontractions-words-replace-117 = there is
-
-accent-nocontractions-words-118 = theres
-accent-nocontractions-words-replace-118 = there is
-
-accent-nocontractions-words-119 = there'll
-accent-nocontractions-words-replace-119 = there will
-
-accent-nocontractions-words-120 = therell
-accent-nocontractions-words-replace-120 = there will
-
-accent-nocontractions-words-121 = someone's
-accent-nocontractions-words-replace-121 = someone is
-
-accent-nocontractions-words-122 = somebody's
-accent-nocontractions-words-replace-122 = somebody is
-
-accent-nocontractions-words-123 = one's
-accent-nocontractions-words-replace-123 = one is
-
-accent-nocontractions-words-124 = nobody's
-accent-nocontractions-words-replace-124 = nobody is
-
-accent-nocontractions-words-125 = something's
-accent-nocontractions-words-replace-125 = something is
-
-accent-nocontractions-words-126 = somethings
-accent-nocontractions-words-replace-126 = something is
-
-accent-nocontractions-words-127 = nothing's
-accent-nocontractions-words-replace-127 = nothing is
-
-accent-nocontractions-words-128 = nothings
-accent-nocontractions-words-replace-128 = nothing is
-
-accent-nocontractions-words-129 = let's
-accent-nocontractions-words-replace-129 = let us
-
-accent-nocontractions-words-130 = lets
-accent-nocontractions-words-replace-130 = let us
-
-accent-nocontractions-words-131 = ma'am
-accent-nocontractions-words-replace-131 = madame
-
-accent-nocontractions-words-132 = maam
-accent-nocontractions-words-replace-132 = madame
-
-accent-nocontractions-words-133 = o'clock
-accent-nocontractions-words-replace-133 = of the clock
-
-accent-nocontractions-words-134 = oclock
-accent-nocontractions-words-replace-134 = of the clock
-
-accent-nocontractions-words-135 = whyd
-accent-nocontractions-words-replace-135 = why did
+accent-nocontractions-words-101 = чтор
+accent-nocontractions-words-replace-101 = что
+accent-nocontractions-words-102 = что'л
+accent-nocontractions-words-replace-102 = что будет
+accent-nocontractions-words-103 = чтол
+accent-nocontractions-words-replace-103 = что будет
+accent-nocontractions-words-104 = где'с
+accent-nocontractions-words-replace-104 = где
+accent-nocontractions-words-105 = гдес
+accent-nocontractions-words-replace-105 = где
+accent-nocontractions-words-106 = где'б
+accent-nocontractions-words-replace-106 = где было
+accent-nocontractions-words-107 = гдеб
+accent-nocontractions-words-replace-107 = где было
+accent-nocontractions-words-108 = когда'с
+accent-nocontractions-words-replace-108 = когда
+accent-nocontractions-words-109 = когдс
+accent-nocontractions-words-replace-109 = когда
+accent-nocontractions-words-110 = поч'с
+accent-nocontractions-words-replace-110 = почему
+accent-nocontractions-words-111 = почс
+accent-nocontractions-words-replace-111 = почему
+accent-nocontractions-words-112 = поч'б
+accent-nocontractions-words-replace-112 = почему было
+accent-nocontractions-words-113 = как'с
+accent-nocontractions-words-replace-113 = как
+accent-nocontractions-words-114 = какс
+accent-nocontractions-words-replace-114 = как
+accent-nocontractions-words-115 = вот'с
+accent-nocontractions-words-replace-115 = вот
+accent-nocontractions-words-116 = вотс
+accent-nocontractions-words-replace-116 = вот
+accent-nocontractions-words-117 = там'с
+accent-nocontractions-words-replace-117 = там
+accent-nocontractions-words-118 = тамс
+accent-nocontractions-words-replace-118 = там
+accent-nocontractions-words-119 = там'л
+accent-nocontractions-words-replace-119 = там будет
+accent-nocontractions-words-120 = тамл
+accent-nocontractions-words-replace-120 = там будет
+accent-nocontractions-words-121 = кто-то'с
+accent-nocontractions-words-replace-121 = кто-то
+accent-nocontractions-words-122 = кто-нить'с
+accent-nocontractions-words-replace-122 = кто-нибудь
+accent-nocontractions-words-123 = кто'с
+accent-nocontractions-words-replace-123 = кто
+accent-nocontractions-words-124 = никто'с
+accent-nocontractions-words-replace-124 = никто
+accent-nocontractions-words-125 = что-то'с
+accent-nocontractions-words-replace-125 = что-то
+accent-nocontractions-words-126 = чтотос
+accent-nocontractions-words-replace-126 = что-то
+accent-nocontractions-words-127 = ничто'с
+accent-nocontractions-words-replace-127 = ничто
+accent-nocontractions-words-128 = ничтос
+accent-nocontractions-words-replace-128 = ничто
+accent-nocontractions-words-129 = давай'с
+accent-nocontractions-words-replace-129 = давай
+accent-nocontractions-words-130 = давайс
+accent-nocontractions-words-replace-130 = давай
+accent-nocontractions-words-131 = ма'ам
+accent-nocontractions-words-replace-131 = мадам
+accent-nocontractions-words-132 = маам
+accent-nocontractions-words-replace-132 = мадам
+accent-nocontractions-words-133 = час'ов
+accent-nocontractions-words-replace-133 = часов
+accent-nocontractions-words-134 = часов
+accent-nocontractions-words-replace-134 = часов
+accent-nocontractions-words-135 = поч'б
+accent-nocontractions-words-replace-135 = почему было
