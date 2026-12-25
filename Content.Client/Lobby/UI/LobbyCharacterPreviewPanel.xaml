@@ -52,28 +52,28 @@
                                                        ContentMarginBottomOverride="3" />
                             </PanelContainer.PanelOverride>
 
-                            <Label Text="IDENTITY RECORD"
+                            <Label Text="{Loc 'lobby-character-preview-panel-identity-record'}"
                                    FontColorOverride="#B09155"
                                    StyleClasses="LabelHeading" />
                         </PanelContainer>
 
                         <BoxContainer Orientation="Horizontal" SeparationOverride="8">
-                            <Label Text="NAME:" MinWidth="70" FontColorOverride="#B09155" />
+                            <Label Text="{Loc 'lobby-character-preview-panel-name'}" MinWidth="70" FontColorOverride="#B09155" />
                             <Label Name="CharacterName" HorizontalExpand="True" FontColorOverride="#E6E0D6" />
                         </BoxContainer>
 
                         <BoxContainer Orientation="Horizontal" SeparationOverride="8">
-                            <Label Text="AGE:" MinWidth="70" FontColorOverride="#B09155" />
+                            <Label Text="{Loc 'lobby-character-preview-panel-age'}" MinWidth="70" FontColorOverride="#B09155" />
                             <Label Name="CharacterAge" HorizontalExpand="True" FontColorOverride="#E6E0D6" />
                         </BoxContainer>
 
                         <BoxContainer Orientation="Horizontal" SeparationOverride="8">
-                            <Label Text="STATUS:" MinWidth="70" FontColorOverride="#B09155" />
-                            <Label Text="ACTIVE" HorizontalExpand="True" FontColorOverride="#E6E0D6" />
+                            <Label Text="{Loc 'lobby-character-preview-panel-status'}" MinWidth="70" FontColorOverride="#B09155" />
+                            <Label Text="{Loc 'lobby-character-preview-panel-active'}" HorizontalExpand="True" FontColorOverride="#E6E0D6" />
                         </BoxContainer>
 
                         <BoxContainer Orientation="Horizontal" SeparationOverride="8">
-                            <Label Text="REGION:" MinWidth="70" FontColorOverride="#B09155" />
+                            <Label Text="{Loc 'lobby-character-preview-panel-region'}" MinWidth="70" FontColorOverride="#B09155" />
                             <Label Text="TAYPAN" HorizontalExpand="True" FontColorOverride="#E6E0D6" />
                         </BoxContainer>
                     </BoxContainer>

@@ -1,3 +1,9 @@
 lobby-character-preview-panel-header = Character
 lobby-character-preview-panel-character-setup-button = Customize
 lobby-character-preview-panel-unloaded-preferences-label = Your character preferences have not yet loaded, please stand by.
+lobby-character-preview-panel-identity-record = Identity Record
+lobby-character-preview-panel-name = Name:
+lobby-character-preview-panel-age = Age:
+lobby-character-preview-panel-status = Status:
+lobby-character-preview-panel-active = Active
+lobby-character-preview-panel-region = Region:
