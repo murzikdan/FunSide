@@ -10,4 +10,10 @@ public sealed partial class JetpackUserComponent : Component
 {
     [AutoNetworkedField]
     public EntityUid Jetpack;
+
+    [AutoNetworkedField]
+    public EntityUid? AltitudeUpActionEntity;
+
+    [AutoNetworkedField]
+    public EntityUid? AltitudeDownActionEntity;
 }
