@@ -1,1 +1,1 @@
-flammable-component-resist-message = Остановитесь, упадите и катайтесь по полу!
+flammable-component-resist-message = Вы падаете и перекатываетесь, пытаясь потушить огонь!
