@@ -50,7 +50,7 @@ psionic-regeneration-power-initialization-feedback =
 psionic-regeneration-power-metapsionic-feedback = В {CAPITALIZE($entity)} заключена непреодолимая воля к жизни.
 
 # Healing Word
-action-name-healing-word = Healing Word
+action-name-healing-word = Исцеляющее слово
 action-description-healing-word = Произнесите Малую Тайну Жизни, чтобы восстановить здоровье другого.
 healing-word-power-description = Произнесите Малую Тайну Жизни, чтобы восстановить здоровье другого.
 healing-word-power-initialization-feedback =
@@ -61,7 +61,7 @@ healing-word-power-metapsionic-feedback = {CAPITALIZE($entity)} владеет �
 healing-word-begin = {CAPITALIZE($entity)} шепчет слово, несущее слушателям одновременно радость и боль.
 
 # Revivify
-action-name-revivify = Breath of Life
+action-name-revivify = Дыхание жизни
 action-description-revivify = Произнесите Великую Тайну Жизни, чтобы вернуть другого к жизни.
 revivify-power-description = Произнесите Великую Тайну Жизни, чтобы вернуть другого к жизни.
 revivify-power-initialization-feedback =
