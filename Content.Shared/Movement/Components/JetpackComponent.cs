@@ -14,13 +14,6 @@ public sealed partial class JetpackComponent : Component
 
     [DataField, AutoNetworkedField] public EntityUid? ToggleActionEntity;
 
-    [DataField] public EntProtoId AltitudeUpAction = "ActionSpaceAltitudeUp";
-
-    [DataField, AutoNetworkedField] public EntityUid? AltitudeUpActionEntity;
-
-    [DataField] public EntProtoId AltitudeDownAction = "ActionSpaceAltitudeDown";
-
-    [DataField, AutoNetworkedField] public EntityUid? AltitudeDownActionEntity;
 
     [ViewVariables(VVAccess.ReadWrite), DataField("acceleration")]
     public float Acceleration = 1f;
