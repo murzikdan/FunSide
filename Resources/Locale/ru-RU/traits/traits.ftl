@@ -237,87 +237,69 @@ trait-description-NaturalWeaponRemoval = Ваше природное оружи�
     Теперь ваши безоружные атаки наносят дробящий урон вместо стандартного для вашего вида типа урона.
     Это не влияет на урон от любого вооружённого ближнего боя.
 trait-name-StrikingCalluses = Боевые мозоли
-trait-description-StrikingCalluses =     Знаковая модификация, широко распространённая в мире кибернетических боевых искусств.
+trait-description-StrikingCalluses = Знаковая модификация, широко распространённая в мире кибернетических боевых искусств.
     Боевые мозоли представляют собой костные отложения, пересаженные в кисти рук: под ладонь для стиля «Тигр» или чуть ниже костяшек для любителей классического бокса.
     Владельцам протезов или бионических конечностей вместо этого устанавливают твёрдую пластиковую накладку на костяшки.
     Модификация увеличивает базовый урон безоружных ударов на 2 единицы, но не даёт преимуществ при использовании оружия ближнего боя.
 trait-name-Spinarette = Бионическая шелкопрядная железа
-trait-description-Spinarette =     Этот выращенный в биореакторе орган, зарегистрированный и запатентованный корпорацией «Киберсан», продаётся в клиниках по всему известному космосу как крайне практичное улучшение.
+trait-description-Spinarette = Этот выращенный в биореакторе орган, зарегистрированный и запатентованный корпорацией «Киберсан», продаётся в клиниках по всему известному космосу как крайне практичное улучшение.
     Он представляет собой узелок, обычно имплантируемый чуть ниже запястья. Орган поглощает телесные липиды и превращает их в натуральный шёлк.
     Небольшое отверстие в ладони позволяет владельцу вытягивать эту нить.
 trait-name-AddictionNicotine = Никотиновая зависимость
-trait-description-AddictionNicotine =     Вы зависимы от никотина и вынуждены регулярно устраивать перекуры, чтобы поддерживать настроение.
+trait-description-AddictionNicotine = Вы зависимы от никотина и вынуждены регулярно устраивать перекуры, чтобы поддерживать настроение.
 trait-name-AnimalFriend = Друг животных
-trait-description-AnimalFriend =     Вы умеете находить общий язык с животными. Они никогда не нападут на вас, если только вы сами не нападёте первыми.
+trait-description-AnimalFriend = Вы умеете находить общий язык с животными. Они никогда не нападут на вас, если только вы сами не нападёте первыми.
 trait-name-Liar = Патологический лжец
-trait-description-Liar =     Вам почти невозможно заставить себя говорить правду. Иногда вы врёте просто так.
+trait-description-Liar = Вам почти невозможно заставить себя говорить правду. Иногда вы врёте просто так.
 trait-name-ValyrianStandard = Валирийский стандарт
-trait-description-ValyrianStandard =     Валирийский стандарт происходит от восточноевропейских языков древней Земли и является основным языком гарпий, выросших на их родном мире Валирий-4b.
+trait-description-ValyrianStandard = Валирийский стандарт происходит от восточноевропейских языков древней Земли и является основным языком гарпий, выросших на их родном мире Валирий-4b.
     За пределами миров, где живут его носители, на нём почти не говорят. В наши дни его постепенно вытесняют искусственные языки Альянса Сола.
     На нём говорят те, кто стремится сохранить традиции и верования древних народов, существовавших до колониальной эпохи.
 trait-name-LowPotential = Низкий пси-потенциал
-trait-description-LowPotential =     Ваша связь с Ноосферой необычайно слаба, поэтому вам труднее получать новые псионические способности.
+trait-description-LowPotential = Ваша связь с Ноосферой необычайно слаба, поэтому вам труднее получать новые псионические способности.
 trait-name-HighPotential = Высокий пси-потенциал
-trait-description-HighPotential =     Ваша связь с Ноосферой сильнее средней, поэтому вам проще получать новые псионические способности.
+trait-description-HighPotential = Ваша связь с Ноосферой сильнее средней, поэтому вам проще получать новые псионические способности.
 trait-name-LowAmplification = Дефицит kα
-trait-description-LowAmplification =     Ваши псионические способности заметно слабее способностей других псионов.
+trait-description-LowAmplification = Ваши псионические способности заметно слабее способностей других псионов.
 trait-name-HighAmplification = Избыток kα
-trait-description-HighAmplification =     Ваши псионические способности сильнее, чем у большинства других псионов.
+trait-description-HighAmplification = Ваши псионические способности сильнее, чем у большинства других псионов.
 trait-name-PowerOverwhelming = Подавляющая мощь
-trait-description-PowerOverwhelming =     ВЗРИТЕ НА МОЮ НЕНАВИСТЬ, СМЕРТНЫЕ! ТРЕПЕЩИТЕ ПЕРЕД МОЕЙ ПСИОНИЧЕСКОЙ МОЩЬЮ! РЕАЛЬНОСТЬ ТАКОВА, КАКОЙ Я ЕЁ ПОВЕЛЮ!
+trait-description-PowerOverwhelming = ВЗРИТЕ НА МОЮ НЕНАВИСТЬ, СМЕРТНЫЕ! ТРЕПЕЩИТЕ ПЕРЕД МОЕЙ ПСИОНИЧЕСКОЙ МОЩЬЮ! РЕАЛЬНОСТЬ ТАКОВА, КАКОЙ Я ЕЁ ПОВЕЛЮ!
 trait-name-LowDampening = Дефект kδ
-trait-description-LowDampening =     Вы хуже других управляете Ноосферой. Использование способностей может вызывать непреднамеренные эффекты.
+trait-description-LowDampening = Вы хуже других управляете Ноосферой. Использование способностей может вызывать непреднамеренные эффекты.
 trait-name-HighDampening = Мастерство kδ
-trait-description-HighDampening =     Вы умело и тонко управляете Ноосферой. Ваши способности реже вызывают непреднамеренные эффекты.
+trait-description-HighDampening = Вы умело и тонко управляете Ноосферой. Ваши способности реже вызывают непреднамеренные эффекты.
 trait-name-Azaziba = Синта-Азазиба
-trait-description-Azaziba =     Язык Могеша, сочетающий устную речь и жесты.
+trait-description-Azaziba = Язык Могеша, сочетающий устную речь и жесты.
     После выхода Могеша на галактическую арену его популярность пошла на спад, однако он по-прежнему широко распространён среди унати, не подчинившихся культурному господству Гегемонии.
-trait-name-BionicArm = Bionic Arm
-trait-description-BionicArm = 
-    One or more of your limbs have been replaced with an expensive, state of the art bionic. It could be either one made of highly realistic synthflesh,
-    or a more obvious metal limb. This limb provides enhanced strength to its user, allowing one to pry open barriers with their bare hands.
-
-trait-name-PlateletFactories = Platelet Factories
-trait-description-PlateletFactories = 
-    Your body has been augmented with a series of biotailored organs that enhance the owner's long term survivability. These organs will attempt
-    to keep the user alive, even in the face of advanced trauma, all the way up until - but not including - death.
-    Your natural healing is no longer capped, and will now slowly heal any damage type. This includes more exotic injuries like radiation exposure, or cancer.
-
-trait-name-DermalArmor = Dermal Armor
-trait-description-DermalArmor = 
-    Your skin has been replaced with a flexible, yet sturdy, hard-polymer shell wrapped in a layer of synthetic flesh.
-    This augmentation provides 1.5 points of flat reduction from all physical damage, while making the user take 25% more shock damage.
-
-trait-name-CyberEyes = Cyber-Eyes Basic System
-trait-description-CyberEyes = 
-    One or more of your eyes have been replaced with a highly modular mechanical ocular implant.
-    Their most basic functionality is to provide amelioration for weaknesses of the wearer's natural eyes.
-    The functionality of these implants can be extended by a variety of commercially available modules.
-
-# trait-name-FlareShielding = Cyber-Eyes: Eye Damage Resistance
+trait-name-BionicArm = Бионическая рука
+trait-description-BionicArm =     Одна или несколько ваших конечностей заменены дорогими современными бионическими протезами. Это может быть реалистичная синтетическая плоть или заметная металлическая конструкция.
+    Протез значительно увеличивает силу владельца и позволяет голыми руками вскрывать преграды.
+trait-name-PlateletFactories = Тромбоцитарные фабрики
+trait-description-PlateletFactories =     Ваш организм дополнен рядом биоинженерных органов, повышающих шансы на долгосрочное выживание. Они будут поддерживать вас даже при тяжёлых травмах — вплоть до самой смерти, но не после неё.
+    Естественное лечение больше не ограничено и постепенно восстанавливает любые виды урона, включая необычные повреждения вроде радиационного облучения и рака.
+trait-name-DermalArmor = Дермальная броня
+trait-description-DermalArmor =     Ваша кожа заменена гибкой, но прочной оболочкой из твёрдого полимера, покрытой слоем синтетической плоти.
+    Эта модификация снижает весь физический урон на 1,5 единицы, но увеличивает получаемый урон от электричества на 25%.
+trait-name-CyberEyes = Базовая система киберглаз
+trait-description-CyberEyes =     Один или оба ваших глаза заменены модульными механическими имплантами.
+    Их базовая функция — компенсировать недостатки естественного зрения владельца.
+    Возможности имплантов можно расширить с помощью различных коммерчески доступных модулей.
+# trait-name-FlareShielding = Киберглаза: защита от повреждения глаз
 # trait-description-FlareShielding =
-#    Your cybereyes have been fitted with a photochromic lense that automatically darkens in response to intense stimuli.
-#    This provides immunity from most bright flashes of light, such as those from welding arcs.
+#    Ваши киберглаза оснащены фотохромной линзой, которая автоматически затемняется при воздействии яркого света.
+#    Это защищает от большинства ослепляющих вспышек, например от сварочной дуги.
 
-trait-name-CyberEyesSecurity = Cyber-Eyes: SecHud Module
-trait-description-CyberEyesSecurity = 
-    Your Cyber-Eyes have been upgraded to include a built-in Security Hud. Note that this augmentation is considered Contraband
-    for anyone not under the employ of station Security personel, and may be disabled by your employer before dispatch to the station.
-
-trait-name-CyberEyesMedical = Cyber-Eyes: MedHud Module
-trait-description-CyberEyesMedical = 
-    Your Cyber-Eyes have been upgraded to include a built-in Medical Hud, and a Chemical Analysis Hud, allowing you to track the relative health condition of biological organisms, and discern the chemicals in any solution.
-
-trait-name-CyberEyesDiagnostic = Cyber-Eyes: Diagnostics Module
-trait-description-CyberEyesDiagnostic = 
-    Your Cyber-Eyes have been upgraded to include a built-in Diagnostic Hud and flare shielding, allowing you to track the condition of synthetic entities, and providing eye protection against welding arcs.
-
-trait-name-CyberEyesOmni = Cyber-Eyes: Premium Suite Module
-trait-description-CyberEyesOmni = 
-    This expensive implant provides the combined benefits of a SecHud, MedHud, and a Diagnostics Module.
-    Note that this augmentation is considered Contraband for anyone not under the employ of station Security personel,
-    and may be disabled by your employer before dispatch to the station.
-
+trait-name-CyberEyesSecurity = Киберглаза: модуль охраны
+trait-description-CyberEyesSecurity =     Ваши киберглаза дополнены встроенным охранным визором.
+    Эта модификация считается контрабандой для всех, кто не служит в станционной службе безопасности. Работодатель может отключить её перед отправкой на станцию.
+trait-name-CyberEyesMedical = Киберглаза: медицинский модуль
+trait-description-CyberEyesMedical =     Ваши киберглаза дополнены медицинским визором и анализатором химических веществ. Они позволяют отслеживать состояние живых организмов и определять состав растворов.
+trait-name-CyberEyesDiagnostic = Киберглаза: диагностический модуль
+trait-description-CyberEyesDiagnostic =     Ваши киберглаза дополнены диагностическим визором и защитой от вспышек. Вы можете отслеживать состояние синтетических существ и защищать глаза от сварочных дуг.
+trait-name-CyberEyesOmni = Киберглаза: премиальный комплект
+trait-description-CyberEyesOmni =     Этот дорогой имплант объединяет преимущества охранного, медицинского и диагностического модулей.
+    Он считается контрабандой для всех, кто не служит в станционной службе безопасности, и работодатель может отключить его перед отправкой на станцию.
 trait-name-DispelPower = Normality Projection
 trait-description-DispelPower = 
     Your Mentalic abilities include the power to enforce normality upon Noospheric phenomena.
