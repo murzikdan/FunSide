@@ -352,84 +352,73 @@ trait-description-BionicLeg = Одна или несколько ваших ко
 #    поскольку для его установки не требуется процедура замены глаз.
 
 trait-name-SecurityEyesModule = Модуль глаз IPC: охранный визор
-trait-description-SecurityEyesModule =     Модуль для IPC, работающих в службе безопасности и смежных подразделениях. Он считается контрабандой и может быть снят, если устройство не служит в отделе безопасности.
+trait-description-SecurityEyesModule = Модуль для IPC, работающих в службе безопасности и смежных подразделениях. Он считается контрабандой и может быть снят, если устройство не служит в отделе безопасности.
 trait-name-MedicalEyesModule = Модуль глаз IPC: медицинский визор
-trait-description-MedicalEyesModule =     Ваши глаза оснащены встроенным медицинским визором и химическим анализатором. Они позволяют отслеживать состояние живых организмов и определять состав растворов.
+trait-description-MedicalEyesModule = Ваши глаза оснащены встроенным медицинским визором и химическим анализатором. Они позволяют отслеживать состояние живых организмов и определять состав растворов.
 trait-name-DiagnosticEyesModule = Модуль глаз IPC: диагностика
-trait-description-DiagnosticEyesModule =     Ваши глаза оснащены встроенным диагностическим визором и защитой от вспышек. Вы можете отслеживать состояние синтетических существ и защищать глаза от сварочных дуг.
+trait-description-DiagnosticEyesModule = Ваши глаза оснащены встроенным диагностическим визором и защитой от вспышек. Вы можете отслеживать состояние синтетических существ и защищать глаза от сварочных дуг.
 trait-name-OmniEyesModule = Модуль глаз IPC: премиальная модель
-trait-description-OmniEyesModule =     Это улучшение объединяет преимущества охранного, медицинского и диагностического модулей.
+trait-description-OmniEyesModule = Это улучшение объединяет преимущества охранного, медицинского и диагностического модулей.
     Модуль считается контрабандой для всех, кто не служит в станционной службе безопасности, и работодатель может отключить его перед отправкой на станцию.
 trait-name-LightAmplificationModule = Модуль глаз IPC: усилитель света
-trait-description-LightAmplificationModule =     Ваше зрение усилено специальным модулем, позволяющим переключаться между обычным зрением и режимом «Ночное видение».
+trait-description-LightAmplificationModule = Ваше зрение усилено специальным модулем, позволяющим переключаться между обычным зрением и режимом «Ночное видение».
 trait-name-ThermographicVisionModule = Модуль глаз IPC: термографический сканер
-trait-description-ThermographicVisionModule =     Ваше зрение дополнено термографическим сканером. При активации он делает снимок окружающего пространства и выделяет все биологические формы жизни.
+trait-description-ThermographicVisionModule = Ваше зрение дополнено термографическим сканером. При активации он делает снимок окружающего пространства и выделяет все биологические формы жизни.
     С его помощью можно обнаруживать людей даже сквозь стены станции.
 trait-name-Vampirism = Вампиризм
-trait-description-Vampirism =     Ваш организм эволюционировал и теперь способен высасывать кровь из существ, в чьих жилах она течёт, а затем перерабатывать её в полезные вещества.
+trait-description-Vampirism = Ваш организм эволюционировал и теперь способен высасывать кровь из существ, в чьих жилах она течёт, а затем перерабатывать её в полезные вещества.
     Вы не можете питаться обычной едой, но кровь утоляет голод и жажду, а также улучшает ваше здоровье.
 trait-name-MothFlight = Настоящий полёт
-trait-description-MothFlight =     В отличие от других мотыльколюдей, ваше тело достаточно лёгкое, а крылья достаточно сильные, чтобы летать при обычной гравитации.
+trait-description-MothFlight = В отличие от других мотыльколюдей, ваше тело достаточно лёгкое, а крылья достаточно сильные, чтобы летать при обычной гравитации.
     Полёт быстрее бега, однако требует усилий и быстро расходует выносливость.
 trait-name-Featherweight = Лёгкий вес
-trait-description-Featherweight =     Для вашего вида вы необычайно легковесны.
+trait-description-Featherweight = Для вашего вида вы необычайно легковесны.
     Эта черта снижает плотность вашего тела на 50%, из-за чего становится труднее тащить вас и поднимать предметы.
 trait-name-Bodybuilder = Культурист
-trait-description-Bodybuilder =     Благодаря упорным тренировкам или модификации тела вы достигли вершины физического развития.
+trait-description-Bodybuilder = Благодаря упорным тренировкам или модификации тела вы достигли вершины физического развития.
     Эта черта увеличивает плотность вашего тела на 55%, облегчая перетаскивание и поднятие предметов.
 trait-name-RestrictedGear = Особое снаряжение
-trait-description-RestrictedGear =     Благодаря личным связям или краже у вас есть доступ к снаряжению, которое обычно не выдают сотрудникам.
+trait-description-RestrictedGear = Благодаря личным связям или краже у вас есть доступ к снаряжению, которое обычно не выдают сотрудникам.
     Помните: наличие предмета при старте [color=red]не делает его законным[/color]. Спрячьте его или объясните, откуда он у вас.
     (Предметы других профессий можно экипировать в меню комплектов снаряжения.)
 trait-name-SurgeryTraining = Обучение хирургии
-trait-description-SurgeryTraining =     В какой-то момент жизни вы приобрели знания и опыт, необходимые для проведения операций.
+trait-description-SurgeryTraining = В какой-то момент жизни вы приобрели знания и опыт, необходимые для проведения операций.
     Эта черта увеличивает скорость хирургии до 1,6. Она предназначена для персонажей немедицинских профессий, поскольку медики и так оперируют быстрее.
     (Это немного быстрее, чем у медицинского интерна (1,5), но медленнее, чем у обычного врача (1,75).)
 trait-name-ExperiencedSurgeon = Опытный хирург
-trait-description-ExperiencedSurgeon =     Хирургия — ваша специализация. Вы оперируете быстрее большинства коллег.
+trait-description-ExperiencedSurgeon = Хирургия — ваша специализация. Вы оперируете быстрее большинства коллег.
     Эта черта увеличивает скорость хирургии до 2,5 — столько же даёт врождённый бонус главного врача.
     (В зависимости от профессии это повышает скорость с 1,75 или 2.)
 trait-name-BionicPryArm = Протезы-ломики
-trait-description-BionicPryArm =     Ваши руки усилены сталью и гидравликой. Теперь вы можете силой выбираться из некоторых неприятных ситуаций.
+trait-description-BionicPryArm = Ваши руки усилены сталью и гидравликой. Теперь вы можете силой выбираться из некоторых неприятных ситуаций.
     Эта черта даёт вам кибернетические силовые руки DX-1, позволяющие легко вскрывать обесточенные двери.
     (По сути, они работают как лом.)
 trait-name-Moffic = Моффик
-trait-description-Moffic =     Язык мотыльколюдей почти совершенно непонятен другим видам.
+trait-description-Moffic = Язык мотыльколюдей почти совершенно непонятен другим видам.
     Его способны освоить некоторые существа с подходящими органами речи: IPC с динамиками, гарпии с гортанью и хитиниты, использующие жужжание.
 trait-name-Chittin = Хиттин
-trait-description-Chittin =     Язык состоит из щелчков, жужжания и разнообразных резких насекомоподобных звуков.
+trait-description-Chittin = Язык состоит из щелчков, жужжания и разнообразных резких насекомоподобных звуков.
     Большая часть речи формируется с помощью усиков, поэтому существам без них почти невозможно его выучить.
     Однако некоторые виды с подходящими органами речи всё же могут освоить его: IPC с динамиками, гарпии с гортанью и мотыльколюди, использующие жужжание и усики.
-trait-name-IPCInefficientCogitator = Inefficient Cogitator
-trait-description-IPCInefficientCogitator = 
-    Due to running with an outdated driver, your positronic brain consumes much more power than standard.
-    Your power drain is increased by ~33% (1.5/s -> 2/s).
-    (Note that this is exponentially worse for you with better power sources. A medium-capacity cell lasts you 6 mins instead of 8).
-
-trait-name-IPCBrittleBoneDisease = Defective Chassis
-trait-description-IPCBrittleBoneDisease = 
-    Made from weaker materials, or corroded by age or damage, your body is much weaker than the standard for an IPC.
-    This trait reduces your threshold for death by 60 points.
-    (Just as the normal version, it halves the threshold. IPCs cannot be crit, so it instead makes you die 60 points sooner.)
-
-trait-name-Manic = Manic
-trait-description-Manic = Your perception of the world is subject to varying intensities. Anything that affects your mood will have its effects multiplied by between 0.7 and 1.3.
-
-trait-name-Mercurial = Mercurial
-trait-description-Mercurial = Your mood fluctuates regularly, causing you to have a random modifier to your mood that is always somewhere between -10 and +10.
-
-trait-name-DeadEmotions = Dead Emotions
-trait-description-DeadEmotions = You feel nothing, and are completely unaffected by all positive or negative mood modifiers.
-
-trait-name-IPCFaultyWaterproofing = Faulty Waterproofing
-trait-description-IPCFaultyWaterproofing = 
-    Either due to damage or cheap construction, your chassis is not waterproof.
-    You take [color=orange]Shock[/color] damage any time you are splashed with water.
-faultyWaterproofing-damage-popup = The water causes your circuits to short out.
-
-trait-name-IPCFragileCircuits = Fragile Circuits
-trait-description-IPCFragileCircuits = 
-    Your chassis is particularly bad at handling electric discharges.
-    You immediately shut down any time you take [color=orange]Shock[/color] damage and must be rebooted.
-fragileCircuits-kill-popup = {$name}'s circuits shut down from short-circuiting!
-
+trait-name-IPCInefficientCogitator = Неэффективный когитатор
+trait-description-IPCInefficientCogitator =     Из-за устаревшего драйвера ваш позитронный мозг потребляет гораздо больше энергии, чем обычно.
+    Энергопотребление увеличено примерно на 33% (с 1,5/с до 2/с).
+    (С более ёмкими источниками питания проблема становится ещё заметнее. Аккумулятор средней ёмкости продержится 6 минут вместо 8.)
+trait-name-IPCBrittleBoneDisease = Дефектный корпус
+trait-description-IPCBrittleBoneDisease =     Из-за использования непрочных материалов, коррозии, возраста или повреждений ваше тело значительно слабее стандартного корпуса IPC.
+    Порог смерти снижен на 60 единиц.
+    (Как и обычная версия этой черты, она вдвое уменьшает порог. IPC не могут впадать в критическое состояние, поэтому вместо этого вы умираете на 60 единиц урона раньше.)
+trait-name-Manic = Маниакальность
+trait-description-Manic =     Ваше восприятие мира подвержено резким колебаниям. Любые факторы, влияющие на настроение, действуют с множителем от 0,7 до 1,3.
+trait-name-Mercurial = Переменчивость
+trait-description-Mercurial =     Ваше настроение регулярно колеблется, получая случайный модификатор в диапазоне от -10 до +10.
+trait-name-DeadEmotions = Отсутствие эмоций
+trait-description-DeadEmotions =     Вы ничего не чувствуете и совершенно не подвержены положительным или отрицательным модификаторам настроения.
+trait-name-IPCFaultyWaterproofing = Нарушенная герметичность
+trait-description-IPCFaultyWaterproofing =     Из-за повреждений или дешёвой сборки ваш корпус не защищён от воды.
+    При попадании воды на корпус вы получаете урон [color=orange]от электричества[/color].
+faultyWaterproofing-damage-popup = Вода вызывает короткое замыкание в ваших схемах.
+trait-name-IPCFragileCircuits = Хрупкие схемы
+trait-description-IPCFragileCircuits =     Ваш корпус плохо переносит электрические разряды.
+    При получении любого [color=orange]электрического[/color] урона вы немедленно отключаетесь, и вас необходимо перезагрузить.
+fragileCircuits-kill-popup = Схемы {$name} отключились из-за короткого замыкания!
