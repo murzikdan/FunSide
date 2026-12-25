@@ -1,12 +1,10 @@
-using Robust.Shared.GameStates;
-
 namespace Content.Shared.Bank;
 
 /// <summary>
 /// Персональный банковский счёт персонажа. Хранится на сущности разума, чтобы
 /// не терять баланс при смене тела в течение раунда.
 /// </summary>
-[RegisterComponent, NetworkedComponent]
+[RegisterComponent]
 public sealed partial class BankAccountComponent : Component
 {
     [DataField, ViewVariables(VVAccess.ReadOnly)]
