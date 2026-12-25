@@ -193,115 +193,85 @@ trait-name-Spearmaster = Копейщик
 trait-description-Spearmaster = Вы превосходно владеете копьями, обращаясь с ними как с продолжением собственного тела.
     Бонус к колющему урону в ближнем бою увеличен до 35%, но бонус к дробящему урону снижен до 25%.
 trait-name-WeaponsGeneralist = Универсал ближнего боя
-trait-description-WeaponsGeneralist =     Вы умеете обращаться с самыми разными видами оружия ближнего боя и легко приспосабливаетесь к любому арсеналу.
+trait-description-WeaponsGeneralist = Вы умеете обращаться с самыми разными видами оружия ближнего боя и легко приспосабливаетесь к любому арсеналу.
     Бонус к урону всех типов физического урона в ближнем бою (дробящий, рубящий и колющий) становится равен 30%.
 trait-name-Mystic = Мистик
-trait-description-Mystic =     Вместо боевой подготовки вы изучали мистицизм: ваши навыки ближнего боя слабее, зато псионический потенциал значительно выше.
+trait-description-Mystic = Вместо боевой подготовки вы изучали мистицизм: ваши навыки ближнего боя слабее, зато псионический потенциал значительно выше.
     Бонус к урону всех типов физического урона в ближнем бою (дробящий, рубящий и колющий) становится равен 10%, но получение потенции значительно увеличивается.
 trait-name-Singer = Певец
-trait-description-Singer =     Вы от природы способны исполнять голосом простые мелодии.
+trait-description-Singer = Вы от природы способны исполнять голосом простые мелодии.
 trait-name-TrapAvoider = Чутьё на ловушки
-trait-description-TrapAvoider =     У вас почти сверхъестественное чутьё на ловушки, поэтому вы инстинктивно обходите их стороной. Вы никогда не активируете напольные ловушки,
+trait-description-TrapAvoider = У вас почти сверхъестественное чутьё на ловушки, поэтому вы инстинктивно обходите их стороной. Вы никогда не активируете напольные ловушки,
     например мины, растяжки, мышеловки (если вы достаточно малы) и тому подобное.
 trait-name-AnomalousPositronics = Аномальная позитроника
-trait-description-AnomalousPositronics =     Из-за намеренного решения производителя, чёрного рынка модификаций или случайного упущения ваш позитронный мозг лишён стандартной псионической изоляции.
+trait-description-AnomalousPositronics = Из-за намеренного решения производителя, чёрного рынка модификаций или случайного упущения ваш позитронный мозг лишён стандартной псионической изоляции.
     Поскольку можно утверждать, что у вас есть душа, это означает, что Ноосфера способна оказывать на вас влияние.
 trait-name-Photophobia = Светобоязнь
-trait-description-Photophobia =     Ваши глаза чрезвычайно чувствительны к яркому свету.
+trait-description-Photophobia = Ваши глаза чрезвычайно чувствительны к яркому свету.
     Внезапные вспышки могут ослепить вас на более долгое время, чем других.
     Кроме того, вспышки с большей вероятностью повреждают ваши глаза.
 trait-name-Clumsy = Неуклюжесть
-trait-description-Clumsy =     У вас серьёзные проблемы с координацией глаз и рук, поэтому некоторые привычные для других действия даются вам с трудом.
+trait-description-Clumsy = У вас серьёзные проблемы с координацией глаз и рук, поэтому некоторые привычные для других действия даются вам с трудом.
     Используемое вами оружие с большей вероятностью ранит вас самих, а попытка забраться на любой объект неизбежно приводит к травме.
 trait-name-Small = Маленький рост
-trait-description-Small =     Вы намного меньше обычного человека и можете забираться в места, куда другие не поместятся, например в вещевые сумки.
+trait-description-Small = Вы намного меньше обычного человека и можете забираться в места, куда другие не поместятся, например в вещевые сумки.
     Эта черта никак не меняет размер персонажа: она лишь требует, чтобы его размер был не больше стандартного размера таярана.
 trait-name-TemperatureTolerance = Устойчивость к холоду
-trait-description-TemperatureTolerance =     Вы хорошо переносите низкие температуры. Вы можете долго находиться в условиях, где температура лишь немного ниже нуля,
+trait-description-TemperatureTolerance = Вы хорошо переносите низкие температуры. Вы можете долго находиться в условиях, где температура лишь немного ниже нуля,
     например внутри кухонного холодильника или на освещённом солнцем склоне знаменитой станции «Глейшер».
 trait-name-Talons = Когти-пики
-trait-description-Talons =     Кончики ваших пальцев заменены острыми пронзающими когтями.
+trait-description-Talons = Кончики ваших пальцев заменены острыми пронзающими когтями.
     Они могут быть результатом генетических модификаций, выращенных в биореакторе имплантов
     или даже выдвижных пластиковых когтей, встроенных в протез.
     Ваши безоружные атаки в ближнем бою наносят колющий урон вместо стандартного для вашего вида типа урона.
     Это не влияет на урон от любого вооружённого ближнего боя.
 trait-name-Claws = Когти
-trait-description-Claws =     Кончики ваших пальцев заменены острыми когтями.
+trait-description-Claws = Кончики ваших пальцев заменены острыми когтями.
     Они могут быть результатом генетических модификаций, выращенных в биореакторе имплантов
     или даже выдвижных пластиковых когтей, встроенных в протез.
     Ваши безоружные атаки в ближнем бою наносят рубящий урон вместо стандартного для вашего вида типа урона.
     Это не влияет на урон от любого вооружённого ближнего боя.
 trait-name-NaturalWeaponRemoval = Удаление природного оружия
-trait-description-NaturalWeaponRemoval =     Ваше природное оружие, с которым обычно рождаются представители вашего вида, было удалено хирургическим путём.
+trait-description-NaturalWeaponRemoval = Ваше природное оружие, с которым обычно рождаются представители вашего вида, было удалено хирургическим путём.
     Это могли сделать, чтобы вам было проще вписаться в общество терранских станций, или просто из эстетических соображений.
     Теперь ваши безоружные атаки наносят дробящий урон вместо стандартного для вашего вида типа урона.
     Это не влияет на урон от любого вооружённого ближнего боя.
-trait-name-StrikingCalluses = Striking Calluses
-trait-description-StrikingCalluses = 
-    An iconic enhancement commonly found in the world of cyberenhanced martial arts.
-    Striking Calluses consist of bony dermal deposits grafted into a user's hands, either inside the palm
-    for "Tiger Style" fighting, or just below the knuckles for those who favor traditional boxing.
-    Owners of prosthetic or bionic limbs would instead have a hard plastic shell over their knuckles.
-    These enhancements increase your unarmed strike damage by 2 point base, but do not confer
-    any benefits to any form of armed melee.
-
-trait-name-Spinarette = Bionic Spinarette
-trait-description-Spinarette = 
-    This vatgrown organ-- trademarked and patented by the Cybersun Corporation, is marketed as a highly
-    utilitarian enhancement, and sold in clinics all across known space. It consists of a nodule that is traditionally
-    implanted right below the wrist, which absorbs bodily lipids to convert into all natural silk. A small opening
-    in the palm allows the user to 'spin' this thread.
-
-trait-name-AddictionNicotine = Nicotine Addiction
-trait-description-AddictionNicotine = 
-    You have an addiction to Nicotine, and will require frequent smoke breaks to keep your mood in check.
-
-trait-name-AnimalFriend = Animal Friend
-trait-description-AnimalFriend = 
-    You have a way with animals. You will never be attacked by animals, unless you attack them first.
-
-trait-name-Liar = Pathological liar
-trait-description-Liar = You can hardly bring yourself to tell the truth. Sometimes you lie anyway.
-
-trait-name-ValyrianStandard = Valyrian Standard
-trait-description-ValyrianStandard = 
-    A language descended from eastern european languages of old earth - Valyrian Standard is the commonly spoken tongue of Harpies brought up on their homeworld of Valyrian 4b
-    It is rarely spoken outside of the worlds of its native speakers, and has in modern times been supplanted by the 'Conlangs of the Sol Alliance.
-    Its speakers are those who wish to uphold the traditions and beliefs of ancient peoples from before the colonial era.
-
-trait-name-LowPotential = Low Psi-Potential
-trait-description-LowPotential = 
-    You possess an unusually weak connection to the noösphere, which makes it more difficult to obtain new psionic powers.
-
-trait-name-HighPotential = High Psi-Potential
-trait-description-HighPotential = 
-    Your connection to the noösphere is greater than average, making it easier to obtain new psionic powers.
-
-trait-name-LowAmplification = kα Deficiency
-trait-description-LowAmplification = 
-    Your psionic abilities are noticeably weaker than ones used by other psions.
-
-trait-name-HighAmplification = kα Abundance
-trait-description-HighAmplification = 
-    Your psionic abilities are stronger than those of other psions.
-
-trait-name-PowerOverwhelming = Power Overwhelming
-trait-description-PowerOverwhelming = 
-    WITNESS MY HATE MORTALS, COWER BEFORE MY PSIONIC MIGHT! REALITY IS AS I DEEM IT.
-
-trait-name-LowDampening = kδ Defect
-trait-description-LowDampening = 
-    Your skill in manipulating the noösphere is weaker than others. You may experience unintended effects from using your abilities.
-
-trait-name-HighDampening = kδ Proficient
-trait-description-HighDampening = 
-    You are skilled in the art of subtly manipulating the noösphere. Your powers are less likely to show unintended effects.
-
-trait-name-Azaziba = Sinta'Azaziba
-trait-description-Azaziba = 
-    A language of Moghes consisting of a combination of spoken word and gesticulation.
-    While waning since Moghes entered the galactic stage - it enjoys popular use by Unathi that never fell to the Hegemony's cultural dominance.
-
+trait-name-StrikingCalluses = Боевые мозоли
+trait-description-StrikingCalluses =     Знаковая модификация, широко распространённая в мире кибернетических боевых искусств.
+    Боевые мозоли представляют собой костные отложения, пересаженные в кисти рук: под ладонь для стиля «Тигр» или чуть ниже костяшек для любителей классического бокса.
+    Владельцам протезов или бионических конечностей вместо этого устанавливают твёрдую пластиковую накладку на костяшки.
+    Модификация увеличивает базовый урон безоружных ударов на 2 единицы, но не даёт преимуществ при использовании оружия ближнего боя.
+trait-name-Spinarette = Бионическая шелкопрядная железа
+trait-description-Spinarette =     Этот выращенный в биореакторе орган, зарегистрированный и запатентованный корпорацией «Киберсан», продаётся в клиниках по всему известному космосу как крайне практичное улучшение.
+    Он представляет собой узелок, обычно имплантируемый чуть ниже запястья. Орган поглощает телесные липиды и превращает их в натуральный шёлк.
+    Небольшое отверстие в ладони позволяет владельцу вытягивать эту нить.
+trait-name-AddictionNicotine = Никотиновая зависимость
+trait-description-AddictionNicotine =     Вы зависимы от никотина и вынуждены регулярно устраивать перекуры, чтобы поддерживать настроение.
+trait-name-AnimalFriend = Друг животных
+trait-description-AnimalFriend =     Вы умеете находить общий язык с животными. Они никогда не нападут на вас, если только вы сами не нападёте первыми.
+trait-name-Liar = Патологический лжец
+trait-description-Liar =     Вам почти невозможно заставить себя говорить правду. Иногда вы врёте просто так.
+trait-name-ValyrianStandard = Валирийский стандарт
+trait-description-ValyrianStandard =     Валирийский стандарт происходит от восточноевропейских языков древней Земли и является основным языком гарпий, выросших на их родном мире Валирий-4b.
+    За пределами миров, где живут его носители, на нём почти не говорят. В наши дни его постепенно вытесняют искусственные языки Альянса Сола.
+    На нём говорят те, кто стремится сохранить традиции и верования древних народов, существовавших до колониальной эпохи.
+trait-name-LowPotential = Низкий пси-потенциал
+trait-description-LowPotential =     Ваша связь с Ноосферой необычайно слаба, поэтому вам труднее получать новые псионические способности.
+trait-name-HighPotential = Высокий пси-потенциал
+trait-description-HighPotential =     Ваша связь с Ноосферой сильнее средней, поэтому вам проще получать новые псионические способности.
+trait-name-LowAmplification = Дефицит kα
+trait-description-LowAmplification =     Ваши псионические способности заметно слабее способностей других псионов.
+trait-name-HighAmplification = Избыток kα
+trait-description-HighAmplification =     Ваши псионические способности сильнее, чем у большинства других псионов.
+trait-name-PowerOverwhelming = Подавляющая мощь
+trait-description-PowerOverwhelming =     ВЗРИТЕ НА МОЮ НЕНАВИСТЬ, СМЕРТНЫЕ! ТРЕПЕЩИТЕ ПЕРЕД МОЕЙ ПСИОНИЧЕСКОЙ МОЩЬЮ! РЕАЛЬНОСТЬ ТАКОВА, КАКОЙ Я ЕЁ ПОВЕЛЮ!
+trait-name-LowDampening = Дефект kδ
+trait-description-LowDampening =     Вы хуже других управляете Ноосферой. Использование способностей может вызывать непреднамеренные эффекты.
+trait-name-HighDampening = Мастерство kδ
+trait-description-HighDampening =     Вы умело и тонко управляете Ноосферой. Ваши способности реже вызывают непреднамеренные эффекты.
+trait-name-Azaziba = Синта-Азазиба
+trait-description-Azaziba =     Язык Могеша, сочетающий устную речь и жесты.
+    После выхода Могеша на галактическую арену его популярность пошла на спад, однако он по-прежнему широко распространён среди унати, не подчинившихся культурному господству Гегемонии.
 trait-name-BionicArm = Bionic Arm
 trait-description-BionicArm = 
     One or more of your limbs have been replaced with an expensive, state of the art bionic. It could be either one made of highly realistic synthflesh,
