@@ -5,7 +5,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._FunSide.Cybernetics;
 
-[RegisterComponent]
+[RegisterComponent, NetworkedComponent]
 public sealed partial class FunSideGrabberComponent : Component
 {
     [DataField] public HandLocation ArmSide = HandLocation.Left;
@@ -18,7 +18,6 @@ public sealed partial class FunSideGrabberComponent : Component
     public EntityUid? ActionOwner;
 }
 
-[Serializable, NetSerializable]
 public sealed partial class FunSideGrabActionEvent : EntityTargetActionEvent
 {
 }
