@@ -18,6 +18,7 @@ public sealed partial class FunSideGrabberComponent : Component
     public EntityUid? ActionOwner;
 }
 
+[Serializable, NetSerializable]
 public sealed partial class FunSideGrabActionEvent : EntityTargetActionEvent
 {
 }
