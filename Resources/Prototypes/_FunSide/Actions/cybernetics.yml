@@ -1,13 +1,59 @@
 - type: entity
-  id: ActionSandevistan
-  name: Сандевистан
-  description: На короткое время ускоряет движения, но повышает нагрузку на организм.
+  id: ActionNanoStool
+  name: Нанофабрикация: табурет
+  description: Собрать простой табурет из наноматерии.
   categories: [ HideSpawnMenu ]
   components:
   - type: InstantAction
-    useDelay: 5
+    useDelay: 30
     itemIconStyle: NoItem
     icon:
       sprite: _Crescent/Objects/Misc/cybernetics.rsi
       state: lobotomychip
-    event: !type:SandevistanActivateEvent
+    event: !type:FabricateActionEvent
+      fabrication: Stool
+
+- type: entity
+  id: ActionNanoHammer
+  name: Нанофабрикация: молот
+  description: Собрать тяжёлый наномолот для ближнего боя.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: InstantAction
+    useDelay: 40
+    itemIconStyle: NoItem
+    icon:
+      sprite: _Crescent/Objects/Misc/cybernetics.rsi
+      state: lobotomychip
+    event: !type:FabricateActionEvent
+      fabrication: FunSideNanoHammer
+
+- type: entity
+  id: ActionNanoScrewdriver
+  name: Нанофабрикация: отвёртка
+  description: Собрать простую отвёртку.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: InstantAction
+    useDelay: 25
+    itemIconStyle: NoItem
+    icon:
+      sprite: _Crescent/Objects/Misc/cybernetics.rsi
+      state: lobotomychip
+    event: !type:FabricateActionEvent
+      fabrication: Screwdriver
+
+- type: entity
+  id: ActionNanoCrowbar
+  name: Нанофабрикация: монтировка
+  description: Собрать небольшую монтировку.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: InstantAction
+    useDelay: 25
+    itemIconStyle: NoItem
+    icon:
+      sprite: _Crescent/Objects/Misc/cybernetics.rsi
+      state: lobotomychip
+    event: !type:FabricateActionEvent
+      fabrication: Crowbar
