@@ -31,13 +31,13 @@ public sealed class BoneMarrowSystem : EntitySystem
     private void OnUpdateCanMove(EntityUid uid, BoneMarrowMissingComponent component, UpdateCanMoveEvent args)
     {
         if (!IsFunctional(uid))
-            args.Cancel();
+            args.Cancelled = true;
     }
 
     private void OnPickupAttempt(EntityUid uid, BoneMarrowMissingComponent component, PickupAttemptEvent args)
     {
         if (!IsFunctional(uid))
-            args.Cancel();
+            args.Cancelled = true;
     }
 
     private void OnInteractionAttempt(EntityUid uid, BoneMarrowMissingComponent component, ref InteractionAttemptEvent args)
@@ -49,12 +49,12 @@ public sealed class BoneMarrowSystem : EntitySystem
     private void OnUseAttempt(EntityUid uid, BoneMarrowMissingComponent component, UseAttemptEvent args)
     {
         if (!IsFunctional(uid))
-            args.Cancel();
+            args.Cancelled = true;
     }
 
     private void OnDropAttempt(EntityUid uid, BoneMarrowMissingComponent component, DropAttemptEvent args)
     {
         if (!IsFunctional(uid))
-            args.Cancel();
+            args.Cancelled = true;
     }
 }
