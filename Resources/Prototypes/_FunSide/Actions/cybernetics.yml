@@ -57,3 +57,21 @@
       state: lobotomychip
     event: !type:FabricateActionEvent
       fabrication: FunSideNanoCrowbar
+
+- type: entity
+  id: ActionFunSideGrabber
+  name: Хватайка
+  description: Выдвинуть механический захват и притянуть небольшой предмет в свободную руку.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: EntityTargetAction
+    range: 7
+    checkCanAccess: false
+    deselectOnMiss: true
+    event: !type:FunSideGrabActionEvent
+  - type: InstantAction
+    useDelay: 1.5
+    itemIconStyle: NoItem
+    icon:
+      sprite: _Crescent/Objects/Misc/cybernetics.rsi
+      state: lobotomychip

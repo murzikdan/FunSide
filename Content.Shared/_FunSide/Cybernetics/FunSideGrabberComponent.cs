@@ -1,0 +1,25 @@
+using Content.Shared.Actions;
+using Content.Shared.Hands.Components;
+
+namespace Content.Shared._FunSide.Cybernetics;
+
+[RegisterComponent]
+public sealed partial class FunSideGrabberComponent : Component
+{
+    [DataField] public HandLocation ArmSide = HandLocation.Left;
+    [DataField] public float Range = 6f;
+    [DataField] public TimeSpan ExtensionTime = TimeSpan.FromSeconds(0.7);
+    [DataField] public TimeSpan Cooldown = TimeSpan.FromSeconds(1.5);
+    [DataField] public TimeSpan NextUse;
+    [DataField] public bool Busy;
+    public EntityUid? Action;
+}
+
+public sealed partial class FunSideGrabActionEvent : EntityTargetActionEvent
+{
+}
+
+[Serializable, NetSerializable]
+public sealed partial class FunSideGrabDoAfterEvent : SimpleDoAfterEvent
+{
+}

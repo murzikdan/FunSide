@@ -144,3 +144,25 @@
       path: /Audio/Items/crowbar.ogg
   - type: ToolTileCompatible
   - type: Prying
+
+- type: entity
+  id: FunSideCyberneticGrabberLeftArm
+  parent: LeftArmCybernetic
+  name: кибернетическая левая рука «Хватайка»
+  description: Протез с выдвижным механическим захватом для притягивания небольших предметов на расстоянии.
+  components:
+  - type: BodyPart
+    onAdd:
+    - type: FunSideGrabber
+      armSide: Left
+
+- type: entity
+  id: FunSideCyberneticGrabberRightArm
+  parent: RightArmCybernetic
+  name: кибернетическая правая рука «Хватайка»
+  description: Протез с выдвижным механическим захватом для притягивания небольших предметов на расстоянии.
+  components:
+  - type: BodyPart
+    onAdd:
+    - type: FunSideGrabber
+      armSide: Right

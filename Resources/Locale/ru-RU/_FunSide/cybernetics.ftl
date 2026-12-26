@@ -12,3 +12,10 @@ nanocontroller-fabricated-examine = Внутри предмета удержив
 nanocontroller-fabricated-returning = Предмет повреждён: наноботы пытаются вернуться к владельцу. Колония рассеется через несколько секунд, если не достигнет его.
 
 surgery-nanocontroller-remove-marrow-first = Сначала извлеките естественный костный мозг из этого слота.
+
+# Хватайка
+grabber-invalid-target = Эта цель слишком тяжёлая, закреплена или недоступна.
+grabber-no-free-hand = Для захвата нужна свободная вторая рука.
+grabber-interrupted = Выдвижение захвата прервано.
+grabber-target-lost = Цель больше недоступна.
+grabber-pickup-failed = Не удалось притянуть предмет в руку.
