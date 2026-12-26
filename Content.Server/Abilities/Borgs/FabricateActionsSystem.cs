@@ -1,3 +1,4 @@
+using Content.Shared._FunSide.Cybernetics;
 using Content.Shared.ActionBlocker;
 using Content.Shared.Actions;
 using Content.Shared.Actions.Events;
@@ -8,6 +9,7 @@ public sealed partial class FabricateActionsSystem : EntitySystem
 {
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
     [Dependency] private readonly SharedActionsSystem _actions = default!;
+    [Dependency] private readonly NanoControllerSystem _nanoController = default!;
 
 
     public override void Initialize()
@@ -46,6 +48,12 @@ public sealed partial class FabricateActionsSystem : EntitySystem
     {
         if (args.Handled || !_actionBlocker.CanConsciouslyPerformAction(entity))
             return;
+
+        if (!_nanoController.TryConsume(entity, args.Fabrication.Id))
+        {
+            args.Handled = true;
+            return;
+        }
 
         SpawnNextToOrDrop(args.Fabrication, entity);
         args.Handled = true;
