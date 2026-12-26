@@ -41,8 +41,6 @@ public sealed partial class NanoControllerComponent : Component
     public float RegenerationPerSecond = 0.5f;
 }
 
-namespace Content.Shared._FunSide.Cybernetics;
-
 /// <summary>
 /// Marks a fabricated item as part of a nano-controller's colony.
 /// </summary>
