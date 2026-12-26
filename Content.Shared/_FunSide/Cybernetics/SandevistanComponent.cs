@@ -4,7 +4,6 @@ namespace Content.Shared._FunSide.Cybernetics;
 
 /// <summary>
 /// Runtime state for a Sandevistan installed through the existing cerebral-organ surgery.
-/// This component is added to the patient's body while the cybernetic organ is enabled.
 /// </summary>
 [RegisterComponent]
 public sealed partial class SandevistanComponent : Component
