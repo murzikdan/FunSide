@@ -41,7 +41,7 @@
       sprite: _Crescent/Objects/Misc/cybernetics.rsi
       state: lobotomychip
     event: !type:FabricateActionEvent
-      fabrication: Screwdriver
+      fabrication: FunSideNanoScrewdriver
 
 - type: entity
   id: ActionNanoCrowbar
@@ -56,4 +56,4 @@
       sprite: _Crescent/Objects/Misc/cybernetics.rsi
       state: lobotomychip
     event: !type:FabricateActionEvent
-      fabrication: Crowbar
+      fabrication: FunSideNanoCrowbar

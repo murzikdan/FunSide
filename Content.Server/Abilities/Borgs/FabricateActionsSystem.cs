@@ -3,6 +3,7 @@ using Content.Shared._FunSide.Cybernetics;
 using Content.Shared.ActionBlocker;
 using Content.Shared.Actions;
 using Content.Shared.Actions.Events;
+using Content.Shared.Hands.EntitySystems;
 
 namespace Content.Server.Abilities.Borgs;
 
@@ -11,6 +12,7 @@ public sealed partial class FabricateActionsSystem : EntitySystem
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
     [Dependency] private readonly SharedActionsSystem _actions = default!;
     [Dependency] private readonly NanoControllerSystem _nanoController = default!;
+    [Dependency] private readonly SharedHandsSystem _hands = default!;
 
 
     public override void Initialize()
@@ -63,6 +65,9 @@ public sealed partial class FabricateActionsSystem : EntitySystem
             colony.Owner = entity;
             colony.NanomatterValue = _nanoController.GetFabricationCost(args.Fabrication.Id);
         }
+
+        // Сразу кладём созданный предмет в свободную руку; если обе заняты — оставляем рядом.
+        _hands.PickupOrDrop(entity, spawned);
 
         args.Handled = true;
     }

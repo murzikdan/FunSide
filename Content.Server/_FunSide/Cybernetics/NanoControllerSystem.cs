@@ -108,6 +108,28 @@ public sealed class NanoControllerSystem : EntitySystem
                 component.Nanomatter + component.RegenerationPerSecond * frameTime);
         }
 
+        // Нанопредметы привязаны к владельцу: оставленные далеко предметы распадаются на рой.
+        var fabricatedItems = EntityQueryEnumerator<NanoFabricatedComponent>();
+        while (fabricatedItems.MoveNext(out var item, out var fabricated))
+        {
+            if (fabricated.Returning || fabricated.Recovered)
+                continue;
+
+            if (!EntityManager.EntityExists(fabricated.Owner))
+            {
+                ReleaseSwarm(item, fabricated);
+                continue;
+            }
+
+            var itemPosition = _transform.GetMapCoordinates(item);
+            var ownerPosition = _transform.GetMapCoordinates(fabricated.Owner);
+            if (itemPosition.MapId != ownerPosition.MapId ||
+                Vector2.DistanceSquared(itemPosition.Position, ownerPosition.Position) > ReturnRadius * ReturnRadius)
+            {
+                ReleaseSwarm(item, fabricated);
+            }
+        }
+
         var swarms = EntityQueryEnumerator<NanoSwarmComponent>();
         while (swarms.MoveNext(out var swarm, out var colony))
         {
@@ -182,8 +204,8 @@ public sealed class NanoControllerSystem : EntitySystem
         {
             "Stool" => 25f,
             "FunSideNanoHammer" => 45f,
-            "Screwdriver" => 12f,
-            "Crowbar" => 15f,
+            "FunSideNanoScrewdriver" => 12f,
+            "FunSideNanoCrowbar" => 15f,
             _ => 0f,
         };
     }

@@ -56,6 +56,9 @@
   name: наномолот
   description: Небольшой молот, собранный из уплотнённых наноботов. Лёгкий, но достаточно тяжёлый для удара.
   components:
+  - type: Sprite
+    sprite: _FunSide/Objects/Tools/nanohammer.rsi
+    state: icon
   - type: MeleeWeapon
     attackRate: 1.4
     range: 1.5
@@ -76,4 +79,68 @@
         Blunt: 22
         Structural: 12
   - type: Item
+    sprite: _FunSide/Objects/Tools/nanohammer.rsi
     size: Normal
+
+- type: entity
+  id: FunSideNanoScrewdriver
+  parent: BaseItem
+  name: нано-отвёртка
+  description: Чёрно-белый инструмент, собранный из уплотнённых наноботов.
+  components:
+  - type: Sprite
+    sprite: _FunSide/Objects/Tools/nanoscrewdriver.rsi
+    state: icon
+  - type: Item
+    sprite: _FunSide/Objects/Tools/nanoscrewdriver.rsi
+    size: Small
+  - type: Tag
+    tags:
+    - Screwdriver
+  - type: MeleeWeapon
+    attackRate: 1.2
+    damage:
+      types:
+        Piercing: 9
+    maxTargets: 1
+    angle: 20
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: Tool
+    qualities:
+    - Screwing
+    speedModifier: 2
+    useSound:
+      collection: Screwdriver
+
+- type: entity
+  id: FunSideNanoCrowbar
+  parent: BaseItem
+  name: наномонтировка
+  description: Чёрно-белая монтировка, собранная из уплотнённых наноботов.
+  components:
+  - type: Sprite
+    sprite: _FunSide/Objects/Tools/nanocrowbar.rsi
+    state: icon
+  - type: Item
+    sprite: _FunSide/Objects/Tools/nanocrowbar.rsi
+    size: Small
+  - type: Tag
+    tags:
+    - Crowbar
+  - type: MeleeWeapon
+    attackRate: 1.1
+    damage:
+      types:
+        Blunt: 12
+    bluntStaminaDamageFactor: 2
+    soundHit:
+      collection: MetalThud
+  - type: Tool
+    qualities:
+    - Prying
+    speedModifier: 2
+    useSound:
+      path: /Audio/Items/crowbar.ogg
+  - type: ToolTileCompatible
+  - type: Prying
