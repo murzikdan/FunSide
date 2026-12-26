@@ -1,4 +1,4 @@
-﻿- type: body
+- type: body
   id: Human
   name: "human"
   root: torso
@@ -25,7 +25,8 @@
         stomach: OrganHumanStomach
         liver: OrganHumanLiver
         kidneys: OrganHumanKidneys
-        dermis: OrganCrescentDummy # Why do you need to do this to add an empty organ slot.
+        dermis: OrganCrescentDummy # Why do you need this to add an empty organ slot.
+        bone_marrow: OrganCrescentDummy
     right arm:
       part: RightArmHuman
       connections:
