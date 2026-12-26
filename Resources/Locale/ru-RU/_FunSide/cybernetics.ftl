@@ -6,3 +6,4 @@ nanocontroller-examine = Наноконтроллер поддерживает �
 nanocontroller-fabrication-start = Наноботы собирают предмет из запасённой наноматерии.
 
 nanocontroller-nanomatter-low = Недостаточно наноматерии. Дождитесь восстановления запаса.
+nanocontroller-examine-reserve = Запас наноматерии: { $current } / { $max }.
