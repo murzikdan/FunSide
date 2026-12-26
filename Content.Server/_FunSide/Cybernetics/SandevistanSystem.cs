@@ -3,6 +3,7 @@ using Content.Shared.Actions;
 using Content.Shared.Damage;
 using Content.Shared.FixedPoint;
 using Content.Shared.Movement.Components;
+using Content.Shared.Hands.Components;
 using Content.Shared.Movement.Systems;
 using Robust.Shared.Timing;
 
@@ -32,14 +33,22 @@ public sealed class SandevistanSystem : EntitySystem
 
     private void OnStartup(EntityUid uid, SandevistanComponent component, ComponentStartup args)
     {
-        _actions.AddAction(uid, ref component.Action, "ActionSandevistan");
+        var owner = Transform(uid).ParentUid;
+        component.ActionOwner = owner is { } parent && HasComp<HandsComponent>(parent) ? parent : uid;
+        _actions.AddAction(component.ActionOwner.Value, ref component.Action, "ActionSandevistan");
     }
 
     private void OnShutdown(EntityUid uid, SandevistanComponent component, ComponentShutdown args)
     {
-        _actions.RemoveAction(uid, component.Action);
+        var owner = component.ActionOwner;
+        if (owner is { } actionOwner && !Deleted(actionOwner))
+            _actions.RemoveAction(actionOwner, component.Action);
+        else if (!Deleted(uid))
+            _actions.RemoveAction(uid, component.Action);
+
+        component.ActionOwner = null;
         component.Active = false;
-        _movement.RefreshMovementSpeedModifiers(uid);
+        _movement.RefreshMovementSpeedModifiers(owner is { } body && !Deleted(body) ? body : uid);
     }
 
     private void OnActivate(EntityUid uid, SandevistanComponent component, SandevistanActivateEvent args)
@@ -56,7 +65,8 @@ public sealed class SandevistanSystem : EntitySystem
         component.NextOverloadDamage = now + TimeSpan.FromSeconds(3);
 
         args.Handled = true;
-        _movement.RefreshMovementSpeedModifiers(uid);
+        var owner = component.ActionOwner is { } actionOwner && !Deleted(actionOwner) ? actionOwner : uid;
+        _movement.RefreshMovementSpeedModifiers(owner);
     }
 
     private void OnRefreshMovementSpeed(EntityUid uid, SandevistanComponent component, RefreshMovementSpeedModifiersEvent args)
