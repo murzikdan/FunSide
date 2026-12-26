@@ -1,4 +1,5 @@
 using Content.Shared._FunSide.Cybernetics;
+using Content.Shared.Examine;
 
 namespace Content.Server._FunSide.Cybernetics;
 
@@ -7,6 +8,20 @@ namespace Content.Server._FunSide.Cybernetics;
 /// </summary>
 public sealed class NanoControllerSystem : EntitySystem
 {
+    public override void Initialize()
+    {
+        base.Initialize();
+        SubscribeLocalEvent<NanoControllerComponent, ExaminedEvent>(OnExamined);
+    }
+
+    private void OnExamined(EntityUid uid, NanoControllerComponent component, ExaminedEvent args)
+    {
+        args.PushMarkup(Loc.GetString(
+            "nanocontroller-examine-reserve",
+            ("current", MathF.Round(component.Nanomatter)),
+            ("max", MathF.Round(component.MaxNanomatter))));
+    }
+
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
