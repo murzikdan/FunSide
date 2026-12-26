@@ -83,7 +83,7 @@ public sealed class NanoControllerSystem : EntitySystem
             return;
 
         colony.Returning = true;
-        var swarm = SpawnEntity("EffectNanoSwarm", Transform(item).Coordinates);
+        var swarm = SpawnEntity("EffectNanoSwarm", _transform.GetMoverCoordinates(item));
         var swarmComponent = EnsureComp<NanoSwarmComponent>(swarm);
         swarmComponent.Owner = colony.Owner;
         swarmComponent.NanomatterValue = colony.NanomatterValue;
