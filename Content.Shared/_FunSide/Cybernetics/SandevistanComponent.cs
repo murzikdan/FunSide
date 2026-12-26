@@ -56,6 +56,9 @@ public sealed partial class SandevistanComponent : Component
     public bool Active;
 
     public EntityUid? Action;
+
+    /// <summary>The mob that owns the organ and receives its action.</summary>
+    public EntityUid? ActionOwner;
 }
 
 /// <summary>Raised when the implant's owner activates the Sandevistan.</summary>
