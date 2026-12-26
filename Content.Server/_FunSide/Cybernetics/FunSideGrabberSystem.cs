@@ -34,30 +34,38 @@ public sealed class FunSideGrabberSystem : EntitySystem
 
     private void OnStartup(EntityUid uid, FunSideGrabberComponent component, ComponentStartup args)
     {
-        _actions.AddAction(uid, ref component.Action, "ActionFunSideGrabber");
+        var owner = Transform(uid).ParentUid;
+        component.ActionOwner = owner is { } parent && HasComp<HandsComponent>(parent) ? parent : uid;
+        _actions.AddAction(component.ActionOwner.Value, ref component.Action, "ActionFunSideGrabber");
     }
 
     private void OnShutdown(EntityUid uid, FunSideGrabberComponent component, ComponentShutdown args)
     {
-        _actions.RemoveAction(uid, component.Action);
+        if (component.ActionOwner is { } owner && !Deleted(owner))
+            _actions.RemoveAction(owner, component.Action);
+        else if (!Deleted(uid))
+            _actions.RemoveAction(uid, component.Action);
+
+        component.ActionOwner = null;
         component.Busy = false;
     }
 
     private void OnGrab(EntityUid uid, FunSideGrabberComponent component, EntityTargetActionEvent args)
     {
+        var owner = component.ActionOwner is { } actionOwner && !Deleted(actionOwner) ? actionOwner : uid;
         var now = _timing.CurTime;
-        if (component.Busy || now < component.NextUse || args.Target == uid)
+        if (component.Busy || now < component.NextUse || args.Target == owner)
             return;
 
-        if (!CanGrab(uid, args.Target, component))
+        if (!CanGrab(owner, args.Target, component))
         {
-            _popup.PopupEntity(Loc.GetString("grabber-invalid-target"), uid, uid);
+            _popup.PopupEntity(Loc.GetString("grabber-invalid-target"), owner, owner);
             return;
         }
 
-        if (!TryGetFreeOppositeHand(uid, component, out _))
+        if (!TryGetFreeOppositeHand(owner, component, out _))
         {
-            _popup.PopupEntity(Loc.GetString("grabber-no-free-hand"), uid, uid);
+            _popup.PopupEntity(Loc.GetString("grabber-no-free-hand"), owner, owner);
             return;
         }
 
@@ -65,8 +73,8 @@ public sealed class FunSideGrabberSystem : EntitySystem
         component.NextUse = now + component.Cooldown;
         args.Handled = true;
 
-        var doAfter = new DoAfterArgs(EntityManager, uid, component.ExtensionTime,
-            new FunSideGrabDoAfterEvent(), uid, target: args.Target)
+        var doAfter = new DoAfterArgs(EntityManager, owner, component.ExtensionTime,
+            new FunSideGrabDoAfterEvent(), owner, target: args.Target)
         {
             BreakOnMove = true,
             BreakOnDamage = true,
@@ -82,26 +90,27 @@ public sealed class FunSideGrabberSystem : EntitySystem
     private void OnGrabAfter(EntityUid uid, FunSideGrabberComponent component, FunSideGrabDoAfterEvent args)
     {
         component.Busy = false;
+        var owner = component.ActionOwner is { } actionOwner && !Deleted(actionOwner) ? actionOwner : uid;
         if (args.Cancelled || args.Target is not { } target || Deleted(target))
         {
-            _popup.PopupEntity(Loc.GetString("grabber-interrupted"), uid, uid);
+            _popup.PopupEntity(Loc.GetString("grabber-interrupted"), owner, owner);
             return;
         }
 
-        if (!CanGrab(uid, target, component))
+        if (!CanGrab(owner, target, component))
         {
-            _popup.PopupEntity(Loc.GetString("grabber-target-lost"), uid, uid);
+            _popup.PopupEntity(Loc.GetString("grabber-target-lost"), owner, owner);
             return;
         }
 
-        if (!TryGetFreeOppositeHand(uid, component, out var hand))
+        if (!TryGetFreeOppositeHand(owner, component, out var hand))
         {
             _popup.PopupEntity(Loc.GetString("grabber-no-free-hand"), uid, uid);
             return;
         }
 
-        if (!_hands.TryPickup(uid, target, hand))
-            _popup.PopupEntity(Loc.GetString("grabber-pickup-failed"), uid, uid);
+        if (!_hands.TryPickup(owner, target, hand))
+            _popup.PopupEntity(Loc.GetString("grabber-pickup-failed"), owner, owner);
     }
 
     private bool CanGrab(EntityUid user, EntityUid target, FunSideGrabberComponent component)
