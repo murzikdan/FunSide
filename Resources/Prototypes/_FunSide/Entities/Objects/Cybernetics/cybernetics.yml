@@ -28,6 +28,7 @@
     slotId: bone_marrow
     onAdd:
     - type: BoneMarrowFunctional
+    - type: NanoController
     - type: PassiveDamage
       allowedStates:
       - Alive
