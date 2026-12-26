@@ -27,6 +27,7 @@
   - type: Organ
     slotId: bone_marrow
     onAdd:
+    - type: BoneMarrowFunctional
     - type: PassiveDamage
       allowedStates:
       - Alive
@@ -45,6 +46,8 @@
       - ActionNanoHammer
       - ActionNanoScrewdriver
       - ActionNanoCrowbar
+    onRemove:
+    - type: BoneMarrowMissing
 
 - type: entity
   id: FunSideNanoHammer
