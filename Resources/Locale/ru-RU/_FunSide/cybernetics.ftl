@@ -4,3 +4,5 @@ sandevistan-overload-critical = Критическая перегрузка Са
 
 nanocontroller-examine = Наноконтроллер поддерживает колонию наноботов, постепенно восстанавливающих ткани.
 nanocontroller-fabrication-start = Наноботы собирают предмет из запасённой наноматерии.
+
+nanocontroller-nanomatter-low = Недостаточно наноматерии. Дождитесь восстановления запаса.
