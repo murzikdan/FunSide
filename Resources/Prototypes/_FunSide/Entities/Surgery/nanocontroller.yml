@@ -12,7 +12,6 @@
     - SurgeryStepSawBones
     - SurgeryStepClampInternalBleeders
     - SurgeryStepRemoveOrgan
-    - SurgeryStepSealOrganWound
   - type: SurgeryPartCondition
     part: Torso
   - type: SurgeryOrganCondition
