@@ -24,8 +24,6 @@ public sealed partial class BoneMarrowOrganComponent : Component
 {
 }
 
-namespace Content.Shared._FunSide.Cybernetics;
-
 /// <summary>
 /// Nanomatter reserve owned by a working nano-controller. The component is attached to the
 /// patient by the organ's OnAdd registry and removed with the organ.
