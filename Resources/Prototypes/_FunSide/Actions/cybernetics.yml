@@ -74,3 +74,17 @@
       sprite: _Crescent/Objects/Misc/cybernetics.rsi
       state: lobotomychip
     event: !type:FunSideGrabActionEvent
+
+- type: entity
+  id: ActionSandevistan
+  name: Сандевистан
+  description: На 8 секунд ускоряет движения владельца, повышая нагрузку на организм.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: InstantAction
+    useDelay: 5
+    itemIconStyle: NoItem
+    icon:
+      sprite: _Crescent/Objects/Misc/cybernetics.rsi
+      state: lobotomychip
+    event: !type:SandevistanActivateEvent
