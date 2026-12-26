@@ -528,13 +528,18 @@ public abstract partial class SharedSurgerySystem
                 && _body.InsertOrgan(args.Part, tool, insertedOrgan.SlotId, partComp, insertedOrgan))
             {
                 EnsureComp<OrganReattachedComponent>(tool);
+
+                // Successful insertion completes the step even when the organ was already marked as used.
+                // TrySetOrganUsed returns false when the value is already true; that must not leave the
+                // surgery stuck after the organ has been moved into its slot.
                 if (_body.TrySetOrganUsed(tool, true, insertedOrgan)
                     && insertedOrgan.OriginalBody != args.Body)
                 {
                     var ev = new SurgeryStepDamageChangeEvent(args.User, args.Body, args.Part, ent);
                     RaiseLocalEvent(ent, ref ev);
-                    args.Complete = true;
                 }
+
+                args.Complete = true;
                 break;
             }
         }
