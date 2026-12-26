@@ -7,3 +7,6 @@ nanocontroller-fabrication-start = Наноботы собирают предм�
 
 nanocontroller-nanomatter-low = Недостаточно наноматерии. Дождитесь восстановления запаса.
 nanocontroller-examine-reserve = Запас наноматерии: { $current } / { $max }.
+
+nanocontroller-fabricated-examine = Внутри предмета удерживается колония наноботов.
+nanocontroller-fabricated-returning = Предмет повреждён: наноботы пытаются вернуться к владельцу. Колония рассеется через несколько секунд, если не достигнет его.
