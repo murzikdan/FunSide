@@ -3,6 +3,8 @@ using Content.Server.DoAfter;
 using Content.Server.Popups;
 using Content.Shared._FunSide.Cybernetics;
 using Content.Shared.Actions;
+using Content.Shared.Body.Components;
+using Content.Shared.Body.Part;
 using Content.Shared.DoAfter;
 using Content.Shared.Hands.Components;
 using Content.Shared.Hands.EntitySystems;
@@ -27,6 +29,7 @@ public sealed class FunSideGrabberSystem : EntitySystem
     {
         base.Initialize();
         SubscribeLocalEvent<FunSideGrabberComponent, ComponentStartup>(OnStartup);
+        SubscribeLocalEvent<BodyComponent, BodyPartAddedEvent>(OnBodyPartAdded);
         SubscribeLocalEvent<FunSideGrabberComponent, ComponentShutdown>(OnShutdown);
         SubscribeLocalEvent<FunSideGrabberComponent, FunSideGrabActionEvent>(OnGrab);
         SubscribeLocalEvent<FunSideGrabberComponent, FunSideGrabDoAfterEvent>(OnGrabAfter);
@@ -37,6 +40,18 @@ public sealed class FunSideGrabberSystem : EntitySystem
         var owner = Transform(uid).ParentUid;
         component.ActionOwner = owner is { } parent && HasComp<HandsComponent>(parent) ? parent : uid;
         _actions.AddAction(component.ActionOwner.Value, ref component.Action, "ActionFunSideGrabber");
+    }
+
+    // BodyPart onAdd effects are applied to the body entity. Re-check after the part is attached
+    // so the action is granted even if the effect component was added before the body finished initializing.
+    private void OnBodyPartAdded(EntityUid uid, BodyComponent component, ref BodyPartAddedEvent args)
+    {
+        if (!HasComp<FunSideGrabberComponent>(uid)
+            || !TryComp<FunSideGrabberComponent>(uid, out var grabber))
+            return;
+
+        grabber.ActionOwner = uid;
+        _actions.AddAction(uid, ref grabber.Action, "ActionFunSideGrabber");
     }
 
     private void OnShutdown(EntityUid uid, FunSideGrabberComponent component, ComponentShutdown args)
