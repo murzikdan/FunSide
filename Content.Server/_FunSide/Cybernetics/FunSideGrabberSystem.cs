@@ -127,7 +127,8 @@ public sealed class FunSideGrabberSystem : EntitySystem
         if (TryComp<PhysicsComponent>(target, out var physics) && physics.BodyType == BodyType.Static)
             return false;
 
-        return _interaction.InRangeAndAccessible(user, target, range: component.Range);
+        return _interaction.InRangeUnobstructed(user, target, range: component.Range)
+               && _interaction.InRangeAndAccessible(user, target, range: component.Range);
     }
 
     private bool TryGetFreeOppositeHand(EntityUid uid, FunSideGrabberComponent component, out Hand hand)
