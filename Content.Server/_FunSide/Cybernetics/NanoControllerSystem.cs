@@ -4,6 +4,7 @@ using Content.Shared._FunSide.Cybernetics;
 using Content.Shared.Damage;
 using Content.Shared.Destructible;
 using Content.Shared.Examine;
+using Robust.Server.GameObjects;
 
 namespace Content.Server._FunSide.Cybernetics;
 
