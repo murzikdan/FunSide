@@ -267,7 +267,9 @@ public abstract partial class SharedSurgerySystem : EntitySystem
                     && !organs.Any(organ => HasComp<OrganReattachedComponent>(organ.Id))))
                     args.Cancelled = true;
             }
-            else if (!ent.Comp.Inverse || !_container.TryGetContainer(args.Part, SharedBodySystem.GetOrganContainerId(ent.Comp.SlotId), out _))
+            else if (!ent.Comp.Inverse
+                     || !_container.TryGetContainer(args.Part, SharedBodySystem.GetOrganContainerId(ent.Comp.SlotId), out var slotContainer)
+                     || slotContainer.ContainedEntities.Count > 0)
                 args.Cancelled = true;
         }
     }
@@ -338,7 +340,18 @@ public abstract partial class SharedSurgerySystem : EntitySystem
         }
 
         if (ev.Cancelled)
+        {
+            // Installing the nano-controller requires an empty bone-marrow slot.
+            // Explain the missing prerequisite instead of silently hiding the surgery.
+            if (surgery.ToString() == "SurgeryInsertNanoController"
+                && _container.TryGetContainer(targetPart, SharedBodySystem.GetOrganContainerId("bone_marrow"), out var marrowContainer)
+                && marrowContainer.ContainedEntities.Count > 0)
+            {
+                _popup.PopupEntity(Loc.GetString("surgery-nanocontroller-remove-marrow-first"), user, user);
+            }
+
             return false;
+        }
 
         surgeryEnt = (surgeryEntId, surgeryComp);
         part = targetPart;
