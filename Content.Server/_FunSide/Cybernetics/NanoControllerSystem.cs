@@ -1,4 +1,5 @@
 using Content.Shared._FunSide.Cybernetics;
+using Content.Shared.Damage;
 using Content.Shared.Examine;
 
 namespace Content.Server._FunSide.Cybernetics;
@@ -12,6 +13,7 @@ public sealed class NanoControllerSystem : EntitySystem
     {
         base.Initialize();
         SubscribeLocalEvent<NanoControllerComponent, ExaminedEvent>(OnExamined);
+        SubscribeLocalEvent<NanoControllerComponent, DamageModifyEvent>(OnDamageModify);
     }
 
     private void OnExamined(EntityUid uid, NanoControllerComponent component, ExaminedEvent args)
@@ -20,6 +22,27 @@ public sealed class NanoControllerSystem : EntitySystem
             "nanocontroller-examine-reserve",
             ("current", MathF.Round(component.Nanomatter)),
             ("max", MathF.Round(component.MaxNanomatter))));
+    }
+
+    private void OnDamageModify(EntityUid uid, NanoControllerComponent component, DamageModifyEvent args)
+    {
+        // The colony spends a small amount of nanomatter to reinforce the body at the moment of impact.
+        if (component.Nanomatter < 1f)
+            return;
+
+        var changed = false;
+        foreach (var type in args.Damage.DamageDict.Keys.ToArray())
+        {
+            var value = args.Damage.DamageDict[type];
+            if (value <= 0)
+                continue;
+
+            args.Damage.DamageDict[type] = value * 0.9f;
+            changed = true;
+        }
+
+        if (changed)
+            component.Nanomatter = Math.Max(0f, component.Nanomatter - 1f);
     }
 
     public override void Update(float frameTime)
