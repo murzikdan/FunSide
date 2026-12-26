@@ -1,7 +1,6 @@
 using Content.Shared._FunSide.Cybernetics;
 using Content.Shared.ActionBlocker;
 using Content.Shared.Hands;
-using Content.Shared.Interaction.Events;
 using Content.Shared.Item;
 using Content.Shared.Movement.Components;
 using Content.Shared.Movement.Events;
@@ -22,7 +21,6 @@ public sealed class BoneMarrowSystem : EntitySystem
 
         SubscribeLocalEvent<BoneMarrowMissingComponent, UpdateCanMoveEvent>(OnUpdateCanMove);
         SubscribeLocalEvent<BoneMarrowMissingComponent, PickupAttemptEvent>(OnPickupAttempt);
-        SubscribeLocalEvent<BoneMarrowMissingComponent, InteractionAttemptEvent>(OnInteractionAttempt);
         SubscribeLocalEvent<BoneMarrowMissingComponent, UseAttemptEvent>(OnUseAttempt);
         SubscribeLocalEvent<BoneMarrowMissingComponent, DropAttemptEvent>(OnDropAttempt);
         SubscribeLocalEvent<BoneMarrowFunctionalComponent, ComponentStartup>(OnFunctionalStartup);
@@ -45,12 +43,6 @@ public sealed class BoneMarrowSystem : EntitySystem
     }
 
     private void OnPickupAttempt(EntityUid uid, BoneMarrowMissingComponent component, PickupAttemptEvent args)
-    {
-        if (!IsFunctional(uid))
-            args.Cancelled = true;
-    }
-
-    private void OnInteractionAttempt(EntityUid uid, BoneMarrowMissingComponent component, ref InteractionAttemptEvent args)
     {
         if (!IsFunctional(uid))
             args.Cancelled = true;
