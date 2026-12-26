@@ -39,3 +39,45 @@
     inverse: true
     reattaching: true
     slotId: bone_marrow
+
+# Удаление и повторная установка естественного костного мозга.
+
+- type: entity
+  id: SurgeryRemoveNaturalBoneMarrow
+  parent: SurgeryBase
+  name: Извлечение костного мозга
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Surgery
+    requirement: SurgeryOpenRibcage
+    steps:
+    - SurgeryStepSawBones
+    - SurgeryStepClampInternalBleeders
+    - SurgeryStepRemoveOrgan
+  - type: SurgeryPartCondition
+    part: Torso
+  - type: SurgeryOrganCondition
+    organ:
+    - type: BoneMarrowOrgan
+    slotId: bone_marrow
+
+- type: entity
+  id: SurgeryInsertNaturalBoneMarrow
+  parent: SurgeryBase
+  name: Установка костного мозга
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Surgery
+    requirement: SurgeryOpenRibcage
+    steps:
+    - SurgeryStepSawBones
+    - SurgeryStepInsertOrgan
+    - SurgeryStepSealOrganWound
+  - type: SurgeryPartCondition
+    part: Torso
+  - type: SurgeryOrganCondition
+    organ:
+    - type: BoneMarrowOrgan
+    inverse: true
+    reattaching: true
+    slotId: bone_marrow
