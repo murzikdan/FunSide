@@ -63,3 +63,22 @@ public sealed partial class NanoFabricatedComponent : Component
     public bool Recovered;
 }
 
+
+/// <summary>
+/// A visible swarm released when a nano-fabricated object breaks.
+/// </summary>
+[RegisterComponent]
+public sealed partial class NanoSwarmComponent : Component
+{
+    [DataField]
+    public EntityUid Owner;
+
+    [DataField]
+    public float NanomatterValue;
+
+    [DataField]
+    public float Lifetime = 8f;
+
+    [DataField]
+    public bool Returning;
+}
