@@ -87,7 +87,8 @@ public sealed class SandevistanSystem : EntitySystem
             if (component.Active && now >= component.ActiveUntil)
             {
                 component.Active = false;
-                _movement.RefreshMovementSpeedModifiers(uid);
+                var owner = component.ActionOwner is { } actionOwner && !Deleted(actionOwner) ? actionOwner : uid;
+                _movement.RefreshMovementSpeedModifiers(owner);
             }
 
             if (!component.Active && component.Load > 0
@@ -102,7 +103,8 @@ public sealed class SandevistanSystem : EntitySystem
             var damage = new DamageSpecifier();
             var amount = component.Load >= component.CriticalLoad ? 2f : 1f;
             damage.DamageDict["Heat"] = FixedPoint2.New(amount);
-            _damageable.TryChangeDamage(uid, damage, ignoreResistances: true);
+            var owner = component.ActionOwner is { } actionOwner && !Deleted(actionOwner) ? actionOwner : uid;
+            _damageable.TryChangeDamage(owner, damage, ignoreResistances: true);
 
             component.NextOverloadDamage = now + (component.Load >= component.CriticalLoad
                 ? TimeSpan.FromSeconds(2.5)
