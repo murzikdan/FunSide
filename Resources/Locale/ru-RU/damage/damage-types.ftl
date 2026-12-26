@@ -1,0 +1,14 @@
+damage-type-asphyxiation = Удушье
+damage-type-bloodloss = Кровопотеря
+damage-type-blunt = Ударный
+damage-type-cellular = Клеточный
+damage-type-caustic = Едкий
+damage-type-cold = Холод
+damage-type-heat = Термический
+damage-type-piercing = Колющий
+damage-type-poison = Яд
+damage-type-radiation = Радиация
+damage-type-shock = Электрический
+damage-type-slash = Рубящий
+damage-type-structural = Структурный
+damage-type-holy = Священный

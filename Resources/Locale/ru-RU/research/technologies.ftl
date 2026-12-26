@@ -1,0 +1,62 @@
+research-discipline-none = Нет
+research-discipline-industrial = Промышленность
+research-discipline-arsenal = Арсенал
+research-discipline-experimental = Экспериментальные
+research-discipline-civilian-services = Гражданские услуги
+
+research-technology-fulton = Фултоны
+research-technology-salvage-equipment = Снаряжение утилизаторов
+research-technology-advanced-powercells = Продвинутые батареи
+research-technology-mechanical-compression = Механическое сжатие
+research-technology-compact-power = Компактная энергетика
+research-technology-industrial-engineering = Промышленная инженерия
+research-technology-power-generation = Генерация энергии
+research-technology-atmospheric-tech = Атмосферные технологии
+research-technology-shuttlecraft = Шаттлостроение
+research-technology-ripley-aplu = Рипли APLU
+research-technology-advanced-atmospherics = Продвинутая атмосфера
+research-technology-advanced-tools = Продвинутые инструменты
+research-technology-mechanized-salvaging = Механизированная утилизация
+research-technology-super-powercells = Сверхмощные батареи
+research-technology-bluespace-storage = Блюспейс-хранилища
+research-technology-portable-fission = Портативный ядерный реактор
+research-technology-space-scanning = Сканирование космоса
+research-technology-excavation = Масштабные раскопки
+
+research-technology-basic-weapons = Базовое оружие
+research-technology-draconic-munitions = Драконьи боеприпасы
+research-technology-uranium-munitions = Урановые боеприпасы
+research-technology-explosive-technology = Взрывные технологии
+research-technology-practice-ammunition = Учебные боеприпасы
+research-technology-shrapnel-munitions = Шрапнельные боеприпасы
+research-technology-advanced-weapons = Продвинутое оружие
+research-technology-prototype-weapons = Прототипы оружия
+research-technology-advanced-tacsuits = Продвинутые тактические скафандры
+research-technology-prototype-tacsuits = Прототипы тактических скафандров
+research-technology-laser-sentry-turrets = Технология лазерных турелей
+
+research-technology-basic-robotics = Базовая робототехника
+research-technology-basic-anomalous-research = Базовые исследования аномалий
+research-technology-basic-xenoarcheology = Базовая ксеноархеология
+research-technology-alternative-research = Альтернативные исследования
+research-technology-magnets-tech = Локальный магнетизм
+research-technology-advanced-parts = Продвинутые детали
+research-technology-advanced-bluespace = Продвинутые блюспейс-исследования
+research-technology-anomaly-harnessing = Использование ядер аномалий
+research-technology-abnormal-artifact-manipulation = Переработка артефактов
+research-technology-gravity-manipulation = Управление гравитацией
+research-technology-quantum-leaping = Квантовые прыжки
+research-technology-advanced-anomaly-research = Продвинутые исследования аномалий
+research-technology-rped = Быстрая замена деталей
+research-technology-super-parts = Сверхдетали
+research-technology-deterrence = Технологии сдерживания
+research-technology-night-vision = Ночное видение
+research-technology-thermal-vision = Термальное видение
+
+research-technology-basic-cybernetics = Базовая кибернетика
+research-technology-basic-electronics = Базовая электроника
+research-technology-basic-life-improvements = Базовое улучшение жизни
+research-technology-honk-mech = Мех «ХОНК»
+research-technology-advanced-life-improvements = Продвинутое улучшение жизни
+
+research-technology-positronic-interfacing = Позитронные интерфейсы

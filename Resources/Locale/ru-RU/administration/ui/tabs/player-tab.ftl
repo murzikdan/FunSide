@@ -1,0 +1,12 @@
+﻿player-tab-username = Имя пользователя
+player-tab-character = Персонаж
+player-tab-job = Должность
+player-tab-antagonist = Антагонист
+player-tab-roletype = Тип роли
+player-tab-playtime = Время в игре
+player-tab-show-disconnected = Показывать отключившихся
+player-tab-overlay = Наложение
+player-tab-entry-tooltip = Время в игре отображается в формате дни:часы:минуты.
+player-tab-filter-line-edit-placeholder = Фильтр
+player-tab-is-antag-yes = ДА
+player-tab-is-antag-no = НЕТ

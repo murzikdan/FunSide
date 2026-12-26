@@ -1,0 +1,12 @@
+department-NCWL = Новая лига рабочих Кресцента
+department-NCSP = Коалиция свободных станций Тайпана
+department-DSM = Божественный мандат Сола
+department-SRM = Ополчение Святого Ромэна
+department-SHI = Тяжёлая промышленность «Синохара»
+department-CMM = Колониальные минитмены
+department-TAP = Тайпанско-атирийский пакт
+department-ATH = Центральная администрация Сола
+department-NCWL-W = Остатки ополчения НЛРК
+department-DSM-W = Исправительное подразделение БМС
+department-pf = Группы высадки на планеты
+department-Independents = Независимые

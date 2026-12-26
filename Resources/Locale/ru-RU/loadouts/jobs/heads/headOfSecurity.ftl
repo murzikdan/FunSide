@@ -1,0 +1,10 @@
+loadout-description-LoadoutCommandHOSNeckMantle = Чтобы все знали, кто здесь главный.
+loadout-description-LoadoutCommandHOSNeckCloak = Чтобы все уж точно знали, кто здесь главный.
+loadout-description-LoadoutCommandHOSJumpsuitParade = Нарядная форма для нарядного офицера. Интересно, на какое мероприятие он собрался?
+loadout-description-LoadoutCommandHOSJumpsuitFormal = Наряд выглядит весьма изысканно. Интересно, куда направляется его обладатель в таком стильном виде?
+loadout-description-LoadoutCommandHOSJumpskirtParade = Нарядная форма для нарядного офицера. Интересно, на какое мероприятие он собрался?
+loadout-description-LoadoutCommandHOSJumpskirtFormal = Наряд выглядит весьма изысканно. Интересно, куда направляется его обладатель в таком стильном виде?
+loadout-description-LoadoutCommandHOSOuterWinter = Тёплое пальто для космического холода.
+loadout-description-LoadoutCommandHOSOuterTrench = Тренч главы службы безопасности.
+loadout-description-LoadoutCommandHOSHatBeret = Берет главы службы безопасности.
+loadout-description-LoadoutCommandHOSHatHoshat = Фуражка главы службы безопасности. Очень даже ничего.

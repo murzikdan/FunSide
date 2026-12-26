@@ -1,0 +1,12 @@
+construction-category-all = Всё
+construction-category-furniture = Мебель
+construction-category-storage = Хранилища
+construction-category-tools = Инструменты
+construction-category-materials = Материалы
+construction-category-structures = Конструкции
+construction-category-machines = Машины
+construction-category-weapons = Оружие
+construction-category-tiles = Плитка
+construction-category-utilities = Утилиты
+construction-category-misc = Разное
+construction-category-clothing = Одежда

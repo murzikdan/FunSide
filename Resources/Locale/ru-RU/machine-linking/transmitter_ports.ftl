@@ -66,3 +66,12 @@ signal-port-description-power-discharging = Этот порт устанавли
 
 signal-port-name-material-silo = Хранилище материалов
 signal-port-description-material-silo = Блюспейс Хранилище для материалов станции
+
+signal-port-name-status-transmitter = Состояние
+signal-port-description-status-transmitter = Этот порт передаёт HIGH или LOW в зависимости от состояния передатчика.
+
+signal-port-name-dockstatus = Состояние стыковки
+signal-port-description-dockstatus = Этот порт передаёт HIGH при стыковке и LOW при расстыковке.
+
+signal-port-name-fillitems = Предметы заполняющего бота
+signal-port-description-fillitems = Предметы, подобранные заполняющим ботом.

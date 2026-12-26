@@ -1,0 +1,11 @@
+bark-cow-1 = Мууууу
+bark-cow-2 = Му
+bark-cow-3 = Ф-ф
+bark-cow-4 = Муууууууу
+bark-cow-5 = Муууу
+bark-cow-6 = Пол — это еда
+bark-cow-7 = Я голодна
+bark-cow-8 = Как долго я здесь нахожусь?
+bark-cow-9 = Мууу, муууууу
+bark-cow-10 = Ф-ф... Муууууу
+bark-cow-count = 10

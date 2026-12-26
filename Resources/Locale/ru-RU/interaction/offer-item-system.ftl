@@ -1,0 +1,9 @@
+offer-item-empty-hand = Вам нечего предложить — ваши руки пусты!
+offer-item-full-hand = Ваша рука занята, вы не можете принять предмет.
+offer-item-try-give = Вы предлагаете {$target} предмет {THE($item)}
+offer-item-try-give-target = {$user} предлагает вам предмет {THE($item)}
+offer-item-give = Вы передали {$target} предмет {THE($item)}
+offer-item-give-other = {$user} передал {$target} предмет {THE($item)}
+offer-item-give-target = {$user} передал вам предмет {THE($item)}
+offer-item-no-give = Вы перестаёте предлагать {$target} предмет {THE($item)}
+offer-item-no-give-target = {$user} больше не предлагает вам предмет {THE($item)}

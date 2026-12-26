@@ -1,0 +1,9 @@
+﻿advertisement-donut-1 = В каждом из нас живёт маленький полицейский!
+advertisement-donut-2 = Надеемся, вы проголодались!
+advertisement-donut-3 = Продано более миллиона пончиков!
+advertisement-donut-4 = Мы гордимся неизменным качеством нашей продукции!
+advertisement-donut-5 = Сладко, сахарно и вкусно!
+thankyou-donut-1 = Наслаждайтесь пончиком!
+thankyou-donut-2 = Ещё один пончик продан!
+thankyou-donut-3 = Хорошего дня, офицер!
+thankyou-donut-4 = Надеюсь, у вас появится зависимость!

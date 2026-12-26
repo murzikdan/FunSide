@@ -48,7 +48,7 @@
                                                FontColorOverride="{x:Static maths:Color.DarkGray}"
                                                StyleClasses="LabelBig" HorizontalExpand="True" />
                                         <Button Name="ManifestButton" Access="Public"
-                                                Text="Manifest"
+                                                Text="{Loc 'ui-lobby-manifest-button'}"
                                                 StyleClasses="CrescentButton" MinWidth="137" />
                                         <Button Name="ReadyButton" Access="Public" ToggleMode="True"
                                                 Text="{Loc 'ui-lobby-ready-up-button'}"
@@ -258,13 +258,13 @@
                                 </PanelContainer.PanelOverride>
 
                                 <BoxContainer Orientation="Horizontal">
-                                    <Label Text="LOCAL LOG"
+                                    <Label Text="{Loc 'ui-lobby-local-log'}"
                                         FontColorOverride="#B09155"
                                         StyleClasses="LabelHeading" />
 
                                     <Control HorizontalExpand="True" />
 
-                                    <Label Text="SYSTEM: TAYPAN"
+                                    <Label Text="{Loc 'ui-lobby-system-name'}"
                                         FontColorOverride="#6F5B37" />
                                 </BoxContainer>
                             </PanelContainer>
@@ -301,12 +301,12 @@
                                 </PanelContainer.PanelOverride>
 
                                 <BoxContainer Orientation="Horizontal">
-                                    <Label Text="STATUS: CONNECTED"
+                                    <Label Text="{Loc 'ui-lobby-connection-status'}"
                                         FontColorOverride="#B09155" />
 
                                     <Control HorizontalExpand="True" />
 
-                                    <Label Text="CHANNEL: OOC"
+                                    <Label Text="{Loc 'ui-lobby-chat-channel'}"
                                         FontColorOverride="#6F5B37" />
                                 </BoxContainer>
                             </PanelContainer>
