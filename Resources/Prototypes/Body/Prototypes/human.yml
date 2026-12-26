@@ -58,6 +58,7 @@
   name: костный мозг
   description: Орган, необходимый для нормальной работы нервно-мышечной системы и кроветворения.
   components:
+  - type: BoneMarrowOrgan
   - type: Organ
     slotId: bone_marrow
     onAdd:
