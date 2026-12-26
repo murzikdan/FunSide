@@ -105,7 +105,7 @@ public sealed class FunSideGrabberSystem : EntitySystem
 
         if (!TryGetFreeOppositeHand(owner, component, out var hand))
         {
-            _popup.PopupEntity(Loc.GetString("grabber-no-free-hand"), uid, uid);
+            _popup.PopupEntity(Loc.GetString("grabber-no-free-hand"), owner, owner);
             return;
         }
 
