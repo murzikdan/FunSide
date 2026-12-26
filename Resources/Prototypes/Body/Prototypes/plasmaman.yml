@@ -26,6 +26,7 @@
         liver: OrganPlasmamanLiver
         kidneys: OrganPlasmamanKidneys
         dermis: OrganCrescentDummy # Why do you need to do this to add an empty organ slot.
+        bone_marrow: OrganCrescentDummy
     right arm:
       part: RightArmPlasmaman
       connections:
