@@ -68,10 +68,9 @@
     range: 7
     checkCanAccess: false
     deselectOnMiss: true
-    event: !type:FunSideGrabActionEvent
-  - type: InstantAction
     useDelay: 1.5
     itemIconStyle: NoItem
     icon:
       sprite: _Crescent/Objects/Misc/cybernetics.rsi
       state: lobotomychip
+    event: !type:FunSideGrabActionEvent
