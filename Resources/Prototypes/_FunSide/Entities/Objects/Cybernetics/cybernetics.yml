@@ -13,3 +13,63 @@
     slotId: head_implant
     onAdd:
     - type: Sandevistan
+
+- type: entity
+  id: FunSideCyberneticNanoController
+  parent: HullrotCyberneticBase
+  name: экспериментальный наноконтроллер «Улей»
+  description: Биокибернетический модуль, заменяющий костный мозг. Управляет наноботами, ускоряющими восстановление тканей и собирающими простые предметы из запасённой наноматерии.
+  components:
+  - type: Sprite
+    sprite: _Crescent/Objects/Misc/cybernetics.rsi
+    layers:
+    - state: lobotomychip
+  - type: Organ
+    slotId: bone_marrow
+    onAdd:
+    - type: PassiveDamage
+      allowedStates:
+      - Alive
+      - Critical
+      interval: 1
+      damage:
+        groups:
+          Brute: -0.2
+          Burn: -0.2
+          Airloss: -0.2
+          Toxin: -0.2
+          Genetic: -0.2
+    - type: FabricateActions
+      actions:
+      - ActionNanoStool
+      - ActionNanoHammer
+      - ActionNanoScrewdriver
+      - ActionNanoCrowbar
+
+- type: entity
+  id: FunSideNanoHammer
+  parent: Sledgehammer
+  name: наномолот
+  description: Небольшой молот, собранный из уплотнённых наноботов. Лёгкий, но достаточно тяжёлый для удара.
+  components:
+  - type: MeleeWeapon
+    attackRate: 1.4
+    range: 1.5
+    damage:
+      types:
+        Blunt: 18
+        Structural: 8
+    bluntStaminaDamageFactor: 1.1
+    heavyDamageBaseModifier: 1
+    heavyStaminaCost: 10
+    maxTargets: 1
+    angle: 90
+    soundHit:
+      collection: MetalThud
+  - type: IncreaseDamageOnWield
+    damage:
+      types:
+        Blunt: 22
+        Structural: 12
+  - type: Item
+    size: Normal
