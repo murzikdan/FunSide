@@ -29,7 +29,7 @@
     requirement: SurgeryOpenRibcage
     steps:
     - SurgeryStepSawBones
-    - SurgeryStepInsertOrgan
+    - SurgeryStepInsertCybernetic
     - SurgeryStepSealOrganWound
   - type: SurgeryPartCondition
     part: Torso
