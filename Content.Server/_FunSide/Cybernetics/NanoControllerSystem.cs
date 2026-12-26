@@ -20,6 +20,7 @@ public sealed class NanoControllerSystem : EntitySystem
         base.Initialize();
         SubscribeLocalEvent<NanoControllerComponent, ExaminedEvent>(OnExamined);
         SubscribeLocalEvent<NanoControllerComponent, DamageModifyEvent>(OnDamageModify);
+        SubscribeLocalEvent<NanoFabricatedComponent, ExaminedEvent>(OnFabricatedExamined);
         SubscribeLocalEvent<NanoFabricatedComponent, BreakageEventArgs>(OnFabricatedBreakage);
         SubscribeLocalEvent<NanoFabricatedComponent, DestructionEventArgs>(OnFabricatedDestruction);
     }
@@ -50,6 +51,14 @@ public sealed class NanoControllerSystem : EntitySystem
 
         if (changed)
             component.Nanomatter = Math.Max(0f, component.Nanomatter - 1f);
+    }
+
+    private void OnFabricatedExamined(EntityUid uid, NanoFabricatedComponent component, ExaminedEvent args)
+    {
+        args.PushMarkup(Loc.GetString(
+            component.Returning
+                ? "nanocontroller-fabricated-returning"
+                : "nanocontroller-fabricated-examine"));
     }
 
     private void OnFabricatedBreakage(EntityUid uid, NanoFabricatedComponent component, BreakageEventArgs args)
