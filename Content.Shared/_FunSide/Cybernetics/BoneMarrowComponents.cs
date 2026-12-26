@@ -58,5 +58,8 @@ public sealed partial class NanoFabricatedComponent : Component
 
     [DataField]
     public float ReturnTimer;
+
+    [DataField]
+    public bool Recovered;
 }
 
