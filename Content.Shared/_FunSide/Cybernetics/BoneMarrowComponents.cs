@@ -15,3 +15,11 @@ public sealed partial class BoneMarrowFunctionalComponent : Component
 public sealed partial class BoneMarrowMissingComponent : Component
 {
 }
+
+/// <summary>
+/// Identifies the natural bone marrow organ for its dedicated surgery.
+/// </summary>
+[RegisterComponent]
+public sealed partial class BoneMarrowOrganComponent : Component
+{
+}
