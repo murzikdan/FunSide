@@ -4,6 +4,8 @@ using Content.Shared._FunSide.Cybernetics;
 using Content.Shared.Damage;
 using Content.Shared.Destructible;
 using Content.Shared.Examine;
+using Content.Shared.Mobs;
+using Content.Shared.Mobs.Components;
 using Robust.Server.GameObjects;
 
 namespace Content.Server._FunSide.Cybernetics;
@@ -109,7 +111,9 @@ public sealed class NanoControllerSystem : EntitySystem
         while (swarms.MoveNext(out var swarm, out var colony))
         {
             if (!EntityExists(colony.Owner) ||
-                !TryComp<NanoControllerComponent>(colony.Owner, out var controller))
+                !TryComp<NanoControllerComponent>(colony.Owner, out var controller) ||
+                (TryComp<MobStateComponent>(colony.Owner, out var mobState) &&
+                 mobState.CurrentState == MobState.Dead))
             {
                 QueueDel(swarm);
                 continue;
