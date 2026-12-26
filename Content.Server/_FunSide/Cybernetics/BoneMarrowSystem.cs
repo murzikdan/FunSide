@@ -1,6 +1,7 @@
 using Content.Shared._FunSide.Cybernetics;
 using Content.Shared.ActionBlocker;
 using Content.Shared.Hands;
+using Content.Shared.Interaction.Events;
 using Content.Shared.Item;
 using Content.Shared.Movement.Components;
 using Content.Shared.Movement.Events;
