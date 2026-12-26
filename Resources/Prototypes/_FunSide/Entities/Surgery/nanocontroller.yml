@@ -1,0 +1,40 @@
+# Установка и извлечение наноконтроллера вместо костного мозга.
+
+- type: entity
+  id: SurgeryRemoveNanoController
+  parent: SurgeryBase
+  name: Извлечение наноконтроллера
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Surgery
+    requirement: SurgeryOpenRibcage
+    steps:
+    - SurgeryStepSawBones
+    - SurgeryStepClampInternalBleeders
+    - SurgeryStepRemoveOrgan
+    - SurgeryStepSealOrganWound
+  - type: SurgeryPartCondition
+    part: Torso
+  - type: SurgeryOrganCondition
+    organ:
+    - slotId: bone_marrow
+
+- type: entity
+  id: SurgeryInsertNanoController
+  parent: SurgeryBase
+  name: Установка наноконтроллера
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Surgery
+    requirement: SurgeryOpenRibcage
+    steps:
+    - SurgeryStepSawBones
+    - SurgeryStepInsertOrgan
+    - SurgeryStepSealOrganWound
+  - type: SurgeryPartCondition
+    part: Torso
+  - type: SurgeryOrganCondition
+    organ:
+    - inverse: true
+      reattaching: true
+      slotId: bone_marrow
