@@ -22,7 +22,7 @@
 - type: entity
   id: SurgeryInsertNanoController
   parent: SurgeryBase
-  name: Установка наноконтроллера
+  name: Установка наноконтроллера (после извлечения костного мозга)
   categories: [ HideSpawnMenu ]
   components:
   - type: Surgery
