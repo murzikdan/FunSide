@@ -16,7 +16,8 @@
     part: Torso
   - type: SurgeryOrganCondition
     organ:
-    - slotId: bone_marrow
+    - type: Cybernetics
+    slotId: bone_marrow
 
 - type: entity
   id: SurgeryInsertNanoController
@@ -34,6 +35,7 @@
     part: Torso
   - type: SurgeryOrganCondition
     organ:
-    - inverse: true
-      reattaching: true
-      slotId: bone_marrow
+    - type: Cybernetics
+    inverse: true
+    reattaching: true
+    slotId: bone_marrow
