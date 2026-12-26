@@ -1,0 +1,9 @@
+bark-chicken-1 = Кудах
+bark-chicken-2 = Куд-кудах
+bark-chicken-3 = Кудах-кудах-кудах
+bark-chicken-4 = Еда
+bark-chicken-5 = Где трава?
+bark-chicken-6 = Хочу есть
+bark-chicken-7 = Яйцо
+bark-chicken-8 = Куд-кудах
+bark-chicken-count = 8

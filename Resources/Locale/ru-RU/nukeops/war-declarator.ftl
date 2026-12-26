@@ -1,0 +1,15 @@
+war-declarator-not-working = Устройство пищит, но ничего не происходит...
+war-declarator-ui-header = Объявление войны
+war-declarator-ui-war-button = ОБЪЯВИТЬ ВОЙНУ!
+war-declarator-ui-try-war-button = Попытаться объявить войну
+war-declarator-conditions-small-crew = Слишком мало ядерных оперативников, чтобы объявить войну!
+war-declarator-conditions-left-outpost = Шаттл покинул аванпост Синдиката
+war-declarator-conditions-time-out = Время для объявления войны истекло
+war-declarator-conditions-ready = Шаттл может покинуть аванпост!
+war-declarator-conditions-unknown = Неизвестно
+war-declarator-boost-possible = Объявление войны доступно
+war-declarator-boost-impossible = Объявить войну невозможно
+war-declarator-boost-declared = Война объявлена! Шаттл может быть отключён в течение...
+war-declarator-boost-timer = Осталось времени: {$time} мин.
+war-declarator-default-message = Группировка радикалов Синдиката объявила о намерении полностью уничтожить станцию с помощью ядерного устройства и бросает экипажу вызов попытаться её остановить.
+war-declarator-message-placeholder = Напишите здесь собственное объявление войны...

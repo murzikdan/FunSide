@@ -1,0 +1,10 @@
+marking-HumanHairShortBedhead = Короткая растрёпанная причёска
+marking-HumanHairBobClassic = Классическое каре
+marking-HumanHairMessyClassic = Классическая небрежная причёска
+marking-HumanHairClassicGentle = Мягкая классическая причёска
+marking-HumanHairClassicNoFade = Классическая стрижка без фейда
+marking-HumanHairClassicLowFade = Классическая стрижка с низким фейдом
+marking-HumanHairClassicMedFade = Классическая стрижка со средним фейдом
+marking-HumanHairClassicOmbre = Классическая причёска с омбре
+marking-HumanHairClassicCrewcut = Классическая стрижка ёжиком
+marking-HumanHairClassicLong = Длинные классические волосы 1

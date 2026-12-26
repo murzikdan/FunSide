@@ -1,0 +1,10 @@
+marking-HumanFacialHairChin2 = Борода (ремешок 2)
+marking-HumanFacialHairSuperLong = Борода (очень длинная)
+marking-HumanFacialHairShort = Борода (короткая)
+marking-HumanFacialHairThick = Борода (густая)
+marking-HumanFacialHairViking = Борода (викинг)
+marking-HumanFacialHairBristle = Щетина
+marking-HumanFacialHairMoustacheWithStubble = Усы (со щетиной)
+marking-HumanFacialHairThickBristle = Густая щетина
+marking-HumanFacialHairHandlebar = Усы (руль 1)
+marking-HumanFacialHairHandlebar2 = Усы (руль 2)

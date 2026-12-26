@@ -94,6 +94,9 @@
     sprite: Objects/Misc/bureaucracy.rsi
     layers:
     - state: scrap
+    - state: paper_words
+      map: ["enum.PaperVisualLayers.Writing"]
+      visible: false
 
 - type: entity
   name: office paper

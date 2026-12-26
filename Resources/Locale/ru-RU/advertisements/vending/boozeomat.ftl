@@ -1,0 +1,23 @@
+﻿advertisement-boozeomat-1 = Надеюсь, никто не попросит у меня чашечку чёртова чая...
+advertisement-boozeomat-2 = Алкоголь — друг человечества. Разве вы бросите друга?
+advertisement-boozeomat-3 = Мы очень рады вас обслужить!
+advertisement-boozeomat-4 = На этой станции никто не хочет пить?
+advertisement-boozeomat-5 = Выпейте!
+advertisement-boozeomat-6 = Алкоголь полезен для вас!
+advertisement-boozeomat-7 = Алкоголь — лучший друг человечества.
+advertisement-boozeomat-8 = Не желаете холодного пива?
+advertisement-boozeomat-9 = Нет лекарства лучше выпивки!
+advertisement-boozeomat-10 = Сделайте глоток!
+advertisement-boozeomat-11 = Выпейте!
+advertisement-boozeomat-12 = Возьмите пива!
+advertisement-boozeomat-13 = Пиво полезно для вас!
+advertisement-boozeomat-14 = Только лучший алкоголь!
+advertisement-boozeomat-15 = Лучший алкоголь с 2053 года!
+advertisement-boozeomat-16 = Вино, отмеченное наградами!
+advertisement-boozeomat-17 = Максимум алкоголя!
+advertisement-boozeomat-18 = Мужчины любят пиво.
+advertisement-boozeomat-19 = Выпьем за прогресс!
+thankyou-boozeomat-1 = Пожалуйста, пейте ответственно!
+thankyou-boozeomat-2 = Пожалуйста, пейте безответственно!
+thankyou-boozeomat-3 = Наслаждайтесь напитком!
+

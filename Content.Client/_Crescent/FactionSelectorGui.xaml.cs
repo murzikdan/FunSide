@@ -136,7 +136,7 @@ namespace Content.Client._Crescent
             var separator = new PanelContainer();
             separator.ModulateSelfOverride = Color.Black;
             separator.SetHeight = 10f;
-            confirmButton.Text = "Confirm";
+            confirmButton.Text = Loc.GetString("generic-confirm");
             confirmButton.SetHeight = 50f;
             confirmButton.ModulateSelfOverride = Color.Red;
             confirmButton.OnPressed += _ =>

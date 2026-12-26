@@ -1,0 +1,20 @@
+lathe-category-ammo = Боеприпасы
+lathe-category-circuitry = Электроника
+lathe-category-books = Книги
+lathe-category-lights = Освещение
+lathe-category-parts = Детали
+lathe-category-robotics = Робототехника
+lathe-category-tacsuits = Тактические костюмы
+lathe-category-tools = Инструменты
+lathe-category-weapons = Оружие
+lathe-category-food = Еда
+lathe-category-chemicals = Химикаты
+lathe-category-materials = Материалы
+
+lathe-category-magazines = Магазины
+lathe-category-autocannon = Боеприпасы автопушки
+lathe-category-artillery = Артиллерийские боеприпасы
+lathe-category-missile = Ракеты
+lathe-category-armorplates = Бронеплиты
+lathe-category-hardsuits = Скафандры
+lathe-category-lpcs= LPC

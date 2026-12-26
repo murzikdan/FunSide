@@ -1,0 +1,5 @@
+loadout-name-LoadoutBackpack = серый рюкзак (можно перекрасить)
+loadout-name-LoadoutBackpackDuffel = серая спортивная сумка (можно перекрасить)
+loadout-name-LoadoutBackpackSatchel = серая сумка через плечо (можно перекрасить)
+loadout-name-LoadoutBackpackSatchelPurse = дамская сумочка (можно перекрасить)
+loadout-name-LoadoutBackpackSatchelPurseFlipped = дамская сумочка, перевёрнутая (можно перекрасить)

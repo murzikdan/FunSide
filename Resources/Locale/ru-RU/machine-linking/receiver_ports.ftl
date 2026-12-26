@@ -81,3 +81,9 @@ signal-port-description-logic-input = Вход в край детектора, �
 
 signal-port-name-material-silo-utilizer = Потребитель хранилища
 signal-port-description-material-silo-utilizer = Потребитель для хранилища материалов станции
+
+signal-port-name-set-particle-sigma = Установить тип частицы: сигма
+signal-port-description-set-particle-sigma = Устанавливает тип частицы, испускаемой этим устройством, на сигма.
+
+signal-port-name-fill-any-item = Цель заполняющего бота
+signal-port-description-fill-any-item = Целевой порт для помещения предметов заполняющим ботом.

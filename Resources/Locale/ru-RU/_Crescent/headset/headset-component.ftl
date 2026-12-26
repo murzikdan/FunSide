@@ -1,0 +1,13 @@
+chat-radio-ncwl = НРЛТ
+chat-radio-empire = Имперское командование
+chat-radio-hunter = Огневая группа шестого карательного отряда
+chat-radio-shi = «Синохара»
+chat-radio-empireciv = Имперская широкополосная связь
+chat-radio-syndiesaws = Профсоюз рабочих SAW
+chat-radio-syndiegorlex = Консалтинговая служба безопасности «Горлекс»
+chat-radio-syndieipm = «Интердайн Фармасьютикалс»
+chat-radio-syndiecyberdawn = «Сайбердоун Текнолоджис»
+chat-radio-pact = Атирийский пакт
+chat-radio-authoritat = 43-я боевая группа
+chat-radio-clarizian = Кларизианский экспедиционный корпус
+chat-radio-american = Новый американский протекторат

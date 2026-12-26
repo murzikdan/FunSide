@@ -1,0 +1,21 @@
+goodfeeling-artifact-1 = Вам хорошо.
+goodfeeling-artifact-2 = Кажется, всё идёт как надо.
+goodfeeling-artifact-3 = У вас хорошее предчувствие.
+goodfeeling-artifact-4 = Инстинкты подсказывают, что всё станет лучше.
+goodfeeling-artifact-5 = В воздухе витает приятное ощущение.
+goodfeeling-artifact-6 = Что-то приятно... пахнет.
+goodfeeling-artifact-7 = Кончики пальцев покалывает.
+goodfeeling-artifact-8 = У вас хорошее предчувствие.
+goodfeeling-artifact-9 = Вы чувствуете себя счастливым.
+goodfeeling-artifact-10 = Вы сдерживаете желание улыбнуться.
+goodfeeling-artifact-11 = Кожа головы покалывает.
+goodfeeling-artifact-12 = Все цвета кажутся немного ярче.
+goodfeeling-artifact-13 = Всё будто стало немного легче.
+goodfeeling-artifact-14 = Мировые заботы словно исчезают.
+
+goodfeeling-artifact-drastic-1 = Вам хочется обнять каждого встречного!
+goodfeeling-artifact-drastic-2 = Всё так замечательно!
+goodfeeling-artifact-drastic-3 = Вы чувствуете эйфорию.
+goodfeeling-artifact-drastic-4 = Вы чувствуете лёгкое головокружение от счастья.
+goodfeeling-artifact-drastic-5 = Вы так счастливы, что вам хочется танцевать и петь.
+goodfeeling-artifact-drastic-6 = Вам кажется, что весь мир хочет вам помочь.

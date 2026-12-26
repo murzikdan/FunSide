@@ -1,0 +1,25 @@
+## Интерфейс
+bank-atm-menu-title = Государственный банк НЛТП
+bank-atm-menu-balance-label = Баланс счёта:{" "}
+bank-atm-menu-no-bank = Банковский счёт отсутствует!
+bank-atm-menu-withdraw-button = Снять
+bank-atm-menu-deposit-label = Сумма пополнения:{" "}
+bank-atm-menu-no-deposit = Пусто
+bank-atm-menu-deposit-button = Внести
+bank-insufficient-funds = Недостаточно средств
+bank-atm-menu-transaction-denied = Операция отклонена
+bank-atm-menu-deposit-successful = Пополнение принято
+bank-atm-menu-withdraw-successful = Перевод одобрен
+bank-atm-menu-wrong-cash = Неверный тип валюты
+station-bank-atm-menu-title = Администрирование
+bank-atm-menu-amount-label = Сумма:{" "}
+bank-atm-reason-label = Назначение:{" "}
+bank-atm-description-label = Описание:{" "}
+station-bank-payroll = Выплата зарплаты
+station-bank-workorder = Заказ на работу
+station-bank-supplies = Снабжение станции
+station-bank-bounty = Награда
+station-bank-other = Другое
+station-bank-required = {"("}Обязательно{")"}
+station-bank-requires-reason = Казначейству нужны сведения об операции
+station-bank-unauthorized = Нет разрешения!

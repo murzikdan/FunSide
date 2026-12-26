@@ -1,0 +1,12 @@
+bark-penguin-1 = Карр-карр
+bark-penguin-2 = Рыба!
+bark-penguin-3 = Холодно?
+bark-penguin-4 = Топ-топ-топ
+bark-penguin-5 = Дай рыбки
+bark-penguin-6 = Карр!
+bark-penguin-7 = Скучаю по воде
+bark-penguin-8 = Где рыба?
+bark-penguin-9 = Не умею летать
+bark-penguin-10 = Карр-карр-карр
+bark-penguin-11 = Карр-карр-карр-карр-карр-карр-карр
+bark-penguin-count = 11

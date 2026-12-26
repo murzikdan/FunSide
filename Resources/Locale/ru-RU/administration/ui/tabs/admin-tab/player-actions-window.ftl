@@ -1,0 +1,10 @@
+admin-player-actions-window-title = Панель действий с игроком
+admin-player-actions-window-ban = Панель блокировок
+admin-player-actions-window-admin-ghost = Призрак администратора
+admin-player-actions-window-teleport = Телепортироваться
+admin-player-actions-window-permissions = Панель разрешений
+admin-player-actions-window-announce = Объявить
+admin-player-actions-window-shuttle = (Отозвать) вызвать шаттл
+admin-player-actions-window-admin-logs = Журналы администратора
+admin-player-actions-window-admin-notes = Заметки администратора
+admin-player-actions-window-admin-fax = Факс администратора

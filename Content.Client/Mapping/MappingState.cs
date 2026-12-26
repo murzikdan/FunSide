@@ -465,6 +465,11 @@ public sealed class MappingState : GameplayStateBase
                 var entity = prototype as EntityPrototype;
                 var name = entity?.Name ?? prototype.ID;
 
+                // Entity prototype names are not localized automatically in the mapping editor.
+                // Prefer the standard entity localization key when it exists.
+                if (_locale.TryGetString($"ent-{prototype.ID}", out var localizedName))
+                    name = localizedName;
+
                 if (!string.IsNullOrWhiteSpace(entity?.EditorSuffix))
                     name = $"{name} [{entity.EditorSuffix}]";
 

@@ -1,0 +1,15 @@
+metabolizer-type-animal = Животное
+metabolizer-type-bloodsucker = Кровопийца
+metabolizer-type-dragon = Дракон
+metabolizer-type-human = Человек
+metabolizer-type-slime = Слизень
+metabolizer-type-vox = Вокс
+metabolizer-type-rat = Крыса
+metabolizer-type-plant = Растение
+metabolizer-type-dwarf = Дворф
+metabolizer-type-moth = Мотылёк
+metabolizer-type-arachnid = Арахнид
+metabolizer-type-vampiric = Вампир
+metabolizer-type-liquorlifeline = Алкогольная подпитка
+metabolizer-type-voidborn = Пустотник
+metabolizer-type-plasmaman = Плазмамен

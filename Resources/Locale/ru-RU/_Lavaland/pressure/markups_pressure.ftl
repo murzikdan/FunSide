@@ -1,0 +1,4 @@
+lavaland-examine-pressure-in-range-buff = Это снаряжение достигает максимальной эффективности при давлении от [color=yellow]{$min} до {$max} кПа[/color], нанося в [color=yellow]{$modifier} раза[/color] больше урона!
+lavaland-examine-pressure-in-range-debuff = Это снаряжение ослабевает при давлении от [color=yellow]{$min} до {$max} кПа[/color], нанося в [color=yellow]{$modifier} раза[/color] меньше урона!
+lavaland-examine-pressure-out-range-buff = Это снаряжение работает лучше при давлении вне диапазона [color=yellow]{$min}–{$max} кПа[/color], нанося в [color=yellow]{$modifier} раза[/color] больше урона!
+lavaland-examine-pressure-out-range-debuff = Это снаряжение ослабевает при давлении вне диапазона [color=yellow]{$min}–{$max} кПа[/color], нанося в [color=yellow]{$modifier} раза[/color] меньше урона!

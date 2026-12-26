@@ -1,0 +1,24 @@
+# Опоссум <3
+bark-possum-1 = Ш-ш-ш
+bark-possum-2 = Ш-ш-ш-ш
+bark-possum-3 = Еда
+bark-possum-4 = Голоден
+bark-possum-5 = Ещё еды
+bark-possum-6 = Ш-ш-ш
+bark-possum-7 = Притвориться мёртвым
+bark-possum-8 = Страшно
+bark-possum-9 = Спрятаться
+bark-possum-10 = Хочу темноты
+bark-possum-11 = Дом-дерево
+bark-possum-12 = Ш-ш-ш-ш-ш
+bark-possum-13 = Еду сейчас
+bark-possum-14 = Хочу спать
+bark-possum-15 = Ш-ш-ш-ш
+bark-possum-16 = Ночь — это хорошо
+bark-possum-17 = Фрукты, пожалуйста
+bark-possum-18 = Не надо света
+bark-possum-19 = Ш-ш-ш-ш-ш-ш
+bark-possum-20 = В темноте безопасно
+bark-possum-21 = Нужно спрятаться
+bark-possum-22 = Ш-ш-ш... Не подходи
+bark-possum-count = 22

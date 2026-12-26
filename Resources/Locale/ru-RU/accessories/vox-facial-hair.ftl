@@ -1,0 +1,5 @@
+marking-VoxFacialHairBeard = Борода вокса (перья)
+marking-VoxFacialHairColonel = Усы вокса (полковник)
+marking-VoxFacialHairFu = Усы вокса (перья Фу)
+marking-VoxFacialHairNeck = Борода вокса (перья на шее)
+marking-VoxFacialHairMane = Борода вокса (грива)

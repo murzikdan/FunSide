@@ -1,0 +1,16 @@
+bark-raccoon-1 = Хрум-хрум
+bark-raccoon-2 = Роюсь в мусоре
+bark-raccoon-3 = Пора перекусить
+bark-raccoon-4 = Где еда?
+bark-raccoon-5 = Хочу блестяшку
+bark-raccoon-6 = О-о-о... сколько мусора!
+bark-raccoon-7 = Писк!
+bark-raccoon-8 = Надо поесть
+bark-raccoon-9 = Сейчас проголодаюсь
+bark-raccoon-10 = О, блестяшка
+bark-raccoon-11 = Надо ещё исследовать окрестности
+bark-raccoon-12 = Нужно найти еду
+bark-raccoon-13 = Вкуснятина
+bark-raccoon-14 = Мне любопытно
+bark-raccoon-15 = Один человек назвал меня опоссумом... Я не опоссум
+bark-raccoon-count = 15
