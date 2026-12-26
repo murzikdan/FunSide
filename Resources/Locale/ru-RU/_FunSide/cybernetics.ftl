@@ -10,3 +10,5 @@ nanocontroller-examine-reserve = Запас наноматерии: { $current }
 
 nanocontroller-fabricated-examine = Внутри предмета удерживается колония наноботов.
 nanocontroller-fabricated-returning = Предмет повреждён: наноботы пытаются вернуться к владельцу. Колония рассеется через несколько секунд, если не достигнет его.
+
+surgery-nanocontroller-remove-marrow-first = Сначала извлеките естественный костный мозг из этого слота.
