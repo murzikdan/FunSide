@@ -7,6 +7,7 @@ using Content.Shared.Examine;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
 using Robust.Server.GameObjects;
+using Robust.Shared.Map;
 
 namespace Content.Server._FunSide.Cybernetics;
 
@@ -85,7 +86,7 @@ public sealed class NanoControllerSystem : EntitySystem
             return;
 
         colony.Returning = true;
-        var swarm = SpawnEntity("EffectNanoSwarm", _transform.GetMoverCoordinates(item));
+        var swarm = EntityManager.SpawnEntity("EffectNanoSwarm", _transform.GetMoverCoordinates(item));
         var swarmComponent = EnsureComp<NanoSwarmComponent>(swarm);
         swarmComponent.Owner = colony.Owner;
         swarmComponent.NanomatterValue = colony.NanomatterValue;
@@ -110,8 +111,9 @@ public sealed class NanoControllerSystem : EntitySystem
         var swarms = EntityQueryEnumerator<NanoSwarmComponent>();
         while (swarms.MoveNext(out var swarm, out var colony))
         {
-            if (!EntityExists(colony.Owner) ||
+            if (!EntityManager.EntityExists(colony.Owner) ||
                 !TryComp<NanoControllerComponent>(colony.Owner, out var controller) ||
+                controller == null ||
                 (TryComp<MobStateComponent>(colony.Owner, out var mobState) &&
                  mobState.CurrentState == MobState.Dead))
             {
