@@ -59,4 +59,6 @@ public sealed partial class SandevistanComponent : Component
 }
 
 /// <summary>Raised when the implant's owner activates the Sandevistan.</summary>
-public sealed partial class SandevistanActivateEvent : InstantActionEvent;
+public sealed partial class SandevistanActivateEvent : InstantActionEvent
+{
+}
