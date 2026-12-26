@@ -1,0 +1,15 @@
+- type: entity
+  id: FunSideCyberneticSandevistan
+  parent: HullrotCyberneticBase
+  name: экспериментальный нейроускоритель «Сандевистан»
+  description: Кибернетический модуль, ускоряющий нервные импульсы и движения владельца. Частое использование вызывает опасную нагрузку на организм.
+  components:
+  - type: CerebralImplant
+  - type: Sprite
+    sprite: _Crescent/Objects/Misc/cybernetics.rsi
+    layers:
+    - state: lobotomychip
+  - type: Organ
+    slotId: head_implant
+    onAdd:
+    - type: Sandevistan
