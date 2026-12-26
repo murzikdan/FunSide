@@ -56,7 +56,14 @@ public sealed partial class FabricateActionsSystem : EntitySystem
             return;
         }
 
-        SpawnNextToOrDrop(args.Fabrication, entity);
+        var spawned = SpawnNextToOrDrop(args.Fabrication, entity);
+        if (TryComp<NanoControllerComponent>(entity, out _))
+        {
+            var colony = EnsureComp<NanoFabricatedComponent>(spawned);
+            colony.Owner = entity;
+            colony.NanomatterValue = _nanoController.GetFabricationCost(args.Fabrication.Id);
+        }
+
         args.Handled = true;
     }
 }
