@@ -1,3 +1,6 @@
+using Robust.Shared.GameObjects;
+using Robust.Shared.Serialization;
+
 namespace Content.Shared._FunSide.Cybernetics;
 
 /// <summary>
