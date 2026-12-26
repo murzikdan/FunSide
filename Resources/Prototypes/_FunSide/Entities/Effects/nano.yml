@@ -3,8 +3,6 @@
   name: рой наноботов
   categories: [ HideSpawnMenu ]
   components:
-  - type: TimedDespawn
-    lifetime: 8
   - type: Sprite
     drawdepth: Effects
     noRot: true
