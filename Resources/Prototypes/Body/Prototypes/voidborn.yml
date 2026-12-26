@@ -26,7 +26,7 @@
         kidneys: OrganVoidbornKidneys
         lungs: OrganVoidbornCore
         dermis: OrganCrescentDummy # Why do you need to do this to add an empty organ slot.
-        bone_marrow: OrganCrescentDummy
+        bone_marrow: OrganHumanBoneMarrow
     right arm:
       part: RightArmVoidborn
       connections:
