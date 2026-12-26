@@ -40,25 +40,25 @@ public sealed class BoneMarrowSystem : EntitySystem
     private void OnUpdateCanMove(EntityUid uid, BoneMarrowMissingComponent component, UpdateCanMoveEvent args)
     {
         if (!IsFunctional(uid))
-            args.Cancelled = true;
+            args.Cancel();
     }
 
     private void OnPickupAttempt(EntityUid uid, BoneMarrowMissingComponent component, PickupAttemptEvent args)
     {
         if (!IsFunctional(uid))
-            args.Cancelled = true;
+            args.Cancel();
     }
 
     private void OnUseAttempt(EntityUid uid, BoneMarrowMissingComponent component, UseAttemptEvent args)
     {
         if (!IsFunctional(uid))
-            args.Cancelled = true;
+            args.Cancel();
     }
 
     private void OnDropAttempt(EntityUid uid, BoneMarrowMissingComponent component, DropAttemptEvent args)
     {
         if (!IsFunctional(uid))
-            args.Cancelled = true;
+            args.Cancel();
     }
 
     public override void Update(float frameTime)
