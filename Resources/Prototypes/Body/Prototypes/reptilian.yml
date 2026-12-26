@@ -20,6 +20,7 @@
         liver: OrganAnimalLiver
         kidneys: OrganHumanKidneys
         dermis: OrganCrescentDummy # Why do you need to do this to add an empty organ slot.
+        bone_marrow: OrganCrescentDummy
       connections:
       - right arm
       - left arm
