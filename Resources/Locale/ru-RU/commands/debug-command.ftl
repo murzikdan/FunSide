@@ -8,4 +8,4 @@ cmd-showsubfloorforever-desc = Делает сущности под полом �
 cmd-showsubfloorforever-help = Использование: {$command}
 
 cmd-notify-desc = Отправляет уведомление на стороне клиента.
-cmd-notify-help = Использование: {$command} <message>
+cmd-notify-help = Использование: {$command} <сообщение>
