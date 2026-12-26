@@ -1,1 +1,1 @@
-objective-condition-steal-research-title = Украдите исследовательские данные.
+objective-condition-steal-research-title = Украдите {$count} технологий.

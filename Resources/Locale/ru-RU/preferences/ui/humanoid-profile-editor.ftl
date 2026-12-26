@@ -55,54 +55,56 @@ humanoid-profile-editor-antag-preference-yes-button = Да
 humanoid-profile-editor-antag-preference-no-button = Нет
 
 humanoid-profile-editor-traits-tab = Черты
-humanoid-profile-editor-traits-header = You have {$points ->
-    [1] 1 point
-    *[other] {$points} points
-} and {$maxTraits ->
+humanoid-profile-editor-traits-header = У вас {$points ->
+    [1] 1 очко
+    *[other] {$points} очк.
+} и {$maxTraits ->
     [2147483648] {$traits ->
-        [1] {$traits} trait
-        *[other] {$traits} traits
+        [1] {$traits} черта
+        *[other] {$traits} черт
     }
-    *[other] {$traits}/{$maxTraits} traits
+    *[other] {$traits}/{$maxTraits} черт
 }
-humanoid-profile-editor-traits-show-unusable-button = Show Unusable Traits
+humanoid-profile-editor-traits-show-unusable-button = Показать недоступные черты
 humanoid-profile-editor-traits-show-unusable-button-tooltip =
-    When enabled, traits that your current character setup cannot use will be shown highlighted in red or orange if selected.
-    You will still not be able to use the invalid traits unless your character setup changes to fit the requirements.
-    This is most likely useful only if there's a bug hiding traits you actually can use or if you want to see other species' traits or something.
-humanoid-profile-editor-traits-remove-unusable-button = Remove {$count} Unusable Traits
+    Включённый режим подсвечивает красным или оранжевым черты, недоступные текущему персонажу.
+    Недоступные черты нельзя выбрать, пока настройки персонажа не соответствуют требованиям.
+    Этот режим полезен для поиска скрытых программной ошибкой доступных черт или просмотра черт других видов.
+humanoid-profile-editor-traits-remove-unusable-button = Убрать {$count} недоступных черт
 humanoid-profile-editor-traits-remove-unusable-button-tooltip =
-    If you click this button, all traits that your current character setup cannot use will be removed.
-    You will be asked for confirmation before the traits are removed.
-humanoid-profile-editor-traits-no-traits = No traits found
+    Нажатие уберёт все черты, недоступные текущему персонажу.
+    Перед удалением будет запрошено подтверждение.
+humanoid-profile-editor-traits-no-traits = Черты не найдены
 
 humanoid-profile-editor-job-priority-high-button = Высокий
 humanoid-profile-editor-job-priority-medium-button = Средний
 humanoid-profile-editor-job-priority-low-button = Низкий
 humanoid-profile-editor-job-priority-never-button = Никогда
 
-humanoid-profile-editor-naming-rules-warning = Warning: Offensive or LRP IC names and descriptions will lead to admin intervention on this server. Read our \[Rules\] for more.
+humanoid-profile-editor-naming-rules-warning = Внимание: оскорбительные или LRP-ролевые имена и описания могут привести к вмешательству администраторов на этом сервере. Подробнее — в \[Правилах\].
 
 humanoid-profile-editor-loadouts-tab = Комплекты
-humanoid-profile-editor-loadouts-points-label = You have {$points}/{$max} points
-humanoid-profile-editor-loadouts-show-unusable-button = Show Unusable Loadouts
+humanoid-profile-editor-loadouts-points-label = У вас {$points}/{$max} очков
+humanoid-profile-editor-loadouts-show-unusable-button = Показать недоступные комплекты
 humanoid-profile-editor-loadouts-show-unusable-button-tooltip =
-    When enabled, loadouts that your current character setup cannot use will be highlighted in red.
-    Loadouts that your character cannot wear (if clothing) will be highlighted in yellow.
-    You will still not be able to use the invalid loadouts unless your character setup changes to fit the requirements.
-    This may be useful if you like switching between multiple jobs and don't want to have to reselect your loadout every time you switch.
-humanoid-profile-editor-loadouts-remove-unusable-button = Remove {$count ->
-    [1] {$count} Unusable Loadout
-    *[other] {$count} Unusable Loadouts
+    Включённый режим подсвечивает красным комплекты, недоступные текущему персонажу.
+    Одежду, которую персонаж не может надеть, подсвечивает жёлтым.
+    Недоступные комплекты нельзя выбрать, пока настройки персонажа не соответствуют требованиям.
+    Этот режим полезен тем, кто переключается между профессиями и не хочет заново выбирать комплект после каждого переключения.
+humanoid-profile-editor-loadouts-remove-unusable-button = Убрать {$count ->
+    [1] {$count} недоступный комплект
+    *[other] {$count} недоступных комплектов
 }
 humanoid-profile-editor-loadouts-remove-unusable-button-tooltip =
-    If you click this button, all loadouts that your current character setup cannot use will be removed.
-    You will be asked for confirmation before the loadouts are removed.
-humanoid-profile-editor-loadouts-no-loadouts = No loadouts found.
+    Нажатие уберёт все комплекты, недоступные текущему персонажу.
+    Перед удалением будет запрошено подтверждение.
+humanoid-profile-editor-loadouts-no-loadouts = Комплекты не найдены.
 humanoid-profile-editor-loadouts-customize = Настроить
 humanoid-profile-editor-loadouts-customize-name = Название
 humanoid-profile-editor-loadouts-customize-description = Описание
 humanoid-profile-editor-loadouts-customize-color = Оттенок цвета
+humanoid-marking-modifier-enable = Включить
+humanoid-marking-modifier-prototype-id = ID прототипа:
 humanoid-profile-editor-loadouts-customize-save = Сохранить
 humanoid-profile-editor-loadouts-guidebook-button-tooltip = Нажмите, чтобы узнать больше
 humanoid-profile-editor-loadouts-heirloom = Heirloom

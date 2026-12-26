@@ -4,7 +4,7 @@ loadcharacter-command-mismatch = Обнаружено несоответстви
 loadcharacter-command-complete = Персонаж загружен.
 loadcharacter-command-fetching = Получение данных персонажа {$name}...
 loadcharacter-command-fetching-failed = Не удалось получить данные персонажа!
-loadcharacter-command-failed-fetching = Не удалось получить профиль???
+loadcharacter-command-failed-fetching = Не удалось получить профиль
 loadcharacter-command-hint-select = Выбрать персонажа
 
 spawncharacter-command-description = Создаёт выбранного или указанного персонажа

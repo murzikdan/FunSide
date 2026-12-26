@@ -18,6 +18,7 @@ chatsan-crescent-replacement-2 = buddies
 chatsan-crescent-word-3 = faggot
 chatsan-crescent-word-4 = faggots
 chatsan-crescent-word-5 = kike
+crew-screen-insert-employee-id = Insert Employee ID
 chatsanc-crescent-word-6 = kikes
 chatsan-crescent-word-7 = jew
 chatsan-crescent-word-8 = jews

@@ -45,3 +45,4 @@ deep-fried-burned-item-examine = Почернел от углей.
 
 reagent-name-oil-ghee = топлёное масло
 reagent-desc-oil-ghee = Густое и полупрозрачное.
+deep-fryer-button-scoop-vat-tooltip = Зачерпните немного масла из фритюрницы. Для этого нужно держать ёмкость для жидкости.

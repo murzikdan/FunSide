@@ -22,3 +22,12 @@ lathe-menu-connected-to-silo-message = Подключен к хранилищу 
 lathe-menu-fabricating-message = Создаем...
 lathe-menu-materials-title = Материалы
 lathe-menu-queue-title = Очередь создания
+
+
+lathe-menu-reagent-slot-examine = Сбоку имеется слот для мензурки.
+
+
+lathe-menu-result-reagent-display = {$reagent} ({$amount} ед.)
+
+
+lathe-reagent-dispense-no-container = Жидкость вытекает из {THE($name)} на пол!

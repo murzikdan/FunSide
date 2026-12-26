@@ -14,7 +14,7 @@ ghost-role-information-cappy-description = Прекратите сопротив
 ghost-role-information-crispy-name = Криспи
 ghost-role-information-crispy-description = Были допущены ошибки.
 
-ghost-role-information-mistake-name = ?????
+ghost-role-information-mistake-name = Ошибка
 ghost-role-information-mistake-description = Ymg' ph'nglui ah li.
 
 ghost-role-information-ert-mailcarrier-name = Почтальон ОБР

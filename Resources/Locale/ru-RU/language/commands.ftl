@@ -24,3 +24,4 @@ command-description-translator-lsunderstood = Перечисляет все яз
 command-description-translator-lsrequired = Перечисляет все обязательные языки сущности-переводчика. Пример: 'ent 1234 translator:lsrequired'
 command-language-error-this-will-not-work = Это не сработает.
 command-language-error-not-a-translator = Сущность {$entity} не является переводчиком.
+language-menu-choose = Выбрать

@@ -75,3 +75,9 @@ death-match-kill-callout-env-5 = {CAPITALIZE($victim)} избавился от �
 death-match-kill-callout-env-6 = {CAPITALIZE($victim)} устал от жизни!
 death-match-kill-callout-env-7 = {CAPITALIZE($victim)} даже не попытался!
 death-match-kill-callout-env-8 = {CAPITALIZE($victim)} сам вынес мусор!
+
+
+death-match-kill-callout-env-10 = {CAPITALIZE($victim)} clowned around!
+
+
+death-match-kill-callout-env-9 = {CAPITALIZE($victim)} looked extremely dumb!

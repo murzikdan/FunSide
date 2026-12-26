@@ -1,4 +1,4 @@
-﻿identity-unknown-name = ???
+﻿identity-unknown-name = Неизвестно
 identity-age-young = молодой
 identity-age-middle-aged = среднего возраста
 identity-age-old = пожилой

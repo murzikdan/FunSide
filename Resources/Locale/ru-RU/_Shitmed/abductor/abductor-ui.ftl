@@ -60,3 +60,5 @@ abductor-ui-experimentator-not-found = экспериментатор: [color=re
 abductor-ui-victim-none = жертва: [color=red]НЕТ[/color]
 abductor-ui-victim-found = жертва: [color=green]{$victim}[/color]
 abductor-ui-armor-plug-in = [color=red][font size=16]Необходимо подключить броню похитителя![/font][/color]
+abductor-camera-console-title = Перехваченные камеры.
+abductor-console-title = Консоль

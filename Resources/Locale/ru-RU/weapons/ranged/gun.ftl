@@ -51,3 +51,6 @@ gun-revolver-insert = Вставлено
 gun-revolver-spin = Раскрутить барабан
  gun-revolver-spun = Барабан раскручен
 gun-speedloader-empty = Скорозарядник пуст
+gun-ballistic-cycled-empty = Перезаряжено (пусто)
+gun-chamber-bolt-open-state = закрыт
+gun-revolver-spun = Вращён

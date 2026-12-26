@@ -18,7 +18,10 @@ plant-holder-component-take-sample-message = Вы берёте образец {$
 plant-holder-component-compost-message = Вы компостируете {$usingItem} в {$owner}.
 plant-holder-component-compost-others-message = {$user} компостирует {$usingItem} в {$owner}.
 plant-holder-component-nothing-planted-message = Здесь ничего не посажено...
-plant-holder-component-something-already-growing-message = Здесь растёт [color=green]{$seedName}[/color].
+plant-holder-component-something-already-growing-message = {$toBeForm ->
+    [are] Здесь растут [color=green]{$seedName}[/color].
+    *[is] Здесь растёт [color=green]{$seedName}[/color].
+}
 plant-holder-component-something-already-growing-low-health-message = Растение выглядит [color=red]{$healthState}[/color].
 plant-holder-component-plant-old-adjective = старое и увядающее
 plant-holder-component-plant-unhealthy-adjective = нездоровое

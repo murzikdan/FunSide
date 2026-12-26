@@ -7,7 +7,7 @@ zzzz-fmt-pressure = { TOSTRING($divided, "F1") } { $places ->
     [2] ГПа
     [3] ТПа
     [4] ППа
-    *[5] ???
+    *[5] единиц
 }
 
 # Используется внутри функции POWERWATTS().
@@ -17,7 +17,7 @@ zzzz-fmt-power-watts = { TOSTRING($divided, "F1") } { $places ->
     [2] МВт
     [3] ГВт
     [4] ТВт
-    *[5] ???
+    *[5] единиц
 }
 
 # Используется внутри функции POWERJOULES().
@@ -29,5 +29,5 @@ zzzz-fmt-power-joules = { TOSTRING($divided, "F1") } { $places ->
     [2] МДж
     [3] ГДж
     [4] ТДж
-    *[5] ???
+    *[5] единиц
 }

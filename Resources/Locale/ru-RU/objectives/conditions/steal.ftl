@@ -1,6 +1,14 @@
-objective-condition-steal-title = Украдите {$itemName}.
-objective-condition-steal-description = Украдите {$itemName}. Вы должны доставить его на шаттл эвакуации, чтобы Синдикат смог получить его.
+objective-condition-steal-title = Украдите {$itemName} у {$owner}.
+objective-condition-steal-description = Украдите {$itemName}. Доставьте его на шаттл эвакуации, чтобы Синдикат смог получить его.
 objective-condition-steal-station-title = Украдите {$itemName} со станции.
 objective-condition-steal-station-description = Украдите {$itemName} со станции и доставьте его на шаттл эвакуации.
 objective-condition-steal-title-no-owner = Украдите {$itemName}.
 objective-condition-steal-description-no-owner = Украдите {$itemName} и доставьте его на шаттл эвакуации.
+objective-condition-steal-Ian = корги главы персонала
+objective-condition-steal-smsliver-title = Отрежьте осколок от кристалла супермата.
+objective-condition-steal-smsliver-description = Используйте любой подходящий режущий инструмент. Лучше всего подойдёт скальпель. Постарайтесь не умереть от радиационного отравления.
+objective-condition-steal-station = станция
+objective-condition-steal-title-alive-no-owner = Украдите {$itemName}.
+objective-condition-thief-animal-description = {$itemName} стал бы отличным дополнением моей коллекции! Главное — доставить его живым.
+objective-condition-thief-description = {$itemName} стал бы отличным дополнением моей коллекции!
+objective-condition-thief-multiply-description = Мне нужно раздобыть {$count} предметов «{$itemName}» и забрать их с собой.

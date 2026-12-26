@@ -1,2 +1,2 @@
 narsie-has-risen = НАР'СИ ВОССТАЛ
-narsie-has-risen-sender = ???
+narsie-has-risen-sender = Нар'Си

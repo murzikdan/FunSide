@@ -38,7 +38,7 @@ cmd-rolebanlist-hint-2 = [включая снятые блокировки]
 
 
 cmd-roleban-minutes-parse = {$time} не является допустимым количеством минут.\n{$help}
-cmd-roleban-severity-parse = ${severity} не является допустимым уровнем серьёзности\n{$help}.
+cmd-roleban-severity-parse = {$severity} не является допустимым уровнем серьёзности\n{$help}.
 cmd-roleban-arg-count = Неверное количество аргументов.
 cmd-roleban-job-parse = Должность {$job} не существует.
 cmd-roleban-name-parse = Не удалось найти игрока с таким именем.

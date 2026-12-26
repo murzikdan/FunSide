@@ -12,3 +12,6 @@ surgery-ui-window-steps-error-tools = Не хватает инструменто
 surgery-error-laying = Пациент должен лежать!
 surgery-error-self-surgery = Вы не можете оперировать самого себя!
 surgery-part-damage-evaded = {$user} чудом увернулся!
+surgery-window-title = Хирургия
+surgery-window-title-part = Хирургия — {$part}
+surgery-window-title-detailed = Хирургия — {$part}, {$operation}
