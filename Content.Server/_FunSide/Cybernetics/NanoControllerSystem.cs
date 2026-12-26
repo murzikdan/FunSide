@@ -1,4 +1,5 @@
 using System.Linq;
+using System.Numerics;
 using Content.Shared._FunSide.Cybernetics;
 using Content.Shared.Damage;
 using Content.Shared.Destructible;
@@ -13,7 +14,11 @@ public sealed class NanoControllerSystem : EntitySystem
 {
     private const float ReturnRadius = 6f;
     private const float ReturnLifetime = 8f;
+    private const float ReturnSpeed = 5f;
     private const float RecoveryRatio = 0.65f;
+    private const float ArrivalDistance = 0.25f;
+
+    [Dependency] private readonly TransformSystem _transform = default!;
 
     public override void Initialize()
     {
@@ -63,16 +68,28 @@ public sealed class NanoControllerSystem : EntitySystem
 
     private void OnFabricatedBreakage(EntityUid uid, NanoFabricatedComponent component, BreakageEventArgs args)
     {
-        // A broken object becomes a returning nanobot colony instead of ordinary scrap.
-        component.Returning = true;
-        component.ReturnTimer = 0f;
-        TryRecover(uid, component);
+        ReleaseSwarm(uid, component);
     }
 
     private void OnFabricatedDestruction(EntityUid uid, NanoFabricatedComponent component, DestructionEventArgs args)
     {
-        // Destruction is the last chance to recover the colony before the entity is deleted.
-        TryRecover(uid, component);
+        ReleaseSwarm(uid, component);
+    }
+
+    private void ReleaseSwarm(EntityUid item, NanoFabricatedComponent colony)
+    {
+        if (colony.Returning || colony.Recovered || Deleted(item))
+            return;
+
+        colony.Returning = true;
+        var swarm = SpawnEntity("EffectNanoSwarm", Transform(item).Coordinates);
+        var swarmComponent = EnsureComp<NanoSwarmComponent>(swarm);
+        swarmComponent.Owner = colony.Owner;
+        swarmComponent.NanomatterValue = colony.NanomatterValue;
+        swarmComponent.Lifetime = ReturnLifetime;
+
+        // The original object has broken apart; only its animated nanobot cloud remains.
+        QueueDel(item);
     }
 
     public override void Update(float frameTime)
@@ -87,41 +104,65 @@ public sealed class NanoControllerSystem : EntitySystem
                 component.Nanomatter + component.RegenerationPerSecond * frameTime);
         }
 
-        var returning = EntityQueryEnumerator<NanoFabricatedComponent>();
-        while (returning.MoveNext(out var item, out var colony))
+        var swarms = EntityQueryEnumerator<NanoSwarmComponent>();
+        while (swarms.MoveNext(out var swarm, out var colony))
         {
-            if (!colony.Returning || colony.Recovered)
+            if (!EntityExists(colony.Owner) ||
+                !TryComp<NanoControllerComponent>(colony.Owner, out var controller))
+            {
+                QueueDel(swarm);
                 continue;
+            }
 
-            colony.ReturnTimer += frameTime;
-            if (TryRecover(item, colony))
+            if (!colony.Returning)
+            {
+                colony.Lifetime -= frameTime;
+                if (!TryStartReturn(swarm, colony))
+                {
+                    if (colony.Lifetime <= 0f)
+                        QueueDel(swarm);
+
+                    continue;
+                }
+            }
+
+            // Once the owner is close enough, parent the swarm to them and home in smoothly.
+            var offset = Transform(swarm).Coordinates.Position;
+            var distance = offset.Length();
+            var step = ReturnSpeed * frameTime;
+
+            if (distance <= Math.Max(step, ArrivalDistance))
+            {
+                var recovered = Math.Min(
+                    colony.NanomatterValue * RecoveryRatio,
+                    Math.Max(0f, controller.MaxNanomatter - controller.Nanomatter));
+
+                controller.Nanomatter += recovered;
+                QueueDel(swarm);
                 continue;
+            }
 
-            // Without a nearby owner the loose colony loses cohesion and dissipates.
-            if (colony.ReturnTimer >= ReturnLifetime || !EntityExists(colony.Owner))
-                QueueDel(item);
+            var nextOffset = offset * ((distance - step) / distance);
+            _transform.SetCoordinates(swarm, new EntityCoordinates(colony.Owner, nextOffset));
         }
     }
 
-    private bool TryRecover(EntityUid item, NanoFabricatedComponent colony)
+    private bool TryStartReturn(EntityUid swarm, NanoSwarmComponent colony)
     {
-        if (colony.Recovered || !EntityExists(colony.Owner) ||
-            !TryComp<NanoControllerComponent>(colony.Owner, out var controller))
+        var swarmPosition = _transform.GetMapCoordinates(swarm);
+        var ownerPosition = _transform.GetMapCoordinates(colony.Owner);
+
+        if (swarmPosition.MapId != ownerPosition.MapId ||
+            Vector2.DistanceSquared(swarmPosition.Position, ownerPosition.Position) > ReturnRadius * ReturnRadius)
             return false;
 
-        var itemCoordinates = Transform(item).Coordinates;
-        var ownerCoordinates = Transform(colony.Owner).Coordinates;
-        if (!itemCoordinates.TryDistance(EntityManager, ownerCoordinates, out var distance) ||
-            distance > ReturnRadius)
-            return false;
+        // Convert the swarm's world position to coordinates local to the owner.
+        var localPosition = Vector2.Transform(
+            swarmPosition.Position,
+            _transform.GetInvWorldMatrix(colony.Owner));
 
-        var recovered = Math.Min(
-            colony.NanomatterValue * RecoveryRatio,
-            Math.Max(0f, controller.MaxNanomatter - controller.Nanomatter));
-
-        controller.Nanomatter += recovered;
-        colony.Recovered = true;
-        QueueDel(item);
+        _transform.SetCoordinates(swarm, new EntityCoordinates(colony.Owner, localPosition));
+        colony.Returning = true;
         return true;
     }
 
