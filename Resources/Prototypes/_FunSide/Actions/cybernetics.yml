@@ -1,0 +1,13 @@
+- type: entity
+  id: ActionSandevistan
+  name: Сандевистан
+  description: На короткое время ускоряет движения, но повышает нагрузку на организм.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: InstantAction
+    useDelay: 5
+    itemIconStyle: NoItem
+    icon:
+      sprite: _Crescent/Objects/Misc/cybernetics.rsi
+      state: lobotomychip
+    event: !type:SandevistanActivateEvent
