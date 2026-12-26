@@ -51,7 +51,6 @@ public sealed class TelescopeSystem : SharedTelescopeSystem
                 _input.SetInputCommand(ContentKeyFunctions.LookUp, input);
                 _holdLookUp = val;
                 _toggled = false;
-                ForceRaiseEvent(Vector2.Zero);
             },
             true);
     }
