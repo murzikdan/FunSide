@@ -13,6 +13,7 @@ public sealed partial class FunSideGrabberComponent : Component
     [DataField] public TimeSpan NextUse;
     [DataField] public bool Busy;
     public EntityUid? Action;
+    public EntityUid? ActionOwner;
 }
 
 public sealed partial class FunSideGrabActionEvent : EntityTargetActionEvent
